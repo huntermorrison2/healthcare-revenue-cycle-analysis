@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue Cycle &amp; Claims Dashboard · Lakeside Medical Partners (synthetic)</title>
+<link rel="stylesheet" href="viz.css">
+<style>
+  .empty { color: var(--text-secondary); font-size: 13px; padding: 28px 4px; }
+  .card .note { font-size: 12px; color: var(--text-secondary); margin: 4px 0 2px; }
+  .ar-split h3 { font-size: 13px; font-weight: 600; margin: 14px 0 2px; }
+  td .status.good { color: var(--good-text); }
+  td .status.warning { color: #a86b00; }
+  td .status.critical { color: var(--bad-text); }
+  #c-score th:nth-child(2), #c-score td:nth-child(2) { text-align: left; }
+  .insights p.small { font-size: 12.5px; color: var(--text-secondary); margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="dash">
+    <div>
+      <div class="eyebrow">Portfolio project · Hunter Morrison</div>
+      <h1>Revenue Cycle &amp; Claims Analysis</h1>
+      <p>Lakeside Medical Partners (fictional multi-specialty group): where is expected revenue leaking between the visit and the cash, and which fixes are worth the most? Data as of Nov 30, 2026.</p>
+    </div>
+    <div class="filters">
+      <label>Payer type<select id="f-ptype"></select></label>
+      <label>Department<select id="f-dept"></select></label>
+      <label>Period (date of service)<select id="f-period"></select></label>
+      <button id="f-reset" type="button">Reset</button>
+    </div>
+  </header>
+
+  <div id="kpis"></div>
+
+  <div class="grid">
+    <section class="card w8">
+      <h2>Net charges vs. payments posted, by month</h2>
+      <div class="subtitle">Net charges = expected (allowed) amount by month of service · payments = insurance + patient cash by month posted (early-2025 payments are low because the extract starts with no prior A/R)</div>
+      <div id="c-trend"></div>
+    </section>
+    <section class="card w4">
+      <h2>Denial rate by payer</h2>
+      <div class="subtitle">Denied claims ÷ adjudicated claims · dashed line = common 5% target (5–10% typical range)</div>
+      <div id="c-payer"></div>
+    </section>
+
+    <section class="card w6">
+      <h2>Denial rate by month of service</h2>
+      <div class="subtitle">All denials vs. prior-authorization denials (CO-197) · Nov 2026 excluded (not yet adjudicated)</div>
+      <div id="c-dtrend"></div>
+    </section>
+    <section class="card w6">
+      <h2>Denied dollars by reason code</h2>
+      <div class="subtitle">Expected revenue at stake on denied claims, by CARC · hover for count, % worked and $ recovered</div>
+      <div id="c-reasons"></div>
+    </section>
+
+    <section class="card w5 ar-split">
+      <h2>Front-end denial rate by department</h2>
+      <div class="subtitle">Registration / eligibility denials (CO-16 missing info, CO-22 COB, CO-27 coverage terminated) ÷ adjudicated claims</div>
+      <div id="c-frontend"></div>
+      <h3>All denials: denial rate by department</h3>
+      <div id="c-deptden"></div>
+    </section>
+    <section class="card w7 ar-split">
+      <h2>Outstanding A/R by age</h2>
+      <div class="subtitle">Open insurance + patient balances on claims in the selected period, aged from date of service to Nov 30, 2026</div>
+      <div id="c-aging"></div>
+      <h3>A/R over 90 days, by who owes it</h3>
+      <div id="c-ar90"></div>
+    </section>
+
+    <section class="card w6">
+      <h2>Days from claim submission to payment</h2>
+      <div class="subtitle">Average days from submission to first insurance payment (includes denied-then-paid claims) · dashed line = 30-day prompt-pay rule of thumb</div>
+      <div id="c-days"></div>
+    </section>
+    <section class="card w6">
+      <h2>Denial follow-up funnel</h2>
+      <div class="subtitle">What happened to denied claims: worked (corrected claim or appeal), decided, overturned</div>
+      <div id="c-funnel"></div>
+    </section>
+
+    <section class="card w12">
+      <h2>Payer scorecard</h2>
+      <div class="subtitle">Insurance payers only · overall rank = rank of the sum of four ranks (denial rate, days to pay, net collection rate, share of A/R over 90 days) · net collection rate on claims ≥ 120 days old</div>
+      <div id="c-score"></div>
+    </section>
+  </div>
+
+  <section class="insights">
+    <h2>Key findings</h2>
+    <ol id="insights"></ol>
+    <p class="small">Findings are computed from the full data set (no filters) by <code>scripts/03_run_analysis.py</code>. Benchmarks are common industry rules of thumb, not figures from a specific source.</p>
+  </section>
+
+  <footer class="note">Synthetic data generated for this portfolio project — no real patients, providers or payer contracts · Source code: <a href="https://github.com/huntermorrison2/healthcare-revenue-cycle-analysis">github.com/huntermorrison2/healthcare-revenue-cycle-analysis</a></footer>
+</div>
+
+<script src="viz.js"></script>
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.DATA, F = Viz.fmt, B = D.benchmarks;
+  const $ = (id) => document.getElementById(id);
+  const CARC_SHORT = {
+    'CO-197': 'CO-197 Prior auth absent', 'CO-16': 'CO-16 Missing/invalid info', 'CO-50': 'CO-50 Medical necessity',
+    'CO-22': 'CO-22 Coordination of benefits', 'CO-27': 'CO-27 Coverage terminated', 'CO-29': 'CO-29 Timely filing',
+    'CO-18': 'CO-18 Duplicate claim', 'CO-97': 'CO-97 Bundled service'
+  };
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const mLabel = (m) => MONTHS[+m.slice(5) - 1] + ' ' + m.slice(2, 4);
+  const qOf = (m) => m.slice(0, 4) + '-Q' + Math.ceil(+m.slice(5) / 3);
+
+  // ---------- filters ----------
+  const ptypes = ['Medicare', 'Medicare Advantage', 'Medicaid', 'Commercial', 'Self-pay'];
+  function fill(sel, opts) { sel.innerHTML = opts.map(([v, l]) => `<option value="${v}">${l}</option>`).join(''); }
+  fill($('f-ptype'), [['All', 'All payer types'], ...ptypes.map((p) => [p, p])]);
+  fill($('f-dept'), [['All', 'All departments'], ...D.departments.map((d) => [d, d])]);
+  const qLabel = (q) => q.replace('-', ' ') + (q === '2026-Q4' ? ' (Oct–Nov)' : '');
+  fill($('f-period'), [['All', 'Jan 2025 – Nov 2026'], ['2025', '2025'], ['2026', '2026 (Jan–Nov)'], ...D.quarters.map((q) => [q, qLabel(q)])]);
+  const state = { ptype: 'All', dept: 'All', period: 'All' };
+  ['ptype', 'dept', 'period'].forEach((k) => $('f-' + k).addEventListener('change', (e) => { state[k] = e.target.value; render(); }));
+  $('f-reset').addEventListener('click', () => { Object.assign(state, { ptype: 'All', dept: 'All', period: 'All' }); ['ptype', 'dept', 'period'].forEach((k) => ($('f-' + k).value = 'All')); render(); });
+
+  const qOk = (q) => state.period === 'All' || (state.period.length === 4 ? q.startsWith(state.period) : q === state.period);
+  const dimOk = (r) => (state.ptype === 'All' || D.payerType[r.payer] === state.ptype) && (state.dept === 'All' || r.dept === state.dept);
+  const sum = (rows, k) => rows.reduce((a, r) => a + (r[k] || 0), 0);
+  const div = (a, b) => (b ? a / b : null);
+  const empty = (el, msg) => { el.innerHTML = `<div class="empty">${msg}</div>`; };
+  const groupBy = (rows, key) => rows.reduce((m, r) => ((m[r[key]] = m[r[key]] || []).push(r), m), {});
+  const rankOf = (vals, v, asc) => 1 + vals.filter((x) => (asc ? x < v : x > v)).length;   // SQL RANK()
+
+  function render() {
+    const rows = D.cube.filter((r) => dimOk(r) && qOk(r.q));
+    const rowsAllTime = D.cube.filter(dimOk);
+    const mrows = D.month.filter((r) => dimOk(r) && qOk(qOf(r.m)));
+    const rr = D.reasons.filter((r) => dimOk(r) && qOk(r.q));
+    const ins = rows.filter((r) => r.payer !== 'Self-pay');
+
+    // ---------- KPIs ----------
+    const ncr = div(sum(rows, 'm_paid'), sum(rows, 'm_expected'));
+    const paid = sum(rows, 'paid'), exp = sum(rows, 'expected'), billed = sum(rows, 'billed');
+    const adj = sum(rows, 'adj'), den = sum(rows, 'den'), fp = sum(rows, 'fp');
+    const ar = (rs) => [1, 2, 3, 4, 5].reduce((a, i) => a + sum(rs, 'ia' + i) + sum(rs, 'pa' + i), 0);
+    const arNow = ar(rows), ar90 = ['ia4', 'ia5', 'pa4', 'pa5'].reduce((a, k) => a + sum(rows, k), 0);
+    const dar = div(ar(rowsAllTime), sum(rowsAllTime, 'exp90') / 90);
+    Viz.kpis($('kpis'), [
+      { label: 'Net collection rate', hero: true, value: ncr == null ? '—' : F.pct(ncr),
+        sub: ncr == null ? 'No claims ≥ 120 days old in this period' : `Benchmark ≥ 95% · claims ≥ 120 days old`, tone: ncr == null ? undefined : (ncr >= B.ncr ? 'good' : 'bad') },
+      { label: 'Payments collected', value: F.compactMoney(paid), sub: `on ${F.compactMoney(exp)} net charges · ${F.compactMoney(billed)} billed` },
+      { label: 'Denial rate', value: adj ? F.pct(den / adj) : '—', sub: adj ? `Target ≤ 5% (typical 5–10%) · ${F.num(den)} claims` : 'No insurance claims in filter', tone: adj ? (den / adj <= B.denial ? 'good' : 'bad') : undefined },
+      { label: 'Clean claim rate', value: adj ? F.pct(fp / adj) : '—', sub: 'Paid on first submission · benchmark ≥ 90%', tone: adj ? (fp / adj >= B.clean ? 'good' : 'bad') : undefined },
+      { label: 'Days in A/R', value: dar == null ? '—' : Math.round(dar).toString(), sub: 'Target < 40–50 · as of 11/30/26, all periods', tone: dar == null ? undefined : (dar <= B.dar ? 'good' : 'bad') },
+      { label: 'Outstanding A/R', value: F.compactMoney(arNow), sub: arNow ? `${F.pct0(ar90 / arNow)} is over 90 days old` : '' },
+    ]);
+
+    // ---------- monthly trend ----------
+    const months = D.months.filter((m) => qOk(qOf(m)));
+    const mg = groupBy(mrows, 'm');
+    Viz.line($('c-trend'), {
+      labels: months.map(mLabel), fmt: F.money, endLabels: false,
+      series: [
+        { name: 'Net charges (expected)', values: months.map((m) => sum(mg[m] || [], 'expected')) },
+        { name: 'Payments posted', values: months.map((m) => sum(mg[m] || [], 'paid')) },
+      ],
+    });
+
+    // ---------- denial rate by payer ----------
+    const pg = groupBy(ins, 'payer');
+    const payerRates = Object.keys(pg).map((p) => ({ label: p, adj: sum(pg[p], 'adj'), den: sum(pg[p], 'den') }))
+      .filter((d) => d.adj > 0).map((d) => ({ label: d.label, value: d.den / d.adj, tip: [{ name: 'Denial rate', value: F.pct(d.den / d.adj) }, { name: 'Denied / adjudicated', value: `${F.num(d.den)} / ${F.num(d.adj)}` }] }))
+      .sort((a, b) => b.value - a.value);
+    payerRates.length ? Viz.hbar($('c-payer'), { data: payerRates, fmt: F.pct, ref: { value: B.denial, label: '' }, valueLabel: 'Denial rate', labelHeader: 'Payer' })
+      : empty($('c-payer'), 'Self-pay claims are not adjudicated by a payer.');
+
+    // ---------- denial trend ----------
+    const tm = months.filter((m) => m < '2026-11');
+    const tv = tm.map((m) => ({ adj: sum(mg[m] || [], 'adj'), den: sum(mg[m] || [], 'den'), pa: sum(mg[m] || [], 'pa_den') }));
+    if (tm.length && tv.some((v) => v.adj > 0)) {
+      Viz.line($('c-dtrend'), {
+        labels: tm.map(mLabel), fmt: F.pct, ref: { value: B.denial, label: 'Target' },
+        series: [
+          { name: 'All denials', values: tv.map((v) => div(v.den, v.adj)) },
+          { name: 'Prior auth (CO-197)', values: tv.map((v) => div(v.pa, v.adj)) },
+        ],
+      });
+    } else empty($('c-dtrend'), 'No adjudicated insurance claims for this selection.');
+
+    // ---------- reasons ----------
+    const rg = groupBy(rr, 'code');
+    const reasons = Object.keys(rg).map((c) => {
+      const n = sum(rg[c], 'n'), amt = sum(rg[c], 'amt'), w = sum(rg[c], 'worked'), rec = sum(rg[c], 'recovered');
+      return { label: CARC_SHORT[c] || c, value: amt, tip: [{ name: 'Denied $', value: F.money(amt) }, { name: 'Denials', value: F.num(n) }, { name: 'Worked', value: F.pct0(w / n) }, { name: 'Recovered', value: F.money(rec) }, { name: 'Preventable', value: D.carc[c].prev }] };
+    }).sort((a, b) => b.value - a.value);
+    reasons.length ? Viz.hbar($('c-reasons'), { data: reasons, fmt: F.money, valueLabel: 'Denied $', labelHeader: 'Reason' })
+      : empty($('c-reasons'), 'No denials for this selection.');
+
+    // ---------- front-end by department ----------
+    const dg = groupBy(ins, 'dept');
+    const fe = Object.keys(dg).map((d) => ({ adj: sum(dg[d], 'adj'), fe: sum(dg[d], 'fe_den'), label: d }))
+      .filter((d) => d.adj > 0).map((d) => ({ label: d.label, value: d.fe / d.adj, tip: [{ name: 'Front-end denial rate', value: F.pct(d.fe / d.adj) }, { name: 'Front-end denials', value: F.num(d.fe) }] }))
+      .sort((a, b) => b.value - a.value);
+    const dd = Object.keys(dg).map((d) => ({ adj: sum(dg[d], 'adj'), den: sum(dg[d], 'den'), label: d }))
+      .filter((d) => d.adj > 0).map((d) => ({ label: d.label, value: d.den / d.adj, tip: [{ name: 'Denial rate', value: F.pct(d.den / d.adj) }, { name: 'Denied / adjudicated', value: `${F.num(d.den)} / ${F.num(d.adj)}` }] }))
+      .sort((a, b) => b.value - a.value);
+    dd.length ? Viz.hbar($('c-deptden'), { data: dd, fmt: F.pct, valueLabel: 'Denial rate', labelHeader: 'Department' })
+      : empty($('c-deptden'), 'Self-pay claims are not adjudicated by a payer.');
+    fe.length ? Viz.hbar($('c-frontend'), { data: fe, fmt: F.pct, valueLabel: 'Front-end denial rate', labelHeader: 'Department' })
+      : empty($('c-frontend'), 'Self-pay claims are not adjudicated by a payer.');
+
+    // ---------- A/R aging ----------
+    const buckets = ['0–30 days', '31–60', '61–90', '91–120', '120+ days'];
+    const parts = buckets.map((name, i) => ({ name, value: sum(rows, 'ia' + (i + 1)) + sum(rows, 'pa' + (i + 1)) }));
+    arNow > 0 ? Viz.segbar($('c-aging'), { parts, fmt: F.money, valueLabel: 'A/R' }) : empty($('c-aging'), 'No open balances for this selection.');
+    const allP = Object.keys(groupBy(rows, 'payer'));
+    const party = allP.filter((p) => p !== 'Self-pay').map((p) => ({ label: p, value: sum(rows.filter((r) => r.payer === p), 'ia4') + sum(rows.filter((r) => r.payer === p), 'ia5') }));
+    party.push({ label: 'Patient / self-pay', value: sum(rows, 'pa4') + sum(rows, 'pa5') });
+    const p90 = party.filter((d) => d.value > 0.5).sort((a, b) => b.value - a.value);
+    p90.length ? Viz.hbar($('c-ar90'), { data: p90, fmt: F.money, valueLabel: 'A/R over 90 days', labelHeader: 'Responsible party' })
+      : empty($('c-ar90'), 'No A/R over 90 days for this selection.');
+
+    // ---------- days to pay ----------
+    const days = Object.keys(pg).map((p) => ({ label: p, n: sum(pg[p], 'dtp_n'), s: sum(pg[p], 'dtp_sum') }))
+      .filter((d) => d.n > 0).map((d) => ({ label: d.label, value: d.s / d.n, tip: [{ name: 'Avg days', value: F.days(d.s / d.n) }, { name: 'Paid claims', value: F.num(d.n) }] }))
+      .sort((a, b) => b.value - a.value);
+    days.length ? Viz.hbar($('c-days'), { data: days, fmt: F.days, ref: { value: B.pay, label: '' }, valueLabel: 'Avg days', labelHeader: 'Payer' })
+      : empty($('c-days'), 'Self-pay claims are not adjudicated by a payer.');
+
+    // ---------- funnel ----------
+    const nDen = sum(rows, 'den'), denAmt = sum(rows, 'den_amt'), worked = sum(rows, 'worked'), decided = sum(rows, 'decided'), won = sum(rows, 'won');
+    if (nDen) {
+      Viz.table($('c-funnel'), {
+        columns: [{ key: 'stage', label: 'Stage' }, { key: 'n', label: 'Claims', fmt: F.num }, { key: 'pct', label: '% of denials', fmt: F.pct0 }, { key: 'amt', label: 'Dollars' }],
+        rows: [
+          { stage: 'Denied', n: nDen, pct: 1, amt: F.money(denAmt) + ' at stake' },
+          { stage: 'Worked (corrected or appealed)', n: worked, pct: worked / nDen, amt: '' },
+          { stage: 'Decided by payer', n: decided, pct: decided / nDen, amt: `${sum(rows, 'apl_pending')} still pending` },
+          { stage: 'Overturned', n: won, pct: won / nDen, amt: F.money(sum(rows, 'recovered')) + ' recovered' },
+          { stage: 'Never worked', n: sum(rows, 'unworked'), pct: sum(rows, 'unworked') / nDen, amt: F.money(sum(rows, 'unworked_amt')) + ' denied' },
+        ],
+      });
+      $('c-funnel').insertAdjacentHTML('beforeend', `<div class="note">Overturn rate on decided appeals: <b>${decided ? F.pct0(won / decided) : '—'}</b> · timely-filing write-offs in this selection: <b>${F.money(sum(rows, 'tf_wo'))}</b></div>`);
+    } else empty($('c-funnel'), 'No denials for this selection.');
+
+    // ---------- scorecard ----------
+    const sc = Object.keys(pg).map((p) => {
+      const r = pg[p], ia = [1, 2, 3, 4, 5].reduce((a, i) => a + sum(r, 'ia' + i), 0), ia90 = sum(r, 'ia4') + sum(r, 'ia5');
+      return { payer: p, claims: sum(r, 'claims'), exp: sum(r, 'expected'), paid: sum(r, 'paid'),
+        ncr: div(sum(r, 'm_paid'), sum(r, 'm_expected')), dr: div(sum(r, 'den'), sum(r, 'adj')), dtp: div(sum(r, 'dtp_sum'), sum(r, 'dtp_n')), ia, ia90, s90: div(ia90, ia) };
+    }).filter((d) => d.dr != null && d.dtp != null);
+    if (sc.length) {
+      const val = (k) => sc.map((d) => d[k]).filter((v) => v != null);
+      sc.forEach((d) => { d.score = rankOf(val('dr'), d.dr, true) + rankOf(val('dtp'), d.dtp, true) + (d.ncr == null ? sc.length : rankOf(val('ncr'), d.ncr, false)) + (d.s90 == null ? 1 : rankOf(val('s90'), d.s90, true)); });
+      sc.forEach((d) => { d.rank = rankOf(sc.map((x) => x.score), d.score, true); });
+      sc.sort((a, b) => a.rank - b.rank || a.payer.localeCompare(b.payer));
+      const status = (v) => v <= B.denial ? '<span class="status good">Meets target</span>' : v <= B.denialHigh ? '<span class="status warning">Watch</span>' : '<span class="status critical">Above range</span>';
+      Viz.table($('c-score'), {
+        columns: [
+          { key: 'rank', label: 'Rank' }, { key: 'payer', label: 'Payer' }, { key: 'claims', label: 'Claims', fmt: F.num },
+          { key: 'exp', label: 'Net charges', fmt: F.money }, { key: 'paid', label: 'Payments', fmt: F.money },
+          { key: 'ncr', label: 'Net collection', fmt: (v) => (v == null ? '—' : F.pct(v)) },
+          { key: 'dr', label: 'Denial rate', html: (r) => `${F.pct(r.dr)} ${status(r.dr)}` },
+          { key: 'dtp', label: 'Days to pay', fmt: (v) => v.toFixed(1) },
+          { key: 'ia', label: 'Insurance A/R', fmt: F.money }, { key: 's90', label: 'A/R > 90 days', fmt: (v) => (v == null ? '—' : F.pct0(v)) },
+        ],
+        rows: sc,
+      });
+    } else empty($('c-score'), 'The scorecard covers insurance payers only.');
+  }
+
+  $('insights').innerHTML = D.insights.map((t) => `<li>${t.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</li>`).join('');
+  render();
+})();
+</script>
+</body>
+</html>
