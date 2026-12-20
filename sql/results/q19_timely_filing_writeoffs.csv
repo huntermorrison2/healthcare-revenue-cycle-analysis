@@ -1,0 +1,4 @@
+root_cause,claims,timely_filing_writeoff,payers
+No payer response; follow-up came after the limit,56,16606.47,"Aetna,UnitedHealthcare,Cigna,Medicaid,BCBS,Humana Medicare Advantage"
+Original claim filed after the limit (charge lag),57,13810.64,"UnitedHealthcare,BCBS,Aetna,Medicaid,Cigna,Humana Medicare Advantage"
+Denial corrected and resubmitted after the limit,22,10857.46,"BCBS,UnitedHealthcare,Aetna,Humana Medicare Advantage,Medicaid,Cigna"

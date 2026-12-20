@@ -1,0 +1,7 @@
+department,claims,avg_charge_lag_days,share_billed_within_5_days,claims_over_30_days,claims_past_filing_limit
+Behavioral Health,2841,11.5,0.4213,116,37
+Gastroenterology,2402,6.8,0.5425,20,6
+Orthopedics,3327,5.9,0.6889,30,8
+Cardiology,2492,4.9,0.8351,23,7
+Radiology,2538,3.3,0.9456,19,5
+Primary Care,6978,3.3,0.9511,56,14

@@ -1,0 +1,31 @@
+payer_name,work_status,claims,insurance_balance,min_days_to_filing_deadline
+UnitedHealthcare,"1 Pending, past filing limit (needs proof of timely filing)",69,22045.69,-592.0
+Aetna,"3 Denied, not worked, appeal window open",37,20135.02,-210.0
+Aetna,"4 Denied, not worked, older than 180 days",28,15747.3,-510.0
+BCBS,"4 Denied, not worked, older than 180 days",26,9004.87,-510.0
+Medicaid,"1 Pending, past filing limit (needs proof of timely filing)",53,8435.98,-510.0
+Cigna,"4 Denied, not worked, older than 180 days",8,6272.94,-599.0
+Aetna,5 Appeal pending with payer,6,6127.13,-36.0
+UnitedHealthcare,"3 Denied, not worked, appeal window open",27,6068.75,-209.0
+UnitedHealthcare,"4 Denied, not worked, older than 180 days",28,5773.08,-581.0
+Medicare,"4 Denied, not worked, older than 180 days",26,5594.37,-306.0
+Aetna,"1 Pending, past filing limit (needs proof of timely filing)",13,5028.42,-564.0
+BCBS,"1 Pending, past filing limit (needs proof of timely filing)",7,4738.83,-510.0
+BCBS,"3 Denied, not worked, appeal window open",21,4451.58,-15.0
+Humana Medicare Advantage,"3 Denied, not worked, appeal window open",19,3956.41,-77.0
+Medicare,"2 Pending, no payer response (resubmit before deadline)",10,3952.33,10.0
+Humana Medicare Advantage,"4 Denied, not worked, older than 180 days",21,3502.96,-477.0
+Medicaid,"3 Denied, not worked, appeal window open",30,2855.83,-175.0
+Medicaid,"4 Denied, not worked, older than 180 days",26,2285.46,-497.0
+Medicare,"3 Denied, not worked, appeal window open",13,2223.33,166.0
+Cigna,5 Appeal pending with payer,1,1301.5,-146.0
+BCBS,"2 Pending, no payer response (resubmit before deadline)",4,1043.32,42.0
+Medicaid,5 Appeal pending with payer,2,982.94,76.0
+Humana Medicare Advantage,"1 Pending, past filing limit (needs proof of timely filing)",5,930.28,-471.0
+Cigna,"3 Denied, not worked, appeal window open",8,921.62,-134.0
+Medicaid,"2 Pending, no payer response (resubmit before deadline)",14,694.96,0.0
+UnitedHealthcare,5 Appeal pending with payer,4,625.09,-162.0
+Medicare,5 Appeal pending with payer,1,477.47,242.0
+Medicare,"1 Pending, past filing limit (needs proof of timely filing)",4,421.41,-328.0
+Humana Medicare Advantage,"2 Pending, no payer response (resubmit before deadline)",2,391.25,89.0
+Cigna,"1 Pending, past filing limit (needs proof of timely filing)",2,324.77,-572.0

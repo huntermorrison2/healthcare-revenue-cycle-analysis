@@ -1,0 +1,24 @@
+check_name,expectation,failing_rows
+Duplicate claim_id,must be 0,0
+Claims with unknown payer,must be 0,0
+Claims with unknown provider,must be 0,0
+Claims whose department differs from the provider's department,must be 0,0
+Claims with unknown CPT code,must be 0,0
+Negative billed or expected amount,must be 0,0
+Expected amount greater than billed amount,must be 0,0
+Submission date before service date,must be 0,0
+Service date outside study window (2025-01-01 to 2026-11-30),must be 0,0
+Patient age outside 0-110,must be 0,0
+Patient age missing (allowed; non-key field),informational,224
+Orphan payments (claim not found),must be 0,0
+Payment dated before the date of service,must be 0,0
+Payment dated after the as-of date,must be 0,0
+Negative transaction amounts,must be 0,0
+Denial remit without a CARC code,must be 0,0
+Denials with a CARC not in the reference table,must be 0,0
+Appeals linked to a missing denial,must be 0,0
+Appeal decided before it was filed,must be 0,0
+Overturned appeals with no recovered amount,must be 0,0
+Claims paid more than expected (overpayment > $1),must be 0,0
+Claim status Paid but insurance balance open (> $1),must be 0,0
+Expected amount imputed during cleaning,informational,10

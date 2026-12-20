@@ -1,0 +1,9 @@
+component,amount,share_of_expected
+Collected (insurance + patient),3798689.1,0.8704
+Write-off: Bad debt - patient balance,153683.19,0.0352
+Write-off: Denial - not worked (aged),112668.15,0.0258
+Write-off: Denial - appeal upheld,86490.43,0.0198
+Write-off: Timely filing,41274.57,0.0095
+Write-off: Small balance,2340.29,0.0005
+Still open: insurance A/R,132168.27,0.0303
+Still open: patient A/R,37227.84,0.0085

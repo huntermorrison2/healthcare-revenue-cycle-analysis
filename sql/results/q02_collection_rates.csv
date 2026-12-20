@@ -1,0 +1,5 @@
+cohort,claims,billed_charges,expected_net_revenue,payments,gross_collection_rate,net_collection_rate,ncr_benchmark
+Mature cohort (DOS through 2026-08-02),16879,9339621.0,4364533.63,3798689.1,0.4067,0.8704,0.95
+"Mature cohort, 2025",10502,5760682.0,2680494.84,2354763.19,0.4088,0.8785,0.95
+"Mature cohort, 2026",6377,3578939.0,1684038.79,1443925.91,0.4035,0.8574,0.95
+All claims (includes claims not yet due),20578,11378303.0,5327940.91,4410073.36,0.3876,0.8277,0.95

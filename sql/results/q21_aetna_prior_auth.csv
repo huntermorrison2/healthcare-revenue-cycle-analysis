@@ -1,0 +1,7 @@
+period,service_group,adjudicated_claims,prior_auth_denials,prior_auth_denial_rate,prior_auth_denied_amount
+1: Jan-Jun 2025,Services on prior-auth list,85,4,0.0471,4036.27
+1: Jan-Jun 2025,All other services,441,3,0.0068,389.58
+1: Jan-Jun 2025,Specialist office visits (referral),120,0,0.0,0.0
+2: Jul 2025 onward,Services on prior-auth list,252,94,0.373,116393.13
+2: Jul 2025 onward,Specialist office visits (referral),349,21,0.0602,3686.95
+2: Jul 2025 onward,All other services,1219,7,0.0057,1725.06

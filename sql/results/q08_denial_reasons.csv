@@ -1,0 +1,9 @@
+carc_code,carc_description,denial_category,preventable,denials,denied_amount,share_of_denied_amount,worked,worked_rate,overturned,recovered_amount,never_worked_amount
+CO-197,Precertification/authorization/notification absent,Authorization,Yes,219,196423.59,0.3577,105,0.4795,41,28603.08,101666.48
+CO-16,Claim lacks information or has submission/billing error(s),Registration / eligibility,Yes,422,111526.91,0.2031,255,0.6043,202,41188.94,38071.48
+CO-50,Non-covered: not deemed a medical necessity by the payer,Clinical / medical necessity,No,347,72350.67,0.1317,121,0.3487,42,10006.26,41515.45
+CO-22,Care may be covered by another payer per coordination of benefits,Registration / eligibility,Yes,207,58653.99,0.1068,113,0.5459,85,23788.85,19816.27
+CO-29,The time limit for filing has expired,Timely filing,Yes,147,38520.48,0.0701,32,0.2177,13,1434.97,32368.73
+CO-27,Expenses incurred after coverage terminated,Registration / eligibility,Yes,138,38214.65,0.0696,70,0.5072,35,6960.14,18068.13
+CO-18,Exact duplicate claim/service,Billing process,Yes,85,21703.75,0.0395,39,0.4588,21,5055.33,10682.99
+CO-97,Benefit included in payment for another service (bundling),Coding,Yes,108,11760.46,0.0214,23,0.213,7,925.77,6527.78

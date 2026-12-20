@@ -1,0 +1,4 @@
+current_state,appeal_window,denials,denied_amount,open_balance
+Written off,n/a,491,140224.43,0.0
+Still open in A/R,Within typical 180-day appeal window,263,80302.73,80302.37
+Still open in A/R,Older than 180 days,161,48190.15,48177.47

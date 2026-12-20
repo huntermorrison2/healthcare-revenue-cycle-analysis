@@ -1,0 +1,7 @@
+department,adjudicated_claims,co16_missing_info,co22_cob,co27_coverage_terminated,front_end_denials,front_end_denial_rate,front_end_denied_amount,share_of_all_front_end
+Orthopedics,3056,157,81,37,275,0.09,90026.94,0.3585
+Cardiology,2331,45,23,14,82,0.0352,22116.91,0.1069
+Radiology,2377,46,21,16,83,0.0349,33527.46,0.1082
+Gastroenterology,2209,32,22,14,68,0.0308,38867.2,0.0887
+Behavioral Health,2451,47,12,14,73,0.0298,7576.86,0.0952
+Primary Care,6307,95,48,43,186,0.0295,16280.18,0.2425

@@ -1,0 +1,2 @@
+claims,patients,billed_charges,contractual_allowance,expected_net_revenue,insurance_payments,patient_payments,total_payments,total_writeoffs,outstanding_ar
+20578,8611,11378303.0,6050362.09,5327940.91,3572268.81,837804.55,4410073.36,399145.36,518730.4

@@ -1,0 +1,8 @@
+payer_name,payer_type,adjudicated_claims,denied_claims,denial_rate,denied_amount,prior_auth_denials,prior_auth_share_of_denials,denial_rank
+Aetna,Commercial,2466,354,0.1436,193623.82,129,0.3644,1
+UnitedHealthcare,Commercial,2257,262,0.1161,70786.9,19,0.0725,2
+Humana Medicare Advantage,Medicare Advantage,2028,215,0.106,54445.16,23,0.107,3
+Medicaid,Medicaid,2382,249,0.1045,42082.1,22,0.0884,4
+Cigna,Commercial,1205,91,0.0755,32662.02,5,0.0549,5
+BCBS,Commercial,3384,248,0.0733,97160.86,18,0.0726,6
+Medicare,Medicare,5009,254,0.0507,58393.64,3,0.0118,7

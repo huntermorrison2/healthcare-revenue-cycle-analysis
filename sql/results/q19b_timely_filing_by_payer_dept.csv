@@ -1,0 +1,31 @@
+payer_name,department,claims,timely_filing_writeoff
+UnitedHealthcare,Orthopedics,10,4928.43
+Aetna,Orthopedics,10,4404.09
+BCBS,Orthopedics,3,3562.17
+UnitedHealthcare,Gastroenterology,5,3548.92
+Aetna,Gastroenterology,4,2709.25
+UnitedHealthcare,Radiology,6,2660.08
+UnitedHealthcare,Behavioral Health,18,2650.19
+Aetna,Cardiology,4,2145.38
+Humana Medicare Advantage,Gastroenterology,2,1587.11
+BCBS,Radiology,2,1514.29
+UnitedHealthcare,Cardiology,5,1455.04
+UnitedHealthcare,Primary Care,18,1414.57
+Aetna,Behavioral Health,9,1288.3
+Cigna,Gastroenterology,1,1278.91
+Aetna,Primary Care,5,839.85
+BCBS,Behavioral Health,5,691.23
+Medicaid,Cardiology,1,647.98
+Cigna,Behavioral Health,4,587.08
+Cigna,Primary Care,3,474.94
+Medicaid,Orthopedics,1,453.68
+Humana Medicare Advantage,Cardiology,1,439.75
+Humana Medicare Advantage,Primary Care,3,380.22
+Medicaid,Behavioral Health,4,291.82
+Medicaid,Primary Care,4,286.98
+Cigna,Cardiology,2,265.68
+Cigna,Orthopedics,1,208.15
+Aetna,Radiology,1,163.77
+BCBS,Gastroenterology,1,148.99
+BCBS,Primary Care,1,148.7
+Humana Medicare Advantage,Behavioral Health,1,99.02

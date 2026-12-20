@@ -1,0 +1,26 @@
+claim_id,payer_name,department,service_date,claim_status,denial_code,insurance_balance,days_since_service,filing_deadline,days_to_filing_deadline,queue_position
+CLM43059,Aetna,Orthopedics,2026-07-21,Denied,CO-197,3273.18,132,2026-10-19,-42,1
+CLM17446,Cigna,Orthopedics,2025-05-07,Denied,CO-27,2992.07,572,2025-08-05,-482,2
+CLM26909,BCBS,Orthopedics,2025-10-21,Pending,,2739.9,405,2026-04-19,-225,3
+CLM38120,Aetna,Orthopedics,2026-04-27,Denied,CO-16,2447.14,217,2026-07-26,-127,4
+CLM20469,Aetna,Orthopedics,2025-06-27,Denied,CO-27,2406.38,521,2025-09-25,-431,5
+CLM38877,Aetna,Orthopedics,2026-05-08,Denied,CO-197,2381.26,206,2026-08-06,-116,6
+CLM32076,UnitedHealthcare,Orthopedics,2026-01-19,Pending,,2378.39,315,2026-04-19,-225,7
+CLM14117,BCBS,Orthopedics,2025-03-11,Denied,CO-197,2293.62,629,2025-09-07,-449,8
+CLM12783,Cigna,Radiology,2025-02-18,Denied,CO-22,2003.77,650,2025-05-19,-560,9
+CLM35337,Humana Medicare Advantage,Orthopedics,2026-03-12,Denied,CO-197,1942.62,263,2026-09-08,-83,10
+CLM32930,Aetna,Radiology,2026-02-03,Denied,CO-29,1879.08,300,2026-05-04,-210,11
+CLM41380,Humana Medicare Advantage,Orthopedics,2026-06-19,Denied,CO-197,1648.24,164,2026-12-16,16,12
+CLM32049,Aetna,Gastroenterology,2026-01-19,Pending,,1636.17,315,2026-04-19,-225,13
+CLM19637,BCBS,Radiology,2025-06-13,Pending,,1596.33,535,2025-12-10,-355,14
+CLM44538,Medicare,Orthopedics,2026-08-14,Denied,CO-22,1585.99,108,2027-08-14,257,15
+CLM33810,Aetna,Radiology,2026-02-17,Denied,CO-197,1502.56,286,2026-05-18,-196,16
+CLM30808,BCBS,Radiology,2025-12-29,Denied,CO-16,1450.88,336,2026-06-27,-156,17
+CLM39279,UnitedHealthcare,Radiology,2026-05-14,Pending,,1422.7,200,2026-08-12,-110,18
+CLM22720,UnitedHealthcare,Radiology,2025-08-11,Pending,,1419.78,476,2025-11-09,-386,19
+CLM22943,Aetna,Radiology,2025-08-14,Denied,CO-16,1416.59,473,2025-11-12,-383,20
+CLM15897,BCBS,Radiology,2025-04-08,Denied,CO-16,1411.18,601,2025-10-05,-421,21
+CLM26462,UnitedHealthcare,Gastroenterology,2025-10-13,Pending,,1370.64,413,2026-01-11,-323,22
+CLM29225,UnitedHealthcare,Radiology,2025-11-25,Pending,,1341.03,370,2026-02-23,-280,23
+CLM39403,UnitedHealthcare,Radiology,2026-05-18,Denied,CO-197,1319.44,196,2026-08-16,-106,24
+CLM19574,UnitedHealthcare,Radiology,2025-06-13,Denied,CO-197,1295.31,535,2025-09-11,-445,25

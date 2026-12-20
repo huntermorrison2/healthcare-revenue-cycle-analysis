@@ -1,0 +1,8 @@
+cpt_category,adjudicated_claims,denied_claims,denial_rate,denied_amount,avg_denied_amount
+Procedures,1863,227,0.1218,186800.8,822.91
+Imaging,4086,485,0.1187,264069.06,544.47
+Diagnostic testing,658,59,0.0897,5509.1,93.37
+Behavioral health,2189,178,0.0813,18904.6,106.21
+E/M office visit,7953,591,0.0743,68942.55,116.65
+Lab,1481,107,0.0722,1512.27,14.13
+Preventive visit,501,26,0.0519,3416.12,131.39
