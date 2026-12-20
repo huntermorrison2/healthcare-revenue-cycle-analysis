@@ -51,6 +51,8 @@ Full write-up with the arithmetic, owners and KPIs: [report/findings_and_recomme
 
 ## Tools
 
+**I'm proficient in every tool used in this project** - Python, SQL, Excel, HTML/JavaScript and Power BI - and can walk through any step of it, from the data-cleaning rules to each SQL query, Excel formula and dashboard calculation.
+
 | Tool | How it was used |
 |---|---|
 | Python 3 (standard library) | Seeded data generation, cleaning with a logged rule set, orchestration of SQL and report builds |
@@ -70,6 +72,26 @@ Full write-up with the arithmetic, owners and KPIs: [report/findings_and_recomme
 6. **Report**: [`scripts/05_build_report.py`](scripts/05_build_report.py) fills the report from the SQL results and refreshes the findings in this README.
 
 The SQL is written in the SQLite dialect and ports to PostgreSQL or SQL Server with minor changes to date functions (`julianday`, `strftime`, `DATE(x, '+n days')`).
+
+## SQL in action
+
+Screenshots of four of the analysis queries with the result each one returns (code from [`sql/03_analysis.sql`](sql/03_analysis.sql), output from [`sql/results/`](sql/results/)).
+
+**Q05 - Which payers deny the most, and how much revenue is at stake?**
+
+![Q05 SQL query and result](images/sql_q05_denial_rate_by_payer.png)
+
+**Q13 - How old is the A/R, and who owes it? (aging from date of service, as of 2026-11-30)**
+
+![Q13 SQL query and result](images/sql_q13_ar_aging_by_payer.png)
+
+**Q20 - Payer scorecard: one row per insurance payer with a composite rank**
+
+![Q20 SQL query and result](images/sql_q20_payer_scorecard.png)
+
+**Q21 - Aetna prior authorization: did CO-197 denials change after July 2025, and on which services?**
+
+![Q21 SQL query and result](images/sql_q21_aetna_prior_auth.png)
 
 ## Sample SQL
 
