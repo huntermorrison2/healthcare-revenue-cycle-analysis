@@ -1,0 +1,17 @@
+provider_id,department,credential
+PRV-101,Primary Care,MD
+PRV-102,Primary Care,DO
+PRV-103,Primary Care,MD
+PRV-104,Primary Care,NP
+PRV-201,Cardiology,MD
+PRV-202,Cardiology,MD
+PRV-301,Orthopedics,MD
+PRV-302,Orthopedics,MD
+PRV-303,Orthopedics,PA-C
+PRV-401,Behavioral Health,MD
+PRV-402,Behavioral Health,PsyD
+PRV-403,Behavioral Health,LCSW
+PRV-501,Radiology,MD
+PRV-502,Radiology,MD
+PRV-601,Gastroenterology,MD
+PRV-602,Gastroenterology,MD

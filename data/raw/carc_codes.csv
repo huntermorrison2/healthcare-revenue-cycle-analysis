@@ -1,0 +1,13 @@
+carc_code,group_code,carc_description,denial_category,preventable,typical_resolution
+CO-16,CO,Claim lacks information or has submission/billing error(s),Registration / eligibility,Yes,Corrected claim
+CO-22,CO,Care may be covered by another payer per coordination of benefits,Registration / eligibility,Yes,Corrected claim
+CO-27,CO,Expenses incurred after coverage terminated,Registration / eligibility,Yes,Corrected claim
+CO-197,CO,Precertification/authorization/notification absent,Authorization,Yes,Formal appeal
+CO-50,CO,Non-covered: not deemed a medical necessity by the payer,Clinical / medical necessity,No,Formal appeal
+CO-97,CO,Benefit included in payment for another service (bundling),Coding,Yes,Corrected claim
+CO-18,CO,Exact duplicate claim/service,Billing process,Yes,Corrected claim
+CO-29,CO,The time limit for filing has expired,Timely filing,Yes,Formal appeal
+CO-45,CO,Charge exceeds fee schedule/maximum allowable (contractual adjustment),Not a denial,n/a,n/a
+PR-1,PR,Deductible amount,Patient responsibility,n/a,n/a
+PR-2,PR,Coinsurance amount,Patient responsibility,n/a,n/a
+PR-3,PR,Co-payment amount,Patient responsibility,n/a,n/a

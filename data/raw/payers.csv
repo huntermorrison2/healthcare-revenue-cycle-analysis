@@ -1,0 +1,9 @@
+payer_id,payer_name,payer_type,timely_filing_days
+P01,Medicare,Medicare,365
+P02,Medicaid,Medicaid,180
+P03,Humana Medicare Advantage,Medicare Advantage,180
+P04,BCBS,Commercial,180
+P05,Aetna,Commercial,90
+P06,UnitedHealthcare,Commercial,90
+P07,Cigna,Commercial,90
+P08,Self-pay,Self-pay,
