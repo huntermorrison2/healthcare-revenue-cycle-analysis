@@ -1,0 +1,52 @@
+table,rule,rows_affected
+reference tables,payers.csv: validated and copied unchanged (8 rows),0
+reference tables,providers.csv: validated and copied unchanged (16 rows),0
+reference tables,cpt_codes.csv: validated and copied unchanged (29 rows),0
+reference tables,carc_codes.csv: validated and copied unchanged (12 rows),0
+claims,Rows read from data/raw/claims.csv,20886
+claims,Removed exact duplicate rows,226
+claims,Trimmed leading/trailing whitespace (rows with at least one padded field),1494
+claims,"Standardized payer name aliases/casing to the payer master (e.g. 'UHC', ' bcbs ' -> canonical)",1525
+claims,Filled missing payer_type from the payer master,224
+claims,Standardized payer_type casing,639
+claims,"Standardized department aliases/casing (e.g. 'Ortho', 'BH', 'GI')",1193
+claims,"Standardized claim_status variants (e.g. 'PAID', 'Write off', 'In process')",1000
+claims,Reduced place_of_service labels to the 2-digit CMS POS code,2174
+claims,Filled missing cpt_category from the CPT reference table,318
+claims,"Converted non-ISO service_date values (MM/DD/YYYY, DD-Mon-YYYY) to ISO",4145
+claims,Converted non-ISO submission_date values to ISO,4114
+claims,Removed currency symbols/thousands separators from billed_amount,617
+claims,Negative billed_amount (sign error on export) -> absolute value,5
+claims,"Impossible patient age (> 110, e.g. placeholder DOB 1900-01-01, or DOB in the future) -> NULL",8
+claims,Missing patient DOB left as NULL patient_age (non-key field),216
+claims,Removed near-duplicate rows (same claim_id re-exported with different text formatting); kept first,82
+claims,Validation: submission_date before service_date (expected 0),0
+claims,Missing expected_amount on paid claims: derived from the remit (insurance paid + patient responsibility = allowed),95
+claims,Missing expected_amount on self-pay claims: billed less the posted self-pay discount,8
+claims,Missing expected_amount on unpaid/denied claims: billed x median allowed ratio for the same payer and CPT category (flagged expected_imputed = 1),10
+claims,patient_dob replaced by patient_age at service (minimum-necessary PHI principle); clean rows written,20578
+denials,Rows read,1689
+denials,Removed exact duplicate rows,16
+denials,"Standardized CARC code format ('CO197', 'co-197', '197' -> 'CO-197'; bare numbers default to group CO)",191
+denials,Replaced free-text denial descriptions with the standard CARC description,671
+denials,Converted non-ISO denial_date values to ISO,246
+denials,Removed orphan denials (claim_id not in claims),0
+denials,Clean rows written,1673
+payments,Rows read,34462
+payments,Removed exact duplicate rows (double-posted export lines),408
+payments,Standardized transaction_type casing,1021
+payments,Converted non-ISO payment_date values to ISO,5056
+payments,Blank amount fields set to 0.00 (field-level count),22416
+payments,Negative patient payment amounts (sign error; reversals are not used in this system) -> absolute value,7
+payments,Removed orphan transactions (claim_id not found in claims),5
+payments,Payment date before service date: year keyed one year early -> corrected (+1 year),8
+payments,Filled missing CARC on denial remits from the denial work-queue log,24
+payments,Removed rows with a repeated payment_id after normalization,0
+payments,Clean rows written,34049
+appeals,Rows read,765
+appeals,Removed exact duplicate rows,7
+appeals,Standardized outcome labels ('Won' -> Overturned; 'Denied'/'Lost' -> Upheld; 'In review' -> Pending),83
+appeals,Converted non-ISO appeal/decision dates to ISO (field-level count),237
+appeals,Removed currency formatting from recovered_amount,37
+appeals,Removed orphan appeals (claim_id not in claims),0
+appeals,Clean rows written,758

@@ -1,0 +1,1674 @@
+denial_id,claim_id,denial_date,carc_code,carc_description,denied_amount,denial_type
+DEN000001,CLM10003,2025-02-07,CO-16,Claim lacks information or has submission/billing error(s),99.57,Full
+DEN000002,CLM10008,2025-01-22,CO-50,Non-covered: not deemed a medical necessity by the payer,101.23,Full
+DEN000003,CLM10009,2025-01-23,CO-18,Exact duplicate claim/service,78.64,Full
+DEN000004,CLM10078,2025-02-06,CO-50,Non-covered: not deemed a medical necessity by the payer,68.9,Full
+DEN000005,CLM10165,2025-02-10,CO-18,Exact duplicate claim/service,139.89,Full
+DEN000006,CLM10244,2025-02-04,CO-16,Claim lacks information or has submission/billing error(s),95.84,Full
+DEN000007,CLM10251,2025-01-18,CO-50,Non-covered: not deemed a medical necessity by the payer,26.36,Partial
+DEN000008,CLM10268,2025-01-25,CO-16,Claim lacks information or has submission/billing error(s),15.24,Full
+DEN000009,CLM10274,2025-01-27,CO-97,Benefit included in payment for another service (bundling),444.99,Partial
+DEN000010,CLM10288,2025-02-01,CO-16,Claim lacks information or has submission/billing error(s),207.42,Full
+DEN000011,CLM10328,2025-02-05,CO-18,Exact duplicate claim/service,148.22,Full
+DEN000012,CLM10345,2025-01-30,CO-16,Claim lacks information or has submission/billing error(s),64.01,Full
+DEN000013,CLM10353,2025-02-27,CO-27,Expenses incurred after coverage terminated,78.5,Full
+DEN000014,CLM10366,2025-01-24,CO-50,Non-covered: not deemed a medical necessity by the payer,138.62,Full
+DEN000015,CLM10412,2025-02-03,CO-50,Non-covered: not deemed a medical necessity by the payer,152.64,Partial
+DEN000016,CLM10425,2025-02-04,CO-97,Benefit included in payment for another service (bundling),21.68,Partial
+DEN000017,CLM10431,2025-02-12,CO-50,Non-covered: not deemed a medical necessity by the payer,140.46,Full
+DEN000018,CLM10458,2025-07-05,CO-29,The time limit for filing has expired,154.51,Full
+DEN000019,CLM10462,2025-01-22,CO-16,Claim lacks information or has submission/billing error(s),1117.1,Full
+DEN000020,CLM10479,2025-01-26,CO-50,Non-covered: not deemed a medical necessity by the payer,99.56,Full
+DEN000021,CLM10489,2025-02-05,CO-50,Non-covered: not deemed a medical necessity by the payer,276.15,Partial
+DEN000022,CLM10562,2025-02-09,CO-97,Benefit included in payment for another service (bundling),68.7,Partial
+DEN000023,CLM10630,2025-05-29,CO-29,The time limit for filing has expired,91.4,Full
+DEN000024,CLM10666,2025-05-31,CO-29,The time limit for filing has expired,984.43,Full
+DEN000025,CLM10669,2025-02-09,CO-16,Claim lacks information or has submission/billing error(s),1882.18,Full
+DEN000026,CLM10719,2025-02-18,CO-50,Non-covered: not deemed a medical necessity by the payer,131.48,Full
+DEN000027,CLM10730,2025-01-30,CO-50,Non-covered: not deemed a medical necessity by the payer,174.77,Partial
+DEN000028,CLM10750,2025-06-27,CO-29,The time limit for filing has expired,143.58,Full
+DEN000029,CLM10753,2025-01-28,CO-50,Non-covered: not deemed a medical necessity by the payer,210.96,Full
+DEN000030,CLM10766,2025-05-13,CO-29,The time limit for filing has expired,194.74,Full
+DEN000031,CLM10776,2025-02-22,CO-16,Claim lacks information or has submission/billing error(s),66.5,Full
+DEN000032,CLM10795,2025-08-17,CO-29,The time limit for filing has expired,143.79,Full
+DEN000033,CLM11040,2025-02-14,CO-50,Non-covered: not deemed a medical necessity by the payer,83.18,Partial
+DEN000034,CLM11113,2025-02-24,CO-197,Precertification/authorization/notification absent,1059.14,Full
+DEN000035,CLM11124,2025-07-10,CO-29,The time limit for filing has expired,57.49,Full
+DEN000036,CLM11135,2025-02-21,CO-16,Claim lacks information or has submission/billing error(s),79.32,Full
+DEN000037,CLM11136,2025-02-27,CO-27,Expenses incurred after coverage terminated,67.94,Full
+DEN000038,CLM11172,2025-02-07,CO-16,Claim lacks information or has submission/billing error(s),152.48,Full
+DEN000039,CLM11214,2025-03-20,CO-197,Precertification/authorization/notification absent,59.24,Full
+DEN000040,CLM11220,2025-02-07,CO-197,Precertification/authorization/notification absent,434.04,Full
+DEN000041,CLM11294,2025-02-07,CO-22,Care may be covered by another payer per coordination of benefits,1001.75,Full
+DEN000042,CLM11299,2025-02-11,CO-97,Benefit included in payment for another service (bundling),11.09,Partial
+DEN000043,CLM11313,2025-02-09,CO-16,Claim lacks information or has submission/billing error(s),1148.02,Full
+DEN000044,CLM11338,2025-03-11,CO-97,Benefit included in payment for another service (bundling),43.34,Partial
+DEN000045,CLM11371,2025-02-16,CO-27,Expenses incurred after coverage terminated,100.07,Full
+DEN000046,CLM11388,2025-03-18,CO-97,Benefit included in payment for another service (bundling),19.86,Partial
+DEN000047,CLM11416,2025-03-10,CO-22,Care may be covered by another payer per coordination of benefits,752.22,Full
+DEN000048,CLM11434,2025-07-15,CO-29,The time limit for filing has expired,152.89,Full
+DEN000049,CLM11477,2025-02-13,CO-50,Non-covered: not deemed a medical necessity by the payer,268.93,Full
+DEN000050,CLM11499,2025-02-26,CO-27,Expenses incurred after coverage terminated,22.88,Full
+DEN000051,CLM11534,2025-02-22,CO-18,Exact duplicate claim/service,100.21,Full
+DEN000052,CLM11536,2025-02-23,CO-27,Expenses incurred after coverage terminated,110.31,Full
+DEN000053,CLM11537,2025-02-22,CO-22,Care may be covered by another payer per coordination of benefits,115.05,Full
+DEN000054,CLM11554,2025-03-04,CO-97,Benefit included in payment for another service (bundling),32.55,Partial
+DEN000055,CLM11561,2025-08-09,CO-16,Claim lacks information or has submission/billing error(s),34.88,Full
+DEN000056,CLM11595,2025-02-28,CO-197,Precertification/authorization/notification absent,148.67,Full
+DEN000057,CLM11611,2025-02-26,CO-50,Non-covered: not deemed a medical necessity by the payer,45.4,Full
+DEN000058,CLM11658,2025-03-11,CO-22,Care may be covered by another payer per coordination of benefits,876.37,Full
+DEN000059,CLM11662,2025-02-20,CO-27,Expenses incurred after coverage terminated,99.0,Full
+DEN000060,CLM11680,2025-02-18,CO-16,Claim lacks information or has submission/billing error(s),580.25,Full
+DEN000061,CLM11725,2025-02-15,CO-16,Claim lacks information or has submission/billing error(s),244.27,Full
+DEN000062,CLM11794,2025-03-09,CO-22,Care may be covered by another payer per coordination of benefits,36.38,Full
+DEN000063,CLM11878,2025-03-03,CO-16,Claim lacks information or has submission/billing error(s),135.06,Full
+DEN000064,CLM11879,2025-03-10,CO-16,Claim lacks information or has submission/billing error(s),109.22,Full
+DEN000065,CLM11889,2025-06-13,CO-18,Exact duplicate claim/service,1171.02,Full
+DEN000066,CLM11918,2025-07-01,CO-29,The time limit for filing has expired,19.91,Full
+DEN000067,CLM11934,2025-02-21,CO-50,Non-covered: not deemed a medical necessity by the payer,6.49,Partial
+DEN000068,CLM11969,2025-02-25,CO-50,Non-covered: not deemed a medical necessity by the payer,70.92,Full
+DEN000069,CLM11971,2025-03-11,CO-50,Non-covered: not deemed a medical necessity by the payer,37.74,Partial
+DEN000070,CLM11986,2025-03-01,CO-22,Care may be covered by another payer per coordination of benefits,151.48,Full
+DEN000071,CLM12019,2025-03-16,CO-22,Care may be covered by another payer per coordination of benefits,757.95,Full
+DEN000072,CLM12025,2025-02-17,CO-50,Non-covered: not deemed a medical necessity by the payer,748.67,Full
+DEN000073,CLM12036,2025-02-25,CO-16,Claim lacks information or has submission/billing error(s),92.58,Full
+DEN000074,CLM12043,2025-03-07,CO-16,Claim lacks information or has submission/billing error(s),206.15,Full
+DEN000075,CLM12101,2025-04-05,CO-97,Benefit included in payment for another service (bundling),221.96,Partial
+DEN000076,CLM12132,2025-09-23,CO-29,The time limit for filing has expired,108.88,Full
+DEN000077,CLM12162,2025-03-04,CO-16,Claim lacks information or has submission/billing error(s),419.56,Full
+DEN000078,CLM12163,2025-03-17,CO-97,Benefit included in payment for another service (bundling),49.17,Partial
+DEN000079,CLM12169,2025-02-27,CO-50,Non-covered: not deemed a medical necessity by the payer,63.72,Partial
+DEN000080,CLM12184,2025-02-20,CO-22,Care may be covered by another payer per coordination of benefits,99.59,Full
+DEN000081,CLM12234,2025-02-23,CO-50,Non-covered: not deemed a medical necessity by the payer,37.4,Partial
+DEN000082,CLM12291,2025-09-23,CO-29,The time limit for filing has expired,146.27,Full
+DEN000083,CLM12303,2025-07-13,CO-29,The time limit for filing has expired,1412.63,Full
+DEN000084,CLM12308,2025-03-04,CO-16,Claim lacks information or has submission/billing error(s),174.1,Full
+DEN000085,CLM12313,2025-02-25,CO-197,Precertification/authorization/notification absent,1008.5,Full
+DEN000086,CLM12342,2025-02-23,CO-27,Expenses incurred after coverage terminated,38.82,Full
+DEN000087,CLM12367,2025-03-17,CO-18,Exact duplicate claim/service,79.75,Full
+DEN000088,CLM12378,2025-02-27,CO-50,Non-covered: not deemed a medical necessity by the payer,12.2,Partial
+DEN000089,CLM12381,2025-03-13,CO-50,Non-covered: not deemed a medical necessity by the payer,32.73,Partial
+DEN000090,CLM12401,2025-03-05,CO-18,Exact duplicate claim/service,282.74,Full
+DEN000091,CLM12411,2025-02-22,CO-27,Expenses incurred after coverage terminated,123.35,Full
+DEN000092,CLM12533,2025-03-24,CO-50,Non-covered: not deemed a medical necessity by the payer,172.28,Full
+DEN000093,CLM12619,2025-03-20,CO-97,Benefit included in payment for another service (bundling),16.34,Partial
+DEN000094,CLM12667,2025-03-13,CO-18,Exact duplicate claim/service,148.35,Full
+DEN000095,CLM12750,2025-08-18,CO-29,The time limit for filing has expired,20.29,Full
+DEN000096,CLM12764,2025-03-19,CO-50,Non-covered: not deemed a medical necessity by the payer,290.69,Partial
+DEN000097,CLM12783,2025-03-21,CO-22,Care may be covered by another payer per coordination of benefits,2003.77,Full
+DEN000098,CLM12787,2025-07-13,CO-29,The time limit for filing has expired,199.75,Full
+DEN000099,CLM12820,2025-03-24,CO-50,Non-covered: not deemed a medical necessity by the payer,654.59,Full
+DEN000100,CLM12822,2025-03-15,CO-22,Care may be covered by another payer per coordination of benefits,31.9,Full
+DEN000101,CLM12824,2025-03-06,CO-50,Non-covered: not deemed a medical necessity by the payer,779.04,Full
+DEN000102,CLM12831,2025-05-15,CO-16,Claim lacks information or has submission/billing error(s),60.79,Full
+DEN000103,CLM12870,2025-03-18,CO-16,Claim lacks information or has submission/billing error(s),108.87,Full
+DEN000104,CLM13130,2025-03-23,CO-97,Benefit included in payment for another service (bundling),44.67,Partial
+DEN000105,CLM13138,2025-03-12,CO-16,Claim lacks information or has submission/billing error(s),891.45,Full
+DEN000106,CLM13153,2025-03-17,CO-22,Care may be covered by another payer per coordination of benefits,140.86,Full
+DEN000107,CLM13198,2025-03-20,CO-50,Non-covered: not deemed a medical necessity by the payer,36.56,Full
+DEN000108,CLM13264,2025-10-07,CO-29,The time limit for filing has expired,108.44,Full
+DEN000109,CLM13287,2025-03-31,CO-16,Claim lacks information or has submission/billing error(s),214.63,Full
+DEN000110,CLM13308,2025-08-21,CO-29,The time limit for filing has expired,943.73,Full
+DEN000111,CLM13320,2025-04-02,CO-97,Benefit included in payment for another service (bundling),15.23,Partial
+DEN000112,CLM13361,2025-08-17,CO-29,The time limit for filing has expired,142.32,Full
+DEN000113,CLM13369,2025-03-12,CO-97,Benefit included in payment for another service (bundling),222.27,Partial
+DEN000114,CLM13372,2025-03-17,CO-50,Non-covered: not deemed a medical necessity by the payer,2673.31,Full
+DEN000115,CLM13376,2025-03-14,CO-50,Non-covered: not deemed a medical necessity by the payer,5.73,Partial
+DEN000116,CLM13380,2025-04-02,CO-16,Claim lacks information or has submission/billing error(s),146.78,Full
+DEN000117,CLM13395,2025-03-18,CO-97,Benefit included in payment for another service (bundling),102.63,Partial
+DEN000118,CLM13399,2025-03-14,CO-18,Exact duplicate claim/service,76.57,Full
+DEN000119,CLM13402,2025-03-26,CO-27,Expenses incurred after coverage terminated,81.81,Full
+DEN000120,CLM13433,2025-03-14,CO-22,Care may be covered by another payer per coordination of benefits,15.88,Full
+DEN000121,CLM13446,2025-04-11,CO-16,Claim lacks information or has submission/billing error(s),184.82,Full
+DEN000122,CLM13454,2025-04-01,CO-197,Precertification/authorization/notification absent,673.19,Full
+DEN000123,CLM13492,2025-03-31,CO-97,Benefit included in payment for another service (bundling),491.71,Partial
+DEN000124,CLM13498,2025-03-16,CO-16,Claim lacks information or has submission/billing error(s),48.03,Full
+DEN000125,CLM13509,2025-04-09,CO-16,Claim lacks information or has submission/billing error(s),142.08,Full
+DEN000126,CLM13513,2025-03-22,CO-50,Non-covered: not deemed a medical necessity by the payer,151.12,Full
+DEN000127,CLM13548,2025-04-02,CO-22,Care may be covered by another payer per coordination of benefits,85.89,Full
+DEN000128,CLM13564,2025-04-04,CO-16,Claim lacks information or has submission/billing error(s),323.79,Full
+DEN000129,CLM13575,2025-03-23,CO-50,Non-covered: not deemed a medical necessity by the payer,9.17,Partial
+DEN000130,CLM13634,2025-03-25,CO-50,Non-covered: not deemed a medical necessity by the payer,1214.53,Full
+DEN000131,CLM13689,2025-09-14,CO-29,The time limit for filing has expired,341.31,Full
+DEN000132,CLM13701,2025-03-19,CO-16,Claim lacks information or has submission/billing error(s),195.49,Full
+DEN000133,CLM13719,2025-03-27,CO-22,Care may be covered by another payer per coordination of benefits,69.6,Full
+DEN000134,CLM13720,2025-03-31,CO-50,Non-covered: not deemed a medical necessity by the payer,68.47,Full
+DEN000135,CLM13747,2025-03-19,CO-97,Benefit included in payment for another service (bundling),11.26,Partial
+DEN000136,CLM13771,2025-04-08,CO-97,Benefit included in payment for another service (bundling),27.64,Partial
+DEN000137,CLM13784,2025-10-17,CO-29,The time limit for filing has expired,68.58,Full
+DEN000138,CLM13833,2025-03-21,CO-27,Expenses incurred after coverage terminated,187.47,Full
+DEN000139,CLM13838,2025-04-16,CO-197,Precertification/authorization/notification absent,724.98,Full
+DEN000140,CLM13867,2025-03-24,CO-22,Care may be covered by another payer per coordination of benefits,105.97,Full
+DEN000141,CLM13888,2025-03-24,CO-16,Claim lacks information or has submission/billing error(s),101.12,Full
+DEN000142,CLM13915,2025-11-03,CO-29,The time limit for filing has expired,108.77,Full
+DEN000143,CLM13921,2025-04-24,CO-27,Expenses incurred after coverage terminated,181.62,Full
+DEN000144,CLM13962,2025-09-10,CO-29,The time limit for filing has expired,167.52,Full
+DEN000145,CLM13970,2025-04-15,CO-16,Claim lacks information or has submission/billing error(s),33.42,Full
+DEN000146,CLM13981,2025-08-11,CO-29,The time limit for filing has expired,144.62,Full
+DEN000147,CLM13982,2025-04-03,CO-50,Non-covered: not deemed a medical necessity by the payer,299.85,Partial
+DEN000148,CLM14015,2025-04-14,CO-197,Precertification/authorization/notification absent,1237.02,Full
+DEN000149,CLM14016,2025-04-04,CO-22,Care may be covered by another payer per coordination of benefits,136.56,Full
+DEN000150,CLM14025,2025-03-20,CO-16,Claim lacks information or has submission/billing error(s),151.38,Full
+DEN000151,CLM14032,2025-06-23,CO-29,The time limit for filing has expired,1110.85,Full
+DEN000152,CLM14040,2025-04-26,CO-16,Claim lacks information or has submission/billing error(s),90.35,Full
+DEN000153,CLM14042,2025-04-12,CO-50,Non-covered: not deemed a medical necessity by the payer,69.26,Full
+DEN000154,CLM14104,2025-04-22,CO-16,Claim lacks information or has submission/billing error(s),56.03,Full
+DEN000155,CLM14114,2025-03-22,CO-50,Non-covered: not deemed a medical necessity by the payer,65.46,Partial
+DEN000156,CLM14117,2025-04-10,CO-197,Precertification/authorization/notification absent,2293.62,Full
+DEN000157,CLM14147,2025-04-03,CO-50,Non-covered: not deemed a medical necessity by the payer,1016.78,Full
+DEN000158,CLM14161,2025-04-13,CO-16,Claim lacks information or has submission/billing error(s),19.86,Full
+DEN000159,CLM14168,2025-04-02,CO-27,Expenses incurred after coverage terminated,96.12,Full
+DEN000160,CLM14209,2025-10-31,CO-29,The time limit for filing has expired,78.27,Full
+DEN000161,CLM14226,2025-09-08,CO-29,The time limit for filing has expired,27.81,Full
+DEN000162,CLM14230,2025-04-01,CO-97,Benefit included in payment for another service (bundling),14.79,Partial
+DEN000163,CLM14234,2025-04-25,CO-197,Precertification/authorization/notification absent,893.03,Full
+DEN000164,CLM14271,2025-04-08,CO-50,Non-covered: not deemed a medical necessity by the payer,35.01,Partial
+DEN000165,CLM14285,2025-10-04,CO-29,The time limit for filing has expired,201.58,Full
+DEN000166,CLM14294,2025-04-13,CO-22,Care may be covered by another payer per coordination of benefits,859.01,Full
+DEN000167,CLM14330,2025-04-06,CO-197,Precertification/authorization/notification absent,1134.02,Full
+DEN000168,CLM14344,2025-03-22,CO-27,Expenses incurred after coverage terminated,7.08,Full
+DEN000169,CLM14358,2025-04-04,CO-16,Claim lacks information or has submission/billing error(s),166.6,Full
+DEN000170,CLM14417,2025-04-01,CO-22,Care may be covered by another payer per coordination of benefits,898.14,Full
+DEN000171,CLM14419,2025-04-15,CO-22,Care may be covered by another payer per coordination of benefits,28.65,Full
+DEN000172,CLM14452,2025-04-21,CO-197,Precertification/authorization/notification absent,689.45,Full
+DEN000173,CLM14454,2025-04-07,CO-18,Exact duplicate claim/service,34.3,Full
+DEN000174,CLM14456,2025-04-06,CO-16,Claim lacks information or has submission/billing error(s),95.55,Full
+DEN000175,CLM14471,2025-11-07,CO-29,The time limit for filing has expired,61.08,Full
+DEN000176,CLM14486,2025-04-19,CO-16,Claim lacks information or has submission/billing error(s),104.16,Full
+DEN000177,CLM14506,2025-04-09,CO-18,Exact duplicate claim/service,870.81,Full
+DEN000178,CLM14526,2025-03-31,CO-16,Claim lacks information or has submission/billing error(s),217.76,Full
+DEN000179,CLM14620,2025-05-11,CO-16,Claim lacks information or has submission/billing error(s),105.05,Full
+DEN000180,CLM14628,2025-03-29,CO-50,Non-covered: not deemed a medical necessity by the payer,203.93,Full
+DEN000181,CLM14642,2025-03-31,CO-50,Non-covered: not deemed a medical necessity by the payer,102.26,Full
+DEN000182,CLM14688,2025-04-01,CO-27,Expenses incurred after coverage terminated,136.63,Full
+DEN000183,CLM14699,2025-04-22,CO-16,Claim lacks information or has submission/billing error(s),67.81,Full
+DEN000184,CLM14717,2025-04-09,CO-22,Care may be covered by another payer per coordination of benefits,101.39,Full
+DEN000185,CLM14737,2025-04-13,CO-50,Non-covered: not deemed a medical necessity by the payer,201.72,Full
+DEN000186,CLM14776,2025-04-04,CO-16,Claim lacks information or has submission/billing error(s),66.5,Full
+DEN000187,CLM14781,2025-03-30,CO-50,Non-covered: not deemed a medical necessity by the payer,136.49,Full
+DEN000188,CLM14787,2025-04-23,CO-27,Expenses incurred after coverage terminated,10.8,Full
+DEN000189,CLM14794,2025-05-03,CO-97,Benefit included in payment for another service (bundling),13.22,Partial
+DEN000190,CLM14811,2025-04-07,CO-50,Non-covered: not deemed a medical necessity by the payer,102.56,Full
+DEN000191,CLM14818,2025-08-11,CO-29,The time limit for filing has expired,143.94,Full
+DEN000192,CLM14841,2025-05-04,CO-16,Claim lacks information or has submission/billing error(s),128.46,Full
+DEN000193,CLM14842,2025-04-27,CO-197,Precertification/authorization/notification absent,99.81,Full
+DEN000194,CLM14866,2025-04-08,CO-97,Benefit included in payment for another service (bundling),50.66,Partial
+DEN000195,CLM14881,2025-04-21,CO-16,Claim lacks information or has submission/billing error(s),1343.11,Full
+DEN000196,CLM14885,2025-04-09,CO-16,Claim lacks information or has submission/billing error(s),140.48,Full
+DEN000197,CLM14886,2025-04-12,CO-22,Care may be covered by another payer per coordination of benefits,68.85,Full
+DEN000198,CLM14898,2025-04-14,CO-27,Expenses incurred after coverage terminated,68.02,Full
+DEN000199,CLM14902,2025-11-29,CO-29,The time limit for filing has expired,92.48,Full
+DEN000200,CLM14971,2025-04-09,CO-16,Claim lacks information or has submission/billing error(s),133.81,Full
+DEN000201,CLM15022,2025-04-10,CO-16,Claim lacks information or has submission/billing error(s),100.66,Full
+DEN000202,CLM15023,2025-07-25,CO-29,The time limit for filing has expired,56.57,Full
+DEN000203,CLM15087,2025-04-18,CO-97,Benefit included in payment for another service (bundling),25.05,Partial
+DEN000204,CLM15100,2025-05-07,CO-16,Claim lacks information or has submission/billing error(s),636.98,Full
+DEN000205,CLM15114,2025-07-07,CO-16,Claim lacks information or has submission/billing error(s),135.11,Full
+DEN000206,CLM15129,2025-05-10,CO-16,Claim lacks information or has submission/billing error(s),2283.09,Full
+DEN000207,CLM15134,2025-04-28,CO-16,Claim lacks information or has submission/billing error(s),493.36,Full
+DEN000208,CLM15137,2025-04-13,CO-27,Expenses incurred after coverage terminated,143.97,Full
+DEN000209,CLM15150,2025-05-03,CO-27,Expenses incurred after coverage terminated,59.05,Full
+DEN000210,CLM15157,2025-10-18,CO-29,The time limit for filing has expired,151.86,Full
+DEN000211,CLM15167,2025-04-22,CO-22,Care may be covered by another payer per coordination of benefits,882.53,Full
+DEN000212,CLM15169,2025-04-15,CO-22,Care may be covered by another payer per coordination of benefits,98.96,Full
+DEN000213,CLM15174,2025-04-13,CO-16,Claim lacks information or has submission/billing error(s),139.16,Full
+DEN000214,CLM15247,2025-04-26,CO-22,Care may be covered by another payer per coordination of benefits,137.16,Full
+DEN000215,CLM15254,2025-04-28,CO-197,Precertification/authorization/notification absent,58.76,Full
+DEN000216,CLM15273,2025-09-01,CO-29,The time limit for filing has expired,16.61,Full
+DEN000217,CLM15274,2025-05-15,CO-50,Non-covered: not deemed a medical necessity by the payer,180.6,Full
+DEN000218,CLM15314,2025-04-26,CO-22,Care may be covered by another payer per coordination of benefits,131.91,Full
+DEN000219,CLM15337,2025-04-29,CO-18,Exact duplicate claim/service,136.18,Full
+DEN000220,CLM15374,2025-04-23,CO-16,Claim lacks information or has submission/billing error(s),802.67,Full
+DEN000221,CLM15397,2025-04-21,CO-16,Claim lacks information or has submission/billing error(s),65.63,Full
+DEN000222,CLM15438,2025-11-20,CO-29,The time limit for filing has expired,2247.36,Full
+DEN000223,CLM15448,2025-11-13,CO-29,The time limit for filing has expired,96.99,Full
+DEN000224,CLM15531,2025-04-28,CO-27,Expenses incurred after coverage terminated,1248.22,Full
+DEN000225,CLM15532,2025-09-22,CO-29,The time limit for filing has expired,155.13,Full
+DEN000226,CLM15544,2025-05-06,CO-18,Exact duplicate claim/service,17.54,Full
+DEN000227,CLM15548,2025-04-29,CO-50,Non-covered: not deemed a medical necessity by the payer,72.95,Full
+DEN000228,CLM15575,2025-09-08,CO-29,The time limit for filing has expired,197.2,Full
+DEN000229,CLM15590,2025-08-10,CO-29,The time limit for filing has expired,142.51,Full
+DEN000230,CLM15610,2025-05-11,CO-16,Claim lacks information or has submission/billing error(s),771.47,Full
+DEN000231,CLM15616,2025-05-14,CO-197,Precertification/authorization/notification absent,1247.03,Full
+DEN000232,CLM15689,2025-05-05,CO-27,Expenses incurred after coverage terminated,83.7,Full
+DEN000233,CLM15718,2025-04-28,CO-16,Claim lacks information or has submission/billing error(s),197.06,Full
+DEN000234,CLM15722,2025-04-23,CO-16,Claim lacks information or has submission/billing error(s),92.81,Full
+DEN000235,CLM15836,2025-05-16,CO-197,Precertification/authorization/notification absent,944.87,Full
+DEN000236,CLM15843,2025-04-29,CO-50,Non-covered: not deemed a medical necessity by the payer,735.2,Full
+DEN000237,CLM15846,2025-05-01,CO-22,Care may be covered by another payer per coordination of benefits,70.18,Full
+DEN000238,CLM15848,2025-09-04,CO-29,The time limit for filing has expired,49.6,Full
+DEN000239,CLM15897,2025-05-14,CO-16,Claim lacks information or has submission/billing error(s),1411.18,Full
+DEN000240,CLM15945,2025-05-17,CO-16,Claim lacks information or has submission/billing error(s),73.6,Full
+DEN000241,CLM15963,2025-05-06,CO-197,Precertification/authorization/notification absent,100.14,Full
+DEN000242,CLM15967,2025-04-24,CO-22,Care may be covered by another payer per coordination of benefits,203.98,Full
+DEN000243,CLM15996,2025-04-23,CO-16,Claim lacks information or has submission/billing error(s),2219.06,Full
+DEN001577,CLM47022,2026-10-12,CO-197,Precertification/authorization/notification absent,161.12,Full
+DEN000244,CLM15998,2025-05-04,CO-16,Claim lacks information or has submission/billing error(s),185.42,Full
+DEN000245,CLM16027,2025-05-06,CO-18,Exact duplicate claim/service,107.07,Full
+DEN000246,CLM16046,2025-05-11,CO-50,Non-covered: not deemed a medical necessity by the payer,107.99,Full
+DEN000247,CLM16060,2025-08-17,CO-29,The time limit for filing has expired,97.74,Full
+DEN000248,CLM16088,2025-05-09,CO-197,Precertification/authorization/notification absent,1033.55,Full
+DEN000249,CLM16098,2025-05-18,CO-22,Care may be covered by another payer per coordination of benefits,132.26,Full
+DEN000250,CLM16112,2025-07-22,CO-29,The time limit for filing has expired,19.56,Full
+DEN000251,CLM16118,2025-04-21,CO-22,Care may be covered by another payer per coordination of benefits,103.39,Full
+DEN000252,CLM16175,2025-05-08,CO-197,Precertification/authorization/notification absent,1009.5,Full
+DEN000253,CLM16183,2025-05-05,CO-22,Care may be covered by another payer per coordination of benefits,103.74,Full
+DEN000254,CLM16192,2025-04-27,CO-97,Benefit included in payment for another service (bundling),289.17,Partial
+DEN000255,CLM16253,2025-05-05,CO-16,Claim lacks information or has submission/billing error(s),102.32,Full
+DEN000256,CLM16254,2025-05-14,CO-16,Claim lacks information or has submission/billing error(s),143.65,Full
+DEN000257,CLM16285,2025-09-19,CO-29,The time limit for filing has expired,119.26,Full
+DEN000258,CLM16312,2025-05-10,CO-16,Claim lacks information or has submission/billing error(s),1090.88,Full
+DEN000259,CLM16335,2025-05-24,CO-50,Non-covered: not deemed a medical necessity by the payer,9.35,Full
+DEN000260,CLM16357,2025-05-09,CO-22,Care may be covered by another payer per coordination of benefits,123.39,Full
+DEN000261,CLM16363,2025-04-30,CO-16,Claim lacks information or has submission/billing error(s),117.99,Full
+DEN000262,CLM16422,2025-04-29,CO-50,Non-covered: not deemed a medical necessity by the payer,47.42,Partial
+DEN000263,CLM16446,2025-05-06,CO-97,Benefit included in payment for another service (bundling),288.7,Partial
+DEN000264,CLM16525,2025-05-18,CO-22,Care may be covered by another payer per coordination of benefits,110.77,Full
+DEN000265,CLM16612,2025-06-28,CO-50,Non-covered: not deemed a medical necessity by the payer,62.75,Full
+DEN000266,CLM16738,2025-05-15,CO-50,Non-covered: not deemed a medical necessity by the payer,75.5,Partial
+DEN000267,CLM16742,2025-05-25,CO-18,Exact duplicate claim/service,179.51,Full
+DEN000268,CLM16749,2025-05-17,CO-16,Claim lacks information or has submission/billing error(s),121.35,Full
+DEN000269,CLM16751,2025-05-13,CO-22,Care may be covered by another payer per coordination of benefits,1613.03,Full
+DEN000270,CLM16792,2025-06-09,CO-22,Care may be covered by another payer per coordination of benefits,97.97,Full
+DEN000271,CLM16832,2025-05-20,CO-50,Non-covered: not deemed a medical necessity by the payer,141.93,Full
+DEN000272,CLM16907,2025-05-15,CO-27,Expenses incurred after coverage terminated,13.41,Full
+DEN000273,CLM16962,2025-05-29,CO-18,Exact duplicate claim/service,54.09,Full
+DEN000274,CLM16993,2025-05-17,CO-22,Care may be covered by another payer per coordination of benefits,64.03,Full
+DEN000275,CLM17013,2025-12-07,CO-29,The time limit for filing has expired,185.41,Full
+DEN000276,CLM17020,2025-06-11,CO-16,Claim lacks information or has submission/billing error(s),142.63,Full
+DEN000277,CLM17026,2025-06-03,CO-50,Non-covered: not deemed a medical necessity by the payer,1038.26,Full
+DEN000425,CLM20303,2025-07-22,CO-16,Claim lacks information or has submission/billing error(s),152.84,Full
+DEN000278,CLM17031,2025-05-28,CO-97,Benefit included in payment for another service (bundling),9.99,Partial
+DEN000279,CLM17036,2025-05-24,CO-16,Claim lacks information or has submission/billing error(s),217.92,Full
+DEN000280,CLM17073,2025-05-24,CO-27,Expenses incurred after coverage terminated,54.54,Full
+DEN000281,CLM17083,2025-11-24,CO-29,The time limit for filing has expired,52.46,Full
+DEN000282,CLM17109,2025-05-16,CO-50,Non-covered: not deemed a medical necessity by the payer,47.47,Partial
+DEN000283,CLM17113,2025-05-22,CO-22,Care may be covered by another payer per coordination of benefits,87.9,Full
+DEN000284,CLM17115,2025-05-25,CO-16,Claim lacks information or has submission/billing error(s),102.88,Full
+DEN000285,CLM17119,2025-09-11,CO-29,The time limit for filing has expired,134.2,Full
+DEN000286,CLM17146,2025-06-02,CO-16,Claim lacks information or has submission/billing error(s),68.33,Full
+DEN000287,CLM17150,2025-09-12,CO-29,The time limit for filing has expired,133.24,Full
+DEN000288,CLM17162,2025-05-19,CO-50,Non-covered: not deemed a medical necessity by the payer,13.68,Full
+DEN000289,CLM17176,2025-05-27,CO-97,Benefit included in payment for another service (bundling),12.57,Partial
+DEN000290,CLM17257,2025-05-26,CO-50,Non-covered: not deemed a medical necessity by the payer,20.03,Partial
+DEN000291,CLM17258,2025-06-13,CO-197,Precertification/authorization/notification absent,409.91,Full
+DEN000292,CLM17309,2025-06-16,CO-16,Claim lacks information or has submission/billing error(s),203.54,Full
+DEN000293,CLM17371,2025-05-28,CO-18,Exact duplicate claim/service,97.6,Full
+DEN000294,CLM17383,2025-10-29,CO-29,The time limit for filing has expired,335.55,Full
+DEN000295,CLM17413,2025-06-20,CO-16,Claim lacks information or has submission/billing error(s),6.65,Full
+DEN000296,CLM17416,2025-06-08,CO-50,Non-covered: not deemed a medical necessity by the payer,1980.87,Full
+DEN000297,CLM17435,2025-05-26,CO-16,Claim lacks information or has submission/billing error(s),443.93,Full
+DEN000298,CLM17446,2025-06-05,CO-27,Expenses incurred after coverage terminated,2992.07,Full
+DEN000299,CLM17448,2025-06-07,CO-16,Claim lacks information or has submission/billing error(s),1070.79,Full
+DEN000300,CLM17479,2025-09-24,CO-29,The time limit for filing has expired,140.14,Full
+DEN000387,CLM19538,2025-07-04,CO-22,Care may be covered by another payer per coordination of benefits,189.33,Full
+DEN000301,CLM17548,2025-06-02,CO-97,Benefit included in payment for another service (bundling),13.32,Partial
+DEN000302,CLM17566,2025-06-13,CO-50,Non-covered: not deemed a medical necessity by the payer,15.1,Partial
+DEN000303,CLM17578,2025-06-03,CO-197,Precertification/authorization/notification absent,393.74,Full
+DEN000304,CLM17636,2025-05-27,CO-50,Non-covered: not deemed a medical necessity by the payer,755.72,Full
+DEN000305,CLM17641,2025-06-08,CO-197,Precertification/authorization/notification absent,713.05,Full
+DEN000306,CLM17650,2025-06-11,CO-197,Precertification/authorization/notification absent,140.77,Full
+DEN000307,CLM17657,2025-06-03,CO-50,Non-covered: not deemed a medical necessity by the payer,185.93,Full
+DEN000308,CLM17662,2025-06-17,CO-97,Benefit included in payment for another service (bundling),180.08,Partial
+DEN000309,CLM17674,2025-05-31,CO-50,Non-covered: not deemed a medical necessity by the payer,5.71,Partial
+DEN000310,CLM17681,2025-05-31,CO-50,Non-covered: not deemed a medical necessity by the payer,216.82,Partial
+DEN000311,CLM17693,2025-06-23,CO-16,Claim lacks information or has submission/billing error(s),137.49,Full
+DEN000312,CLM17714,2025-06-06,CO-50,Non-covered: not deemed a medical necessity by the payer,1169.05,Full
+DEN000313,CLM17724,2025-05-28,CO-197,Precertification/authorization/notification absent,927.66,Full
+DEN000314,CLM17744,2025-05-29,CO-22,Care may be covered by another payer per coordination of benefits,64.95,Full
+DEN000315,CLM17763,2025-10-10,CO-29,The time limit for filing has expired,75.66,Full
+DEN000316,CLM17779,2025-12-20,CO-29,The time limit for filing has expired,142.92,Full
+DEN000317,CLM17785,2025-06-13,CO-27,Expenses incurred after coverage terminated,79.44,Full
+DEN000318,CLM17791,2025-06-16,CO-18,Exact duplicate claim/service,106.03,Full
+DEN000319,CLM17817,2025-06-30,CO-27,Expenses incurred after coverage terminated,538.7,Full
+DEN000320,CLM17855,2025-05-27,CO-27,Expenses incurred after coverage terminated,134.24,Full
+DEN000321,CLM17866,2025-06-09,CO-16,Claim lacks information or has submission/billing error(s),174.3,Full
+DEN000322,CLM17888,2025-12-15,CO-29,The time limit for filing has expired,164.87,Full
+DEN000323,CLM17963,2025-06-20,CO-50,Non-covered: not deemed a medical necessity by the payer,691.76,Full
+DEN000324,CLM17965,2025-05-30,CO-16,Claim lacks information or has submission/billing error(s),133.69,Full
+DEN000325,CLM18008,2025-06-03,CO-97,Benefit included in payment for another service (bundling),38.39,Partial
+DEN000326,CLM18013,2025-06-04,CO-27,Expenses incurred after coverage terminated,202.72,Full
+DEN000327,CLM18043,2025-06-02,CO-50,Non-covered: not deemed a medical necessity by the payer,18.6,Full
+DEN000328,CLM18083,2025-06-11,CO-50,Non-covered: not deemed a medical necessity by the payer,99.72,Full
+DEN000329,CLM18097,2025-12-10,CO-29,The time limit for filing has expired,750.46,Full
+DEN000330,CLM18113,2025-06-08,CO-50,Non-covered: not deemed a medical necessity by the payer,737.98,Full
+DEN000331,CLM18116,2025-06-01,CO-197,Precertification/authorization/notification absent,1022.76,Full
+DEN000332,CLM18127,2025-06-20,CO-197,Precertification/authorization/notification absent,969.95,Full
+DEN000333,CLM18141,2025-06-04,CO-50,Non-covered: not deemed a medical necessity by the payer,9.61,Partial
+DEN000334,CLM18148,2025-06-15,CO-97,Benefit included in payment for another service (bundling),36.35,Partial
+DEN000335,CLM18241,2025-06-19,CO-97,Benefit included in payment for another service (bundling),257.01,Partial
+DEN000336,CLM18255,2025-06-09,CO-16,Claim lacks information or has submission/billing error(s),659.09,Full
+DEN000337,CLM18299,2025-06-19,CO-16,Claim lacks information or has submission/billing error(s),95.9,Full
+DEN000338,CLM18327,2025-06-20,CO-22,Care may be covered by another payer per coordination of benefits,9.16,Full
+DEN000339,CLM18399,2025-06-16,CO-50,Non-covered: not deemed a medical necessity by the payer,665.52,Full
+DEN000340,CLM18404,2025-06-30,CO-197,Precertification/authorization/notification absent,976.17,Full
+DEN000341,CLM18416,2025-06-16,CO-50,Non-covered: not deemed a medical necessity by the payer,55.03,Partial
+DEN000342,CLM18523,2025-06-19,CO-22,Care may be covered by another payer per coordination of benefits,883.01,Full
+DEN000343,CLM18562,2025-06-18,CO-197,Precertification/authorization/notification absent,173.78,Full
+DEN000344,CLM18588,2025-07-17,CO-16,Claim lacks information or has submission/billing error(s),17.39,Full
+DEN000345,CLM18605,2025-06-13,CO-22,Care may be covered by another payer per coordination of benefits,923.75,Full
+DEN000346,CLM18612,2025-07-08,CO-16,Claim lacks information or has submission/billing error(s),7.22,Full
+DEN000347,CLM18635,2025-07-20,CO-16,Claim lacks information or has submission/billing error(s),188.12,Full
+DEN000348,CLM18656,2025-06-26,CO-50,Non-covered: not deemed a medical necessity by the payer,72.32,Full
+DEN000349,CLM18676,2025-11-03,CO-29,The time limit for filing has expired,125.23,Full
+DEN000350,CLM18678,2025-07-15,CO-50,Non-covered: not deemed a medical necessity by the payer,54.0,Full
+DEN000351,CLM18719,2025-06-19,CO-18,Exact duplicate claim/service,164.67,Full
+DEN000352,CLM18734,2025-06-21,CO-22,Care may be covered by another payer per coordination of benefits,744.22,Full
+DEN000353,CLM18751,2025-06-29,CO-97,Benefit included in payment for another service (bundling),406.14,Partial
+DEN000354,CLM18764,2025-12-02,CO-29,The time limit for filing has expired,134.25,Full
+DEN000355,CLM18772,2025-06-28,CO-16,Claim lacks information or has submission/billing error(s),549.2,Full
+DEN000356,CLM18794,2025-07-09,CO-27,Expenses incurred after coverage terminated,859.93,Full
+DEN000357,CLM18798,2025-06-23,CO-16,Claim lacks information or has submission/billing error(s),92.84,Full
+DEN000358,CLM18832,2025-06-28,CO-27,Expenses incurred after coverage terminated,108.73,Full
+DEN000359,CLM18841,2025-06-19,CO-50,Non-covered: not deemed a medical necessity by the payer,84.27,Full
+DEN000360,CLM18901,2025-07-04,CO-16,Claim lacks information or has submission/billing error(s),58.73,Full
+DEN000361,CLM18928,2025-06-21,CO-18,Exact duplicate claim/service,68.34,Full
+DEN000362,CLM18929,2025-07-05,CO-22,Care may be covered by another payer per coordination of benefits,147.85,Full
+DEN000363,CLM18930,2025-07-20,CO-50,Non-covered: not deemed a medical necessity by the payer,155.6,Full
+DEN000364,CLM18934,2026-01-24,CO-29,The time limit for filing has expired,80.2,Full
+DEN000365,CLM19030,2025-07-13,CO-22,Care may be covered by another payer per coordination of benefits,154.99,Full
+DEN000366,CLM19033,2025-06-22,CO-16,Claim lacks information or has submission/billing error(s),11.03,Full
+DEN000367,CLM19106,2025-06-25,CO-22,Care may be covered by another payer per coordination of benefits,42.91,Full
+DEN000368,CLM19112,2025-07-06,CO-16,Claim lacks information or has submission/billing error(s),141.61,Full
+DEN000369,CLM19115,2025-07-07,CO-27,Expenses incurred after coverage terminated,894.38,Full
+DEN000370,CLM19117,2025-07-09,CO-97,Benefit included in payment for another service (bundling),146.62,Partial
+DEN000371,CLM19166,2025-07-16,CO-16,Claim lacks information or has submission/billing error(s),888.25,Full
+DEN000372,CLM19184,2025-06-23,CO-50,Non-covered: not deemed a medical necessity by the payer,29.96,Partial
+DEN000373,CLM19185,2025-06-22,CO-27,Expenses incurred after coverage terminated,98.74,Full
+DEN000374,CLM19207,2025-07-27,CO-50,Non-covered: not deemed a medical necessity by the payer,28.51,Partial
+DEN001534,CLM45958,2026-09-24,CO-16,Claim lacks information or has submission/billing error(s),94.38,Full
+DEN000375,CLM19230,2025-06-29,CO-50,Non-covered: not deemed a medical necessity by the payer,904.62,Full
+DEN000376,CLM19255,2025-06-25,CO-50,Non-covered: not deemed a medical necessity by the payer,97.56,Full
+DEN000377,CLM19279,2025-07-01,CO-50,Non-covered: not deemed a medical necessity by the payer,116.82,Full
+DEN000378,CLM19357,2025-08-10,CO-50,Non-covered: not deemed a medical necessity by the payer,79.96,Full
+DEN000379,CLM19391,2025-07-19,CO-16,Claim lacks information or has submission/billing error(s),915.14,Full
+DEN000380,CLM19415,2025-06-29,CO-50,Non-covered: not deemed a medical necessity by the payer,251.89,Partial
+DEN000381,CLM19428,2026-02-21,CO-29,The time limit for filing has expired,77.5,Full
+DEN000382,CLM19439,2025-06-27,CO-22,Care may be covered by another payer per coordination of benefits,594.81,Full
+DEN000383,CLM19485,2025-07-04,CO-16,Claim lacks information or has submission/billing error(s),147.17,Full
+DEN000384,CLM19508,2025-07-08,CO-16,Claim lacks information or has submission/billing error(s),95.69,Full
+DEN000385,CLM19510,2025-07-23,CO-27,Expenses incurred after coverage terminated,104.67,Full
+DEN000386,CLM19512,2025-07-01,CO-27,Expenses incurred after coverage terminated,53.62,Full
+DEN000388,CLM19540,2025-12-06,CO-29,The time limit for filing has expired,212.91,Full
+DEN000389,CLM19551,2025-07-01,CO-50,Non-covered: not deemed a medical necessity by the payer,70.09,Full
+DEN000390,CLM19574,2025-08-06,CO-197,Precertification/authorization/notification absent,1295.31,Full
+DEN000391,CLM19594,2025-07-14,CO-50,Non-covered: not deemed a medical necessity by the payer,16.99,Full
+DEN000392,CLM19619,2025-07-04,CO-27,Expenses incurred after coverage terminated,56.5,Full
+DEN000393,CLM19623,2025-07-04,CO-16,Claim lacks information or has submission/billing error(s),95.0,Full
+DEN000394,CLM19677,2025-07-16,CO-97,Benefit included in payment for another service (bundling),35.41,Partial
+DEN000395,CLM19721,2025-07-02,CO-18,Exact duplicate claim/service,229.36,Full
+DEN000396,CLM19737,2025-07-08,CO-16,Claim lacks information or has submission/billing error(s),1631.44,Full
+DEN000397,CLM19776,2026-01-11,CO-29,The time limit for filing has expired,20.05,Full
+DEN000398,CLM19830,2025-07-16,CO-16,Claim lacks information or has submission/billing error(s),126.6,Full
+DEN000399,CLM19834,2025-07-22,CO-16,Claim lacks information or has submission/billing error(s),167.69,Full
+DEN000400,CLM19852,2025-12-31,CO-29,The time limit for filing has expired,229.44,Full
+DEN000401,CLM19858,2025-07-18,CO-16,Claim lacks information or has submission/billing error(s),74.04,Full
+DEN000402,CLM19877,2025-07-14,CO-22,Care may be covered by another payer per coordination of benefits,101.72,Full
+DEN000403,CLM19956,2025-07-26,CO-16,Claim lacks information or has submission/billing error(s),143.32,Full
+DEN000404,CLM19969,2025-07-18,CO-50,Non-covered: not deemed a medical necessity by the payer,305.96,Partial
+DEN000405,CLM19971,2025-07-26,CO-22,Care may be covered by another payer per coordination of benefits,105.57,Full
+DEN000406,CLM19978,2025-07-18,CO-27,Expenses incurred after coverage terminated,19.96,Full
+DEN000407,CLM19995,2025-07-14,CO-50,Non-covered: not deemed a medical necessity by the payer,184.02,Full
+DEN000408,CLM19996,2025-07-25,CO-18,Exact duplicate claim/service,1043.77,Full
+DEN000409,CLM20028,2025-07-18,CO-27,Expenses incurred after coverage terminated,717.06,Full
+DEN000410,CLM20038,2025-07-14,CO-22,Care may be covered by another payer per coordination of benefits,63.15,Full
+DEN000411,CLM20094,2025-07-17,CO-97,Benefit included in payment for another service (bundling),61.17,Partial
+DEN000412,CLM20096,2026-01-10,CO-29,The time limit for filing has expired,105.57,Full
+DEN000413,CLM20108,2025-07-30,CO-18,Exact duplicate claim/service,52.49,Full
+DEN000414,CLM20111,2025-07-13,CO-16,Claim lacks information or has submission/billing error(s),101.04,Full
+DEN000415,CLM20119,2025-07-07,CO-16,Claim lacks information or has submission/billing error(s),101.97,Full
+DEN000416,CLM20129,2025-08-02,CO-50,Non-covered: not deemed a medical necessity by the payer,154.53,Full
+DEN000417,CLM20155,2025-07-16,CO-50,Non-covered: not deemed a medical necessity by the payer,354.99,Partial
+DEN000418,CLM20163,2025-07-12,CO-97,Benefit included in payment for another service (bundling),344.54,Partial
+DEN000419,CLM20169,2025-07-09,CO-50,Non-covered: not deemed a medical necessity by the payer,59.22,Full
+DEN000420,CLM20182,2026-01-26,CO-29,The time limit for filing has expired,99.02,Full
+DEN000421,CLM20256,2025-07-26,CO-16,Claim lacks information or has submission/billing error(s),89.68,Full
+DEN000422,CLM20272,2025-07-28,CO-22,Care may be covered by another payer per coordination of benefits,99.11,Full
+DEN000423,CLM20299,2025-07-16,CO-22,Care may be covered by another payer per coordination of benefits,99.02,Full
+DEN000424,CLM20301,2025-11-16,CO-29,The time limit for filing has expired,209.11,Full
+DEN000426,CLM20316,2025-07-12,CO-22,Care may be covered by another payer per coordination of benefits,974.68,Full
+DEN000427,CLM20321,2025-07-27,CO-16,Claim lacks information or has submission/billing error(s),136.69,Full
+DEN000428,CLM20454,2025-07-13,CO-97,Benefit included in payment for another service (bundling),44.73,Partial
+DEN000429,CLM20466,2025-08-03,CO-27,Expenses incurred after coverage terminated,449.01,Full
+DEN000430,CLM20468,2025-07-26,CO-50,Non-covered: not deemed a medical necessity by the payer,620.06,Full
+DEN000431,CLM20469,2025-07-17,CO-27,Expenses incurred after coverage terminated,2406.38,Full
+DEN000432,CLM20506,2025-11-07,CO-29,The time limit for filing has expired,143.73,Full
+DEN000433,CLM20519,2025-07-28,CO-16,Claim lacks information or has submission/billing error(s),208.15,Full
+DEN000434,CLM20536,2025-08-17,CO-27,Expenses incurred after coverage terminated,90.62,Full
+DEN000435,CLM20545,2025-07-17,CO-16,Claim lacks information or has submission/billing error(s),85.66,Full
+DEN000436,CLM20551,2025-08-01,CO-16,Claim lacks information or has submission/billing error(s),88.61,Full
+DEN000437,CLM20552,2025-08-18,CO-197,Precertification/authorization/notification absent,936.74,Full
+DEN000438,CLM20618,2026-03-14,CO-29,The time limit for filing has expired,135.84,Full
+DEN000439,CLM20630,2025-08-05,CO-97,Benefit included in payment for another service (bundling),2.07,Partial
+DEN000440,CLM20639,2025-08-21,CO-22,Care may be covered by another payer per coordination of benefits,124.03,Full
+DEN000441,CLM20640,2025-08-15,CO-16,Claim lacks information or has submission/billing error(s),125.61,Full
+DEN000442,CLM20663,2025-08-09,CO-197,Precertification/authorization/notification absent,542.19,Full
+DEN000443,CLM20667,2025-11-08,CO-29,The time limit for filing has expired,136.85,Full
+DEN000444,CLM20673,2025-08-03,CO-22,Care may be covered by another payer per coordination of benefits,97.62,Full
+DEN000445,CLM20700,2025-08-08,CO-16,Claim lacks information or has submission/billing error(s),63.29,Full
+DEN000446,CLM20723,2025-07-26,CO-16,Claim lacks information or has submission/billing error(s),97.36,Full
+DEN000447,CLM20726,2026-01-25,CO-29,The time limit for filing has expired,836.65,Full
+DEN000448,CLM20739,2025-07-27,CO-16,Claim lacks information or has submission/billing error(s),149.31,Full
+DEN000449,CLM20768,2025-07-26,CO-97,Benefit included in payment for another service (bundling),15.92,Partial
+DEN000450,CLM20771,2025-08-22,CO-16,Claim lacks information or has submission/billing error(s),133.84,Full
+DEN000451,CLM20773,2025-08-12,CO-197,Precertification/authorization/notification absent,1374.43,Full
+DEN000452,CLM20780,2025-07-28,CO-50,Non-covered: not deemed a medical necessity by the payer,21.13,Partial
+DEN000453,CLM20786,2025-07-24,CO-197,Precertification/authorization/notification absent,895.87,Full
+DEN000454,CLM20799,2025-07-25,CO-197,Precertification/authorization/notification absent,1064.84,Full
+DEN000455,CLM20823,2025-08-22,CO-16,Claim lacks information or has submission/billing error(s),103.57,Full
+DEN000456,CLM20831,2025-07-28,CO-50,Non-covered: not deemed a medical necessity by the payer,16.67,Full
+DEN000457,CLM20835,2025-08-11,CO-97,Benefit included in payment for another service (bundling),32.98,Partial
+DEN000458,CLM20855,2025-07-24,CO-50,Non-covered: not deemed a medical necessity by the payer,193.06,Full
+DEN000459,CLM20881,2025-08-07,CO-50,Non-covered: not deemed a medical necessity by the payer,97.89,Full
+DEN000460,CLM20893,2025-07-26,CO-22,Care may be covered by another payer per coordination of benefits,68.92,Full
+DEN000461,CLM20897,2025-08-05,CO-16,Claim lacks information or has submission/billing error(s),90.73,Full
+DEN000462,CLM20905,2025-08-01,CO-16,Claim lacks information or has submission/billing error(s),1204.8,Full
+DEN000463,CLM20907,2025-08-06,CO-197,Precertification/authorization/notification absent,891.8,Full
+DEN000464,CLM20918,2025-07-25,CO-97,Benefit included in payment for another service (bundling),254.57,Partial
+DEN000465,CLM20923,2025-07-31,CO-22,Care may be covered by another payer per coordination of benefits,155.46,Full
+DEN000466,CLM20935,2025-07-31,CO-16,Claim lacks information or has submission/billing error(s),15.43,Full
+DEN000467,CLM20969,2025-08-20,CO-197,Precertification/authorization/notification absent,11.23,Full
+DEN000468,CLM20974,2026-01-25,CO-29,The time limit for filing has expired,175.83,Full
+DEN000469,CLM21003,2025-07-22,CO-50,Non-covered: not deemed a medical necessity by the payer,1097.63,Full
+DEN000470,CLM21025,2025-07-31,CO-22,Care may be covered by another payer per coordination of benefits,147.91,Full
+DEN000471,CLM21030,2025-07-27,CO-50,Non-covered: not deemed a medical necessity by the payer,109.94,Full
+DEN000472,CLM21060,2025-07-30,CO-97,Benefit included in payment for another service (bundling),172.28,Partial
+DEN000473,CLM21073,2025-08-01,CO-197,Precertification/authorization/notification absent,1410.88,Full
+DEN000474,CLM21100,2025-08-05,CO-16,Claim lacks information or has submission/billing error(s),64.24,Full
+DEN000475,CLM21104,2025-07-28,CO-16,Claim lacks information or has submission/billing error(s),65.2,Full
+DEN000476,CLM21127,2025-07-28,CO-16,Claim lacks information or has submission/billing error(s),135.63,Full
+DEN000477,CLM21132,2025-08-06,CO-16,Claim lacks information or has submission/billing error(s),156.21,Full
+DEN000478,CLM21150,2025-08-05,CO-22,Care may be covered by another payer per coordination of benefits,136.23,Full
+DEN000479,CLM21158,2025-08-13,CO-50,Non-covered: not deemed a medical necessity by the payer,751.5,Full
+DEN000480,CLM21183,2025-08-23,CO-97,Benefit included in payment for another service (bundling),41.76,Partial
+DEN000481,CLM21198,2025-09-05,CO-27,Expenses incurred after coverage terminated,78.68,Full
+DEN000482,CLM21203,2025-08-17,CO-16,Claim lacks information or has submission/billing error(s),10.5,Full
+DEN000483,CLM21229,2025-08-09,CO-16,Claim lacks information or has submission/billing error(s),78.47,Full
+DEN000484,CLM21253,2025-08-10,CO-22,Care may be covered by another payer per coordination of benefits,139.57,Full
+DEN000485,CLM21267,2026-03-05,CO-29,The time limit for filing has expired,146.47,Full
+DEN000486,CLM21275,2026-02-11,CO-29,The time limit for filing has expired,109.2,Full
+DEN000487,CLM21280,2025-08-07,CO-27,Expenses incurred after coverage terminated,76.87,Full
+DEN000488,CLM21297,2025-08-14,CO-16,Claim lacks information or has submission/billing error(s),872.42,Full
+DEN000489,CLM21299,2025-08-12,CO-22,Care may be covered by another payer per coordination of benefits,121.3,Full
+DEN000490,CLM21310,2025-08-07,CO-16,Claim lacks information or has submission/billing error(s),67.07,Full
+DEN000491,CLM21312,2025-08-04,CO-197,Precertification/authorization/notification absent,1302.13,Full
+DEN000492,CLM21321,2025-08-17,CO-197,Precertification/authorization/notification absent,1434.01,Full
+DEN000493,CLM21326,2025-08-25,CO-50,Non-covered: not deemed a medical necessity by the payer,152.04,Full
+DEN000494,CLM21335,2025-08-06,CO-50,Non-covered: not deemed a medical necessity by the payer,82.83,Full
+DEN000495,CLM21358,2025-12-31,CO-29,The time limit for filing has expired,103.21,Full
+DEN000496,CLM21377,2025-08-08,CO-97,Benefit included in payment for another service (bundling),14.77,Partial
+DEN000497,CLM21419,2025-08-13,CO-50,Non-covered: not deemed a medical necessity by the payer,420.29,Full
+DEN000498,CLM21432,2026-03-09,CO-29,The time limit for filing has expired,186.7,Full
+DEN000499,CLM21452,2025-11-30,CO-29,The time limit for filing has expired,106.19,Full
+DEN000500,CLM21465,2025-12-14,CO-29,The time limit for filing has expired,106.23,Full
+DEN000501,CLM21502,2025-08-04,CO-16,Claim lacks information or has submission/billing error(s),43.73,Full
+DEN000502,CLM21510,2025-08-17,CO-18,Exact duplicate claim/service,120.6,Full
+DEN000503,CLM21521,2026-03-25,CO-29,The time limit for filing has expired,23.64,Full
+DEN000504,CLM21543,2025-09-04,CO-27,Expenses incurred after coverage terminated,78.45,Full
+DEN000505,CLM21547,2025-08-13,CO-50,Non-covered: not deemed a medical necessity by the payer,23.61,Full
+DEN000506,CLM21581,2025-08-10,CO-16,Claim lacks information or has submission/billing error(s),102.76,Full
+DEN000507,CLM21618,2025-09-03,CO-22,Care may be covered by another payer per coordination of benefits,24.36,Full
+DEN000508,CLM21644,2025-09-17,CO-50,Non-covered: not deemed a medical necessity by the payer,27.61,Partial
+DEN000509,CLM21716,2025-08-15,CO-50,Non-covered: not deemed a medical necessity by the payer,976.17,Full
+DEN001077,CLM34491,2026-04-07,CO-22,Care may be covered by another payer per coordination of benefits,72.16,Full
+DEN000510,CLM21719,2025-09-07,CO-16,Claim lacks information or has submission/billing error(s),62.72,Full
+DEN000511,CLM21744,2025-08-15,CO-22,Care may be covered by another payer per coordination of benefits,47.12,Full
+DEN000512,CLM21746,2026-04-03,CO-29,The time limit for filing has expired,131.01,Full
+DEN000513,CLM21751,2025-08-13,CO-97,Benefit included in payment for another service (bundling),56.38,Partial
+DEN000514,CLM21760,2025-08-16,CO-97,Benefit included in payment for another service (bundling),17.37,Partial
+DEN000515,CLM21777,2025-08-21,CO-50,Non-covered: not deemed a medical necessity by the payer,47.52,Full
+DEN000516,CLM21797,2025-08-09,CO-50,Non-covered: not deemed a medical necessity by the payer,69.04,Full
+DEN000517,CLM21809,2025-08-15,CO-27,Expenses incurred after coverage terminated,918.87,Full
+DEN000518,CLM21812,2025-08-17,CO-97,Benefit included in payment for another service (bundling),62.79,Partial
+DEN000519,CLM21833,2025-08-17,CO-16,Claim lacks information or has submission/billing error(s),42.3,Full
+DEN000520,CLM21850,2025-08-22,CO-16,Claim lacks information or has submission/billing error(s),518.34,Full
+DEN000521,CLM21858,2025-09-05,CO-197,Precertification/authorization/notification absent,1996.01,Full
+DEN000522,CLM21863,2025-08-31,CO-197,Precertification/authorization/notification absent,620.39,Full
+DEN000523,CLM21872,2025-08-12,CO-16,Claim lacks information or has submission/billing error(s),98.77,Full
+DEN000524,CLM21888,2025-08-18,CO-16,Claim lacks information or has submission/billing error(s),149.07,Full
+DEN000525,CLM21909,2025-08-15,CO-50,Non-covered: not deemed a medical necessity by the payer,144.68,Full
+DEN000526,CLM21918,2025-08-18,CO-22,Care may be covered by another payer per coordination of benefits,837.43,Full
+DEN000527,CLM21945,2026-01-27,CO-29,The time limit for filing has expired,175.86,Full
+DEN000528,CLM21999,2025-12-21,CO-29,The time limit for filing has expired,191.88,Full
+DEN000529,CLM22027,2025-09-08,CO-16,Claim lacks information or has submission/billing error(s),154.19,Full
+DEN000530,CLM22032,2025-08-22,CO-197,Precertification/authorization/notification absent,1323.81,Full
+DEN000531,CLM22052,2025-08-23,CO-27,Expenses incurred after coverage terminated,284.49,Full
+DEN000532,CLM22058,2025-09-23,CO-50,Non-covered: not deemed a medical necessity by the payer,21.12,Partial
+DEN000533,CLM22094,2025-09-11,CO-97,Benefit included in payment for another service (bundling),41.67,Partial
+DEN000534,CLM22130,2025-08-23,CO-97,Benefit included in payment for another service (bundling),33.1,Partial
+DEN000535,CLM22161,2025-08-20,CO-16,Claim lacks information or has submission/billing error(s),89.85,Full
+DEN000536,CLM22206,2025-09-10,CO-16,Claim lacks information or has submission/billing error(s),588.83,Full
+DEN000537,CLM22240,2025-08-24,CO-27,Expenses incurred after coverage terminated,187.13,Full
+DEN000538,CLM22243,2025-08-18,CO-18,Exact duplicate claim/service,117.8,Full
+DEN000539,CLM22279,2025-08-29,CO-50,Non-covered: not deemed a medical necessity by the payer,100.84,Full
+DEN000540,CLM22283,2025-09-09,CO-16,Claim lacks information or has submission/billing error(s),107.26,Full
+DEN000541,CLM22300,2025-09-11,CO-27,Expenses incurred after coverage terminated,93.58,Full
+DEN000542,CLM22311,2025-08-26,CO-16,Claim lacks information or has submission/billing error(s),46.2,Full
+DEN000543,CLM22313,2025-08-24,CO-50,Non-covered: not deemed a medical necessity by the payer,116.25,Full
+DEN000544,CLM22324,2025-09-08,CO-22,Care may be covered by another payer per coordination of benefits,76.83,Full
+DEN000545,CLM22351,2025-08-21,CO-50,Non-covered: not deemed a medical necessity by the payer,115.55,Full
+DEN000546,CLM22374,2025-08-25,CO-50,Non-covered: not deemed a medical necessity by the payer,149.99,Full
+DEN000547,CLM22375,2025-08-30,CO-197,Precertification/authorization/notification absent,922.54,Full
+DEN000548,CLM22403,2025-09-04,CO-22,Care may be covered by another payer per coordination of benefits,71.32,Full
+DEN000549,CLM22408,2025-08-20,CO-22,Care may be covered by another payer per coordination of benefits,142.31,Full
+DEN000550,CLM22435,2025-09-04,CO-16,Claim lacks information or has submission/billing error(s),75.21,Full
+DEN000551,CLM22542,2025-09-06,CO-27,Expenses incurred after coverage terminated,68.0,Full
+DEN000552,CLM22543,2025-09-10,CO-50,Non-covered: not deemed a medical necessity by the payer,65.75,Partial
+DEN000553,CLM22583,2026-03-08,CO-29,The time limit for filing has expired,148.99,Full
+DEN000554,CLM22603,2025-09-18,CO-16,Claim lacks information or has submission/billing error(s),196.64,Full
+DEN000555,CLM22657,2025-08-29,CO-16,Claim lacks information or has submission/billing error(s),50.98,Full
+DEN000556,CLM22681,2025-09-12,CO-16,Claim lacks information or has submission/billing error(s),2824.93,Full
+DEN000557,CLM22738,2025-09-06,CO-22,Care may be covered by another payer per coordination of benefits,51.51,Full
+DEN000558,CLM22802,2025-09-09,CO-50,Non-covered: not deemed a medical necessity by the payer,488.51,Partial
+DEN000559,CLM22861,2025-09-07,CO-16,Claim lacks information or has submission/billing error(s),133.43,Full
+DEN000560,CLM22870,2025-09-21,CO-50,Non-covered: not deemed a medical necessity by the payer,20.33,Partial
+DEN000561,CLM22889,2025-09-03,CO-197,Precertification/authorization/notification absent,256.45,Full
+DEN000562,CLM22892,2025-09-04,CO-197,Precertification/authorization/notification absent,1753.83,Full
+DEN000563,CLM22907,2025-12-21,CO-22,Care may be covered by another payer per coordination of benefits,64.29,Full
+DEN000564,CLM22909,2025-09-01,CO-18,Exact duplicate claim/service,1558.55,Full
+DEN000565,CLM22912,2025-09-04,CO-50,Non-covered: not deemed a medical necessity by the payer,51.22,Full
+DEN000566,CLM22918,2026-02-13,CO-29,The time limit for filing has expired,1067.71,Full
+DEN000567,CLM22927,2025-09-12,CO-27,Expenses incurred after coverage terminated,86.84,Full
+DEN000568,CLM22929,2025-09-21,CO-16,Claim lacks information or has submission/billing error(s),187.99,Full
+DEN000569,CLM22943,2025-09-10,CO-16,Claim lacks information or has submission/billing error(s),1416.59,Full
+DEN000570,CLM22966,2025-09-08,CO-16,Claim lacks information or has submission/billing error(s),856.1,Full
+DEN000571,CLM22993,2025-08-26,CO-50,Non-covered: not deemed a medical necessity by the payer,796.35,Full
+DEN000572,CLM23028,2025-08-31,CO-50,Non-covered: not deemed a medical necessity by the payer,5.07,Partial
+DEN000573,CLM23035,2025-09-09,CO-22,Care may be covered by another payer per coordination of benefits,107.25,Full
+DEN000574,CLM23078,2025-09-20,CO-97,Benefit included in payment for another service (bundling),96.2,Partial
+DEN000575,CLM23090,2025-10-05,CO-16,Claim lacks information or has submission/billing error(s),102.75,Full
+DEN000576,CLM23107,2026-04-05,CO-29,The time limit for filing has expired,143.65,Full
+DEN000577,CLM23147,2026-01-15,CO-16,Claim lacks information or has submission/billing error(s),139.14,Full
+DEN000578,CLM23168,2025-09-13,CO-18,Exact duplicate claim/service,207.41,Full
+DEN000579,CLM23191,2025-10-01,CO-16,Claim lacks information or has submission/billing error(s),55.57,Full
+DEN000580,CLM23194,2026-04-04,CO-29,The time limit for filing has expired,889.02,Full
+DEN000581,CLM23217,2025-09-27,CO-16,Claim lacks information or has submission/billing error(s),144.1,Full
+DEN000582,CLM23225,2026-03-01,CO-29,The time limit for filing has expired,163.77,Full
+DEN000583,CLM23286,2025-09-01,CO-50,Non-covered: not deemed a medical necessity by the payer,7.89,Partial
+DEN000584,CLM23304,2026-03-24,CO-29,The time limit for filing has expired,188.06,Full
+DEN000585,CLM23338,2025-09-24,CO-16,Claim lacks information or has submission/billing error(s),52.53,Full
+DEN000586,CLM23344,2025-09-28,CO-197,Precertification/authorization/notification absent,218.86,Full
+DEN000587,CLM23360,2025-09-09,CO-22,Care may be covered by another payer per coordination of benefits,52.24,Full
+DEN000588,CLM23436,2025-09-12,CO-197,Precertification/authorization/notification absent,926.37,Full
+DEN000589,CLM23473,2025-09-15,CO-16,Claim lacks information or has submission/billing error(s),43.01,Full
+DEN000590,CLM23569,2025-09-23,CO-50,Non-covered: not deemed a medical necessity by the payer,395.38,Partial
+DEN000591,CLM23577,2025-09-16,CO-16,Claim lacks information or has submission/billing error(s),225.55,Full
+DEN000592,CLM23578,2025-09-19,CO-22,Care may be covered by another payer per coordination of benefits,154.55,Full
+DEN000593,CLM23596,2026-02-24,CO-29,The time limit for filing has expired,119.45,Full
+DEN000594,CLM23603,2025-09-18,CO-197,Precertification/authorization/notification absent,2277.16,Full
+DEN000595,CLM23641,2025-09-19,CO-16,Claim lacks information or has submission/billing error(s),146.53,Full
+DEN000596,CLM23743,2025-09-23,CO-197,Precertification/authorization/notification absent,728.87,Full
+DEN000597,CLM23744,2025-09-15,CO-50,Non-covered: not deemed a medical necessity by the payer,16.0,Partial
+DEN000598,CLM23746,2025-09-17,CO-16,Claim lacks information or has submission/billing error(s),95.13,Full
+DEN000599,CLM23750,2025-09-23,CO-16,Claim lacks information or has submission/billing error(s),131.25,Full
+DEN000600,CLM23759,2025-09-27,CO-16,Claim lacks information or has submission/billing error(s),76.18,Full
+DEN000601,CLM23766,2025-09-16,CO-97,Benefit included in payment for another service (bundling),10.17,Partial
+DEN000602,CLM23803,2025-09-15,CO-18,Exact duplicate claim/service,105.36,Full
+DEN000603,CLM23819,2025-09-28,CO-16,Claim lacks information or has submission/billing error(s),141.75,Full
+DEN000604,CLM23838,2025-09-20,CO-16,Claim lacks information or has submission/billing error(s),821.24,Full
+DEN000605,CLM23864,2025-09-27,CO-197,Precertification/authorization/notification absent,931.26,Full
+DEN000606,CLM23906,2025-09-24,CO-97,Benefit included in payment for another service (bundling),232.75,Partial
+DEN000607,CLM23919,2025-09-16,CO-22,Care may be covered by another payer per coordination of benefits,102.53,Full
+DEN000608,CLM23947,2025-10-06,CO-197,Precertification/authorization/notification absent,522.21,Full
+DEN000609,CLM23992,2025-10-10,CO-16,Claim lacks information or has submission/billing error(s),739.69,Full
+DEN000610,CLM24006,2025-10-08,CO-50,Non-covered: not deemed a medical necessity by the payer,17.4,Partial
+DEN000611,CLM24095,2025-09-26,CO-197,Precertification/authorization/notification absent,659.34,Full
+DEN000612,CLM24102,2025-10-14,CO-27,Expenses incurred after coverage terminated,50.49,Full
+DEN000613,CLM24138,2025-09-27,CO-18,Exact duplicate claim/service,181.16,Full
+DEN000614,CLM24152,2025-10-20,CO-50,Non-covered: not deemed a medical necessity by the payer,53.34,Full
+DEN000615,CLM24171,2025-09-16,CO-50,Non-covered: not deemed a medical necessity by the payer,17.49,Full
+DEN000616,CLM24173,2026-04-27,CO-29,The time limit for filing has expired,1226.11,Full
+DEN000617,CLM24182,2025-10-13,CO-16,Claim lacks information or has submission/billing error(s),2357.92,Full
+DEN000618,CLM24211,2025-10-04,CO-50,Non-covered: not deemed a medical necessity by the payer,33.76,Partial
+DEN000619,CLM24226,2025-10-30,CO-22,Care may be covered by another payer per coordination of benefits,38.48,Full
+DEN000620,CLM24228,2026-02-01,CO-29,The time limit for filing has expired,262.53,Full
+DEN000621,CLM24267,2025-09-25,CO-16,Claim lacks information or has submission/billing error(s),94.49,Full
+DEN000622,CLM24285,2025-10-14,CO-97,Benefit included in payment for another service (bundling),93.08,Partial
+DEN000623,CLM24295,2025-09-24,CO-97,Benefit included in payment for another service (bundling),361.12,Partial
+DEN000624,CLM24306,2025-09-28,CO-50,Non-covered: not deemed a medical necessity by the payer,258.53,Partial
+DEN000625,CLM24358,2025-10-13,CO-50,Non-covered: not deemed a medical necessity by the payer,276.5,Partial
+DEN000626,CLM24383,2025-09-25,CO-197,Precertification/authorization/notification absent,958.83,Full
+DEN000627,CLM24410,2025-09-25,CO-27,Expenses incurred after coverage terminated,139.79,Full
+DEN000628,CLM24451,2025-10-16,CO-50,Non-covered: not deemed a medical necessity by the payer,24.13,Full
+DEN000629,CLM24464,2025-09-29,CO-50,Non-covered: not deemed a medical necessity by the payer,58.59,Full
+DEN000630,CLM24478,2025-10-01,CO-16,Claim lacks information or has submission/billing error(s),202.66,Full
+DEN000631,CLM24493,2025-10-04,CO-27,Expenses incurred after coverage terminated,83.42,Full
+DEN000632,CLM24519,2025-09-25,CO-50,Non-covered: not deemed a medical necessity by the payer,64.66,Full
+DEN000633,CLM24572,2025-11-05,CO-50,Non-covered: not deemed a medical necessity by the payer,12.7,Full
+DEN000634,CLM24579,2026-04-08,CO-29,The time limit for filing has expired,55.85,Full
+DEN000635,CLM24643,2025-10-07,CO-22,Care may be covered by another payer per coordination of benefits,63.59,Full
+DEN000636,CLM24665,2025-10-18,CO-16,Claim lacks information or has submission/billing error(s),147.37,Full
+DEN000637,CLM24698,2025-09-25,CO-16,Claim lacks information or has submission/billing error(s),106.65,Full
+DEN000638,CLM24706,2025-10-07,CO-50,Non-covered: not deemed a medical necessity by the payer,153.11,Full
+DEN000639,CLM24756,2025-09-27,CO-16,Claim lacks information or has submission/billing error(s),81.36,Full
+DEN000640,CLM24760,2025-10-05,CO-27,Expenses incurred after coverage terminated,150.81,Full
+DEN000641,CLM24767,2025-10-09,CO-16,Claim lacks information or has submission/billing error(s),89.32,Full
+DEN001113,CLM35493,2026-04-03,CO-22,Care may be covered by another payer per coordination of benefits,97.42,Full
+DEN000642,CLM24771,2025-10-03,CO-197,Precertification/authorization/notification absent,629.1,Full
+DEN000643,CLM24780,2025-10-11,CO-197,Precertification/authorization/notification absent,69.91,Full
+DEN000644,CLM24793,2026-05-12,CO-29,The time limit for filing has expired,68.39,Full
+DEN000645,CLM24810,2026-03-03,CO-29,The time limit for filing has expired,288.96,Full
+DEN000646,CLM24813,2025-10-07,CO-50,Non-covered: not deemed a medical necessity by the payer,336.73,Full
+DEN000647,CLM24846,2025-10-10,CO-197,Precertification/authorization/notification absent,1060.58,Full
+DEN000648,CLM24847,2025-10-07,CO-197,Precertification/authorization/notification absent,893.83,Full
+DEN000649,CLM24850,2025-10-12,CO-197,Precertification/authorization/notification absent,644.02,Full
+DEN000650,CLM24853,2025-10-01,CO-16,Claim lacks information or has submission/billing error(s),246.64,Full
+DEN000651,CLM24868,2025-10-20,CO-197,Precertification/authorization/notification absent,944.74,Full
+DEN000652,CLM24901,2025-09-28,CO-50,Non-covered: not deemed a medical necessity by the payer,16.95,Partial
+DEN000653,CLM24912,2025-10-03,CO-197,Precertification/authorization/notification absent,1143.33,Full
+DEN000654,CLM24924,2025-10-09,CO-50,Non-covered: not deemed a medical necessity by the payer,112.76,Full
+DEN000655,CLM25023,2025-10-21,CO-16,Claim lacks information or has submission/billing error(s),2374.16,Full
+DEN000656,CLM25035,2025-10-14,CO-197,Precertification/authorization/notification absent,909.3,Full
+DEN000657,CLM25042,2025-09-29,CO-197,Precertification/authorization/notification absent,934.26,Full
+DEN000658,CLM25096,2026-01-16,CO-29,The time limit for filing has expired,60.73,Full
+DEN000659,CLM25100,2025-10-09,CO-27,Expenses incurred after coverage terminated,103.11,Full
+DEN000660,CLM25205,2025-10-10,CO-197,Precertification/authorization/notification absent,1663.11,Full
+DEN000661,CLM25227,2025-11-19,CO-27,Expenses incurred after coverage terminated,134.24,Full
+DEN000662,CLM25239,2025-10-24,CO-197,Precertification/authorization/notification absent,996.97,Full
+DEN000663,CLM25274,2025-10-14,CO-16,Claim lacks information or has submission/billing error(s),139.66,Full
+DEN000664,CLM25287,2025-10-13,CO-18,Exact duplicate claim/service,76.39,Full
+DEN000665,CLM25312,2026-02-25,CO-29,The time limit for filing has expired,16.88,Full
+DEN000666,CLM25321,2025-10-29,CO-16,Claim lacks information or has submission/billing error(s),104.23,Full
+DEN000667,CLM25359,2025-10-27,CO-22,Care may be covered by another payer per coordination of benefits,96.81,Full
+DEN000668,CLM25369,2025-11-01,CO-50,Non-covered: not deemed a medical necessity by the payer,131.38,Full
+DEN000669,CLM25421,2025-10-29,CO-197,Precertification/authorization/notification absent,1045.39,Full
+DEN000670,CLM25473,2025-10-18,CO-16,Claim lacks information or has submission/billing error(s),184.08,Full
+DEN000671,CLM25542,2025-11-02,CO-22,Care may be covered by another payer per coordination of benefits,162.66,Full
+DEN000672,CLM25548,2025-10-24,CO-97,Benefit included in payment for another service (bundling),26.2,Partial
+DEN000673,CLM25555,2025-10-20,CO-197,Precertification/authorization/notification absent,192.58,Full
+DEN000674,CLM25570,2025-10-13,CO-16,Claim lacks information or has submission/billing error(s),129.42,Full
+DEN000675,CLM25573,2025-10-25,CO-197,Precertification/authorization/notification absent,1061.98,Full
+DEN000676,CLM25596,2025-10-14,CO-16,Claim lacks information or has submission/billing error(s),130.24,Full
+DEN000677,CLM25612,2025-11-04,CO-16,Claim lacks information or has submission/billing error(s),142.24,Full
+DEN000678,CLM25661,2025-11-03,CO-50,Non-covered: not deemed a medical necessity by the payer,37.29,Full
+DEN000679,CLM25666,2025-10-21,CO-16,Claim lacks information or has submission/billing error(s),157.98,Full
+DEN000680,CLM25704,2025-10-15,CO-50,Non-covered: not deemed a medical necessity by the payer,35.34,Full
+DEN000681,CLM25724,2025-11-03,CO-197,Precertification/authorization/notification absent,950.21,Full
+DEN000682,CLM25725,2025-10-21,CO-16,Claim lacks information or has submission/billing error(s),1038.94,Full
+DEN000683,CLM25746,2026-04-25,CO-29,The time limit for filing has expired,79.14,Full
+DEN000684,CLM25794,2025-10-29,CO-16,Claim lacks information or has submission/billing error(s),92.57,Full
+DEN000685,CLM25806,2025-10-17,CO-16,Claim lacks information or has submission/billing error(s),128.53,Full
+DEN000686,CLM25814,2025-11-08,CO-27,Expenses incurred after coverage terminated,533.59,Full
+DEN000687,CLM25817,2025-10-26,CO-27,Expenses incurred after coverage terminated,95.58,Full
+DEN000688,CLM25821,2026-02-17,CO-29,The time limit for filing has expired,18.36,Full
+DEN000689,CLM25845,2025-10-20,CO-50,Non-covered: not deemed a medical necessity by the payer,134.36,Full
+DEN000690,CLM25868,2025-11-07,CO-22,Care may be covered by another payer per coordination of benefits,79.58,Full
+DEN000691,CLM25880,2025-10-27,CO-50,Non-covered: not deemed a medical necessity by the payer,11.99,Full
+DEN000692,CLM25889,2025-11-19,CO-22,Care may be covered by another payer per coordination of benefits,36.62,Full
+DEN000693,CLM25912,2025-11-02,CO-50,Non-covered: not deemed a medical necessity by the payer,209.49,Full
+DEN000694,CLM25926,2025-11-18,CO-50,Non-covered: not deemed a medical necessity by the payer,18.58,Partial
+DEN000695,CLM25994,2025-11-14,CO-50,Non-covered: not deemed a medical necessity by the payer,84.81,Full
+DEN000696,CLM25998,2025-10-25,CO-197,Precertification/authorization/notification absent,650.44,Full
+DEN000697,CLM25999,2025-11-13,CO-197,Precertification/authorization/notification absent,730.7,Full
+DEN000698,CLM26009,2025-12-06,CO-22,Care may be covered by another payer per coordination of benefits,44.11,Full
+DEN000699,CLM26010,2025-10-20,CO-16,Claim lacks information or has submission/billing error(s),61.41,Full
+DEN000700,CLM26013,2025-11-10,CO-16,Claim lacks information or has submission/billing error(s),75.17,Full
+DEN000701,CLM26046,2025-10-20,CO-197,Precertification/authorization/notification absent,1963.53,Full
+DEN000702,CLM26060,2025-10-25,CO-197,Precertification/authorization/notification absent,1061.12,Full
+DEN000703,CLM26067,2025-11-09,CO-97,Benefit included in payment for another service (bundling),14.34,Partial
+DEN000704,CLM26087,2025-11-12,CO-27,Expenses incurred after coverage terminated,54.0,Full
+DEN000705,CLM26088,2025-11-07,CO-197,Precertification/authorization/notification absent,722.75,Full
+DEN000706,CLM26123,2025-10-25,CO-16,Claim lacks information or has submission/billing error(s),138.78,Full
+DEN000707,CLM26128,2025-10-24,CO-18,Exact duplicate claim/service,203.8,Full
+DEN000708,CLM26182,2025-10-23,CO-197,Precertification/authorization/notification absent,693.93,Full
+DEN000709,CLM26193,2025-11-10,CO-197,Precertification/authorization/notification absent,551.85,Full
+DEN000710,CLM26221,2025-11-01,CO-50,Non-covered: not deemed a medical necessity by the payer,46.79,Partial
+DEN000711,CLM26228,2025-11-27,CO-27,Expenses incurred after coverage terminated,576.75,Full
+DEN000712,CLM26237,2025-11-15,CO-197,Precertification/authorization/notification absent,2320.96,Full
+DEN000713,CLM26302,2025-11-01,CO-16,Claim lacks information or has submission/billing error(s),17.83,Full
+DEN000714,CLM26313,2025-11-07,CO-97,Benefit included in payment for another service (bundling),30.69,Partial
+DEN000715,CLM26363,2025-11-13,CO-16,Claim lacks information or has submission/billing error(s),42.96,Full
+DEN000716,CLM26393,2025-10-30,CO-16,Claim lacks information or has submission/billing error(s),140.03,Full
+DEN000717,CLM26394,2025-11-05,CO-97,Benefit included in payment for another service (bundling),29.66,Partial
+DEN000718,CLM26440,2025-12-13,CO-50,Non-covered: not deemed a medical necessity by the payer,248.68,Full
+DEN000719,CLM26463,2025-11-22,CO-197,Precertification/authorization/notification absent,2335.52,Full
+DEN000720,CLM26497,2025-11-07,CO-97,Benefit included in payment for another service (bundling),78.5,Partial
+DEN000721,CLM26517,2025-11-09,CO-16,Claim lacks information or has submission/billing error(s),73.41,Full
+DEN000722,CLM26530,2025-11-21,CO-16,Claim lacks information or has submission/billing error(s),101.8,Full
+DEN000723,CLM26539,2025-11-15,CO-27,Expenses incurred after coverage terminated,103.6,Full
+DEN000724,CLM26541,2026-03-30,CO-16,Claim lacks information or has submission/billing error(s),132.59,Full
+DEN000725,CLM26569,2026-05-14,CO-29,The time limit for filing has expired,158.0,Full
+DEN000726,CLM26574,2025-11-19,CO-27,Expenses incurred after coverage terminated,143.24,Full
+DEN000727,CLM26582,2025-11-05,CO-22,Care may be covered by another payer per coordination of benefits,121.83,Full
+DEN000728,CLM26597,2025-11-26,CO-50,Non-covered: not deemed a medical necessity by the payer,44.64,Full
+DEN000729,CLM26609,2025-11-18,CO-50,Non-covered: not deemed a medical necessity by the payer,862.84,Full
+DEN000730,CLM26613,2026-03-19,CO-29,The time limit for filing has expired,68.79,Full
+DEN000731,CLM26620,2025-11-29,CO-16,Claim lacks information or has submission/billing error(s),73.16,Full
+DEN000732,CLM26642,2026-05-29,CO-29,The time limit for filing has expired,142.34,Full
+DEN000733,CLM26666,2025-11-09,CO-197,Precertification/authorization/notification absent,1043.42,Full
+DEN000734,CLM26673,2025-11-19,CO-50,Non-covered: not deemed a medical necessity by the payer,165.41,Partial
+DEN000735,CLM26675,2025-11-13,CO-197,Precertification/authorization/notification absent,1315.38,Full
+DEN000736,CLM26750,2025-11-16,CO-27,Expenses incurred after coverage terminated,10.73,Full
+DEN000737,CLM26762,2025-11-03,CO-97,Benefit included in payment for another service (bundling),74.07,Partial
+DEN000738,CLM26764,2025-11-11,CO-50,Non-covered: not deemed a medical necessity by the payer,34.81,Full
+DEN000739,CLM26791,2025-11-26,CO-50,Non-covered: not deemed a medical necessity by the payer,883.78,Full
+DEN000740,CLM26837,2025-11-30,CO-50,Non-covered: not deemed a medical necessity by the payer,915.81,Full
+DEN000741,CLM26875,2025-11-30,CO-97,Benefit included in payment for another service (bundling),243.45,Partial
+DEN000742,CLM26882,2025-11-25,CO-16,Claim lacks information or has submission/billing error(s),106.14,Full
+DEN000743,CLM26883,2025-11-09,CO-16,Claim lacks information or has submission/billing error(s),21.86,Full
+DEN000744,CLM26941,2025-11-09,CO-197,Precertification/authorization/notification absent,996.62,Full
+DEN000745,CLM26944,2025-11-22,CO-16,Claim lacks information or has submission/billing error(s),124.48,Full
+DEN000746,CLM27020,2025-11-17,CO-22,Care may be covered by another payer per coordination of benefits,728.5,Full
+DEN000747,CLM27054,2025-11-29,CO-16,Claim lacks information or has submission/billing error(s),58.23,Full
+DEN000748,CLM27111,2025-11-15,CO-197,Precertification/authorization/notification absent,1800.85,Full
+DEN000749,CLM27122,2025-11-15,CO-16,Claim lacks information or has submission/billing error(s),53.91,Full
+DEN000750,CLM27131,2025-11-11,CO-50,Non-covered: not deemed a medical necessity by the payer,67.75,Partial
+DEN000751,CLM27155,2025-12-11,CO-50,Non-covered: not deemed a medical necessity by the payer,34.77,Full
+DEN000752,CLM27168,2025-11-19,CO-50,Non-covered: not deemed a medical necessity by the payer,4.0,Partial
+DEN000753,CLM27183,2025-11-13,CO-16,Claim lacks information or has submission/billing error(s),83.1,Full
+DEN000754,CLM27213,2025-11-28,CO-50,Non-covered: not deemed a medical necessity by the payer,148.37,Full
+DEN000755,CLM27218,2026-04-16,CO-29,The time limit for filing has expired,150.57,Full
+DEN000756,CLM27255,2025-11-16,CO-50,Non-covered: not deemed a medical necessity by the payer,129.94,Full
+DEN000757,CLM27261,2025-12-13,CO-18,Exact duplicate claim/service,100.67,Full
+DEN000758,CLM27297,2025-11-20,CO-16,Claim lacks information or has submission/billing error(s),103.2,Full
+DEN001177,CLM37022,2026-05-02,CO-16,Claim lacks information or has submission/billing error(s),96.14,Full
+DEN000759,CLM27308,2025-11-25,CO-50,Non-covered: not deemed a medical necessity by the payer,88.21,Full
+DEN000760,CLM27321,2025-11-26,CO-97,Benefit included in payment for another service (bundling),426.49,Partial
+DEN000761,CLM27337,2025-11-23,CO-197,Precertification/authorization/notification absent,2455.72,Full
+DEN000762,CLM27358,2025-11-19,CO-16,Claim lacks information or has submission/billing error(s),192.7,Full
+DEN000763,CLM27385,2025-11-25,CO-22,Care may be covered by another payer per coordination of benefits,71.76,Full
+DEN000764,CLM27391,2025-11-16,CO-16,Claim lacks information or has submission/billing error(s),128.26,Full
+DEN001468,CLM44020,2026-09-13,CO-22,Care may be covered by another payer per coordination of benefits,127.9,Full
+DEN001023,CLM33447,2026-03-10,CO-50,Non-covered: not deemed a medical necessity by the payer,97.21,Partial
+DEN000765,CLM27394,2025-12-09,CO-50,Non-covered: not deemed a medical necessity by the payer,4.91,Partial
+DEN000766,CLM27429,2026-03-06,CO-16,Claim lacks information or has submission/billing error(s),77.66,Full
+DEN000767,CLM27453,2025-11-14,CO-197,Precertification/authorization/notification absent,412.99,Full
+DEN000768,CLM27456,2025-11-27,CO-22,Care may be covered by another payer per coordination of benefits,10.6,Full
+DEN000769,CLM27461,2025-11-22,CO-27,Expenses incurred after coverage terminated,1274.47,Full
+DEN000770,CLM27467,2025-11-28,CO-197,Precertification/authorization/notification absent,708.2,Full
+DEN000771,CLM27481,2025-11-24,CO-16,Claim lacks information or has submission/billing error(s),211.33,Full
+DEN000772,CLM27504,2025-11-17,CO-50,Non-covered: not deemed a medical necessity by the payer,97.49,Full
+DEN000773,CLM27558,2025-11-25,CO-197,Precertification/authorization/notification absent,542.19,Full
+DEN000774,CLM27619,2025-11-27,CO-22,Care may be covered by another payer per coordination of benefits,121.61,Full
+DEN000775,CLM27657,2025-12-15,CO-22,Care may be covered by another payer per coordination of benefits,878.68,Full
+DEN000776,CLM27669,2026-01-29,CO-97,Benefit included in payment for another service (bundling),253.68,Partial
+DEN000777,CLM27688,2025-11-19,CO-50,Non-covered: not deemed a medical necessity by the payer,95.85,Full
+DEN000778,CLM27700,2025-12-03,CO-16,Claim lacks information or has submission/billing error(s),150.19,Full
+DEN000779,CLM27701,2025-12-15,CO-197,Precertification/authorization/notification absent,1009.12,Full
+DEN000780,CLM27734,2025-11-11,CO-22,Care may be covered by another payer per coordination of benefits,970.15,Full
+DEN000781,CLM27744,2025-11-20,CO-18,Exact duplicate claim/service,182.75,Full
+DEN000782,CLM27801,2025-12-09,CO-16,Claim lacks information or has submission/billing error(s),51.02,Full
+DEN000783,CLM27824,2025-11-26,CO-197,Precertification/authorization/notification absent,123.84,Full
+DEN000784,CLM27832,2025-12-04,CO-22,Care may be covered by another payer per coordination of benefits,104.49,Full
+DEN000785,CLM27838,2025-11-29,CO-50,Non-covered: not deemed a medical necessity by the payer,31.8,Partial
+DEN000786,CLM27848,2025-11-19,CO-16,Claim lacks information or has submission/billing error(s),198.14,Full
+DEN000787,CLM27918,2025-12-10,CO-22,Care may be covered by another payer per coordination of benefits,53.89,Full
+DEN000788,CLM27934,2025-12-08,CO-197,Precertification/authorization/notification absent,445.9,Full
+DEN000789,CLM27947,2025-12-08,CO-18,Exact duplicate claim/service,96.79,Full
+DEN000790,CLM27970,2026-05-26,CO-50,Non-covered: not deemed a medical necessity by the payer,20.55,Partial
+DEN000791,CLM27974,2025-11-28,CO-50,Non-covered: not deemed a medical necessity by the payer,28.75,Full
+DEN000792,CLM27995,2025-11-25,CO-16,Claim lacks information or has submission/billing error(s),133.26,Full
+DEN000793,CLM28014,2025-11-19,CO-16,Claim lacks information or has submission/billing error(s),1096.54,Full
+DEN000794,CLM28039,2025-12-07,CO-50,Non-covered: not deemed a medical necessity by the payer,7.54,Partial
+DEN000795,CLM28180,2026-01-05,CO-97,Benefit included in payment for another service (bundling),26.09,Partial
+DEN000796,CLM28182,2025-11-27,CO-22,Care may be covered by another payer per coordination of benefits,476.55,Full
+DEN000797,CLM28213,2025-12-03,CO-16,Claim lacks information or has submission/billing error(s),237.83,Full
+DEN000798,CLM28290,2026-01-01,CO-27,Expenses incurred after coverage terminated,72.89,Full
+DEN000799,CLM28315,2025-12-02,CO-50,Non-covered: not deemed a medical necessity by the payer,203.15,Full
+DEN000800,CLM28345,2025-11-30,CO-50,Non-covered: not deemed a medical necessity by the payer,18.63,Partial
+DEN000801,CLM28397,2025-12-02,CO-16,Claim lacks information or has submission/billing error(s),1196.14,Full
+DEN000802,CLM28534,2025-12-10,CO-16,Claim lacks information or has submission/billing error(s),99.1,Full
+DEN000803,CLM28565,2025-12-26,CO-50,Non-covered: not deemed a medical necessity by the payer,217.02,Partial
+DEN000804,CLM28569,2025-12-03,CO-50,Non-covered: not deemed a medical necessity by the payer,32.73,Partial
+DEN000805,CLM28605,2025-12-04,CO-50,Non-covered: not deemed a medical necessity by the payer,137.35,Full
+DEN000806,CLM28614,2025-12-15,CO-197,Precertification/authorization/notification absent,867.21,Full
+DEN000807,CLM28639,2026-01-03,CO-16,Claim lacks information or has submission/billing error(s),107.96,Full
+DEN000808,CLM28712,2025-12-23,CO-197,Precertification/authorization/notification absent,1287.97,Full
+DEN000809,CLM28720,2025-12-06,CO-16,Claim lacks information or has submission/billing error(s),197.7,Full
+DEN000810,CLM28738,2026-03-18,CO-29,The time limit for filing has expired,64.11,Full
+DEN000811,CLM28757,2025-12-20,CO-16,Claim lacks information or has submission/billing error(s),126.19,Full
+DEN000812,CLM28776,2025-12-27,CO-16,Claim lacks information or has submission/billing error(s),8.61,Full
+DEN000813,CLM28783,2025-12-26,CO-18,Exact duplicate claim/service,101.95,Full
+DEN000814,CLM28824,2025-12-16,CO-50,Non-covered: not deemed a medical necessity by the payer,153.0,Full
+DEN000815,CLM28866,2025-12-30,CO-27,Expenses incurred after coverage terminated,101.32,Full
+DEN000816,CLM28867,2025-12-09,CO-50,Non-covered: not deemed a medical necessity by the payer,81.9,Partial
+DEN000817,CLM28898,2025-12-08,CO-22,Care may be covered by another payer per coordination of benefits,140.69,Full
+DEN000818,CLM28904,2026-01-03,CO-16,Claim lacks information or has submission/billing error(s),139.56,Full
+DEN000819,CLM28911,2025-12-13,CO-50,Non-covered: not deemed a medical necessity by the payer,69.65,Full
+DEN000820,CLM28945,2026-05-04,CO-29,The time limit for filing has expired,107.46,Full
+DEN000821,CLM28969,2026-01-04,CO-16,Claim lacks information or has submission/billing error(s),191.38,Full
+DEN000822,CLM29010,2025-12-19,CO-16,Claim lacks information or has submission/billing error(s),96.43,Full
+DEN000823,CLM29028,2025-12-15,CO-50,Non-covered: not deemed a medical necessity by the payer,34.8,Partial
+DEN000824,CLM29048,2025-12-10,CO-50,Non-covered: not deemed a medical necessity by the payer,276.86,Full
+DEN000825,CLM29060,2025-12-22,CO-16,Claim lacks information or has submission/billing error(s),125.51,Full
+DEN000826,CLM29122,2025-12-17,CO-18,Exact duplicate claim/service,207.98,Full
+DEN000827,CLM29132,2025-12-27,CO-22,Care may be covered by another payer per coordination of benefits,701.44,Full
+DEN000828,CLM29142,2025-12-12,CO-27,Expenses incurred after coverage terminated,44.39,Full
+DEN000829,CLM29153,2026-01-07,CO-50,Non-covered: not deemed a medical necessity by the payer,134.1,Full
+DEN000830,CLM29156,2025-12-31,CO-197,Precertification/authorization/notification absent,100.22,Full
+DEN000831,CLM29164,2025-12-25,CO-18,Exact duplicate claim/service,20.2,Full
+DEN000832,CLM29169,2025-12-27,CO-16,Claim lacks information or has submission/billing error(s),10.59,Full
+DEN000833,CLM29176,2025-12-21,CO-50,Non-covered: not deemed a medical necessity by the payer,243.8,Partial
+DEN000834,CLM29233,2026-01-05,CO-22,Care may be covered by another payer per coordination of benefits,122.78,Full
+DEN000835,CLM29247,2025-12-07,CO-50,Non-covered: not deemed a medical necessity by the payer,31.99,Partial
+DEN000836,CLM29263,2026-07-11,CO-29,The time limit for filing has expired,140.89,Full
+DEN000837,CLM29282,2025-12-25,CO-97,Benefit included in payment for another service (bundling),104.7,Partial
+DEN000838,CLM29287,2025-12-28,CO-50,Non-covered: not deemed a medical necessity by the payer,95.26,Partial
+DEN000839,CLM29297,2025-12-20,CO-50,Non-covered: not deemed a medical necessity by the payer,101.37,Full
+DEN000840,CLM29321,2025-12-25,CO-50,Non-covered: not deemed a medical necessity by the payer,109.57,Full
+DEN000841,CLM29343,2025-12-21,CO-97,Benefit included in payment for another service (bundling),36.19,Partial
+DEN000842,CLM29368,2026-04-04,CO-29,The time limit for filing has expired,78.68,Full
+DEN000843,CLM29376,2026-04-18,CO-29,The time limit for filing has expired,148.35,Full
+DEN000844,CLM29380,2025-12-21,CO-16,Claim lacks information or has submission/billing error(s),103.09,Full
+DEN000845,CLM29381,2025-12-30,CO-197,Precertification/authorization/notification absent,721.65,Full
+DEN000846,CLM29388,2025-12-15,CO-16,Claim lacks information or has submission/billing error(s),1328.24,Full
+DEN000847,CLM29401,2025-12-28,CO-27,Expenses incurred after coverage terminated,141.71,Full
+DEN000848,CLM29419,2025-12-21,CO-50,Non-covered: not deemed a medical necessity by the payer,198.3,Full
+DEN000849,CLM29464,2026-07-19,CO-29,The time limit for filing has expired,148.7,Full
+DEN000850,CLM29479,2025-12-31,CO-27,Expenses incurred after coverage terminated,566.58,Full
+DEN000851,CLM29482,2026-01-01,CO-197,Precertification/authorization/notification absent,1275.24,Full
+DEN000852,CLM29524,2026-01-11,CO-16,Claim lacks information or has submission/billing error(s),32.38,Full
+DEN000853,CLM29542,2026-01-09,CO-16,Claim lacks information or has submission/billing error(s),109.02,Full
+DEN000854,CLM29612,2026-01-02,CO-50,Non-covered: not deemed a medical necessity by the payer,17.46,Partial
+DEN000855,CLM29613,2025-12-29,CO-197,Precertification/authorization/notification absent,200.09,Full
+DEN000856,CLM29647,2025-12-23,CO-16,Claim lacks information or has submission/billing error(s),43.88,Full
+DEN000857,CLM29650,2026-01-29,CO-16,Claim lacks information or has submission/billing error(s),128.55,Full
+DEN000858,CLM29702,2025-12-29,CO-27,Expenses incurred after coverage terminated,137.6,Full
+DEN000859,CLM29708,2025-12-21,CO-16,Claim lacks information or has submission/billing error(s),25.1,Full
+DEN000860,CLM29713,2025-12-24,CO-50,Non-covered: not deemed a medical necessity by the payer,3.54,Partial
+DEN000861,CLM29737,2026-07-13,CO-29,The time limit for filing has expired,439.75,Full
+DEN000862,CLM29749,2026-06-30,CO-29,The time limit for filing has expired,145.73,Full
+DEN000863,CLM29804,2025-12-23,CO-16,Claim lacks information or has submission/billing error(s),105.07,Full
+DEN000864,CLM29806,2026-01-19,CO-50,Non-covered: not deemed a medical necessity by the payer,138.46,Full
+DEN000865,CLM29811,2025-12-25,CO-50,Non-covered: not deemed a medical necessity by the payer,8.44,Partial
+DEN000866,CLM29836,2026-01-09,CO-18,Exact duplicate claim/service,202.07,Full
+DEN000867,CLM29841,2026-01-01,CO-50,Non-covered: not deemed a medical necessity by the payer,143.75,Partial
+DEN000868,CLM29855,2025-12-31,CO-97,Benefit included in payment for another service (bundling),947.95,Partial
+DEN000869,CLM29887,2026-05-02,CO-29,The time limit for filing has expired,144.01,Full
+DEN000870,CLM29895,2026-01-18,CO-50,Non-covered: not deemed a medical necessity by the payer,452.78,Full
+DEN000871,CLM29914,2026-06-10,CO-27,Expenses incurred after coverage terminated,54.24,Full
+DEN000872,CLM29926,2026-02-04,CO-16,Claim lacks information or has submission/billing error(s),122.53,Full
+DEN000873,CLM29971,2026-01-20,CO-16,Claim lacks information or has submission/billing error(s),149.14,Full
+DEN000874,CLM29988,2026-01-10,CO-16,Claim lacks information or has submission/billing error(s),24.52,Full
+DEN000875,CLM29995,2026-02-25,CO-197,Precertification/authorization/notification absent,146.89,Full
+DEN000876,CLM30005,2026-01-28,CO-16,Claim lacks information or has submission/billing error(s),52.43,Full
+DEN000877,CLM30016,2025-12-30,CO-18,Exact duplicate claim/service,89.09,Full
+DEN000878,CLM30027,2025-12-27,CO-197,Precertification/authorization/notification absent,607.43,Full
+DEN000879,CLM30030,2026-01-13,CO-50,Non-covered: not deemed a medical necessity by the payer,91.35,Full
+DEN000880,CLM30033,2026-01-07,CO-18,Exact duplicate claim/service,151.43,Full
+DEN000881,CLM30059,2026-01-10,CO-16,Claim lacks information or has submission/billing error(s),214.51,Full
+DEN000882,CLM30136,2026-01-09,CO-50,Non-covered: not deemed a medical necessity by the payer,186.48,Full
+DEN000883,CLM30139,2026-01-14,CO-16,Claim lacks information or has submission/billing error(s),161.1,Full
+DEN000884,CLM30149,2026-01-13,CO-27,Expenses incurred after coverage terminated,143.23,Full
+DEN000885,CLM30154,2026-01-20,CO-197,Precertification/authorization/notification absent,774.63,Full
+DEN000886,CLM30203,2026-01-01,CO-16,Claim lacks information or has submission/billing error(s),1646.03,Full
+DEN000887,CLM30213,2026-02-02,CO-97,Benefit included in payment for another service (bundling),37.53,Partial
+DEN000888,CLM30269,2026-01-27,CO-16,Claim lacks information or has submission/billing error(s),147.1,Full
+DEN000889,CLM30283,2026-01-16,CO-16,Claim lacks information or has submission/billing error(s),112.75,Full
+DEN000890,CLM30303,2026-01-08,CO-27,Expenses incurred after coverage terminated,744.07,Full
+DEN000891,CLM30390,2026-01-07,CO-22,Care may be covered by another payer per coordination of benefits,120.46,Full
+DEN000892,CLM30402,2026-04-10,CO-50,Non-covered: not deemed a medical necessity by the payer,600.9,Full
+DEN000893,CLM30456,2026-06-13,CO-29,The time limit for filing has expired,142.47,Full
+DEN000894,CLM30468,2026-01-12,CO-16,Claim lacks information or has submission/billing error(s),105.53,Full
+DEN000895,CLM30484,2026-01-13,CO-16,Claim lacks information or has submission/billing error(s),135.19,Full
+DEN000896,CLM30499,2026-01-16,CO-197,Precertification/authorization/notification absent,1343.4,Full
+DEN000897,CLM30524,2026-01-29,CO-16,Claim lacks information or has submission/billing error(s),101.57,Full
+DEN000898,CLM30578,2026-01-20,CO-18,Exact duplicate claim/service,106.17,Full
+DEN000899,CLM30627,2026-01-29,CO-197,Precertification/authorization/notification absent,1125.93,Full
+DEN000900,CLM30693,2026-02-05,CO-16,Claim lacks information or has submission/billing error(s),99.23,Full
+DEN000901,CLM30697,2026-01-14,CO-197,Precertification/authorization/notification absent,254.74,Full
+DEN000902,CLM30714,2026-07-28,CO-29,The time limit for filing has expired,54.34,Full
+DEN000903,CLM30721,2026-01-18,CO-16,Claim lacks information or has submission/billing error(s),121.47,Full
+DEN000904,CLM30724,2026-08-16,CO-29,The time limit for filing has expired,119.46,Full
+DEN000905,CLM30730,2026-01-16,CO-16,Claim lacks information or has submission/billing error(s),95.22,Full
+DEN000906,CLM30753,2026-02-19,CO-197,Precertification/authorization/notification absent,942.79,Full
+DEN000907,CLM30758,2026-02-03,CO-27,Expenses incurred after coverage terminated,79.68,Full
+DEN000908,CLM30804,2026-02-07,CO-16,Claim lacks information or has submission/billing error(s),144.94,Full
+DEN000909,CLM30808,2026-01-26,CO-16,Claim lacks information or has submission/billing error(s),1450.88,Full
+DEN000910,CLM30856,2026-01-26,CO-50,Non-covered: not deemed a medical necessity by the payer,58.09,Partial
+DEN000911,CLM30857,2026-01-25,CO-27,Expenses incurred after coverage terminated,63.43,Full
+DEN000912,CLM30882,2026-01-25,CO-97,Benefit included in payment for another service (bundling),54.9,Partial
+DEN000913,CLM30895,2026-01-20,CO-22,Care may be covered by another payer per coordination of benefits,162.62,Full
+DEN000914,CLM30977,2026-02-07,CO-18,Exact duplicate claim/service,84.35,Full
+DEN000915,CLM31000,2026-08-28,CO-29,The time limit for filing has expired,67.69,Full
+DEN000916,CLM31008,2026-02-13,CO-18,Exact duplicate claim/service,142.23,Full
+DEN000917,CLM31020,2026-01-30,CO-16,Claim lacks information or has submission/billing error(s),76.32,Full
+DEN000918,CLM31044,2026-02-22,CO-16,Claim lacks information or has submission/billing error(s),76.42,Full
+DEN000919,CLM31065,2026-01-21,CO-22,Care may be covered by another payer per coordination of benefits,102.99,Full
+DEN000920,CLM31085,2026-03-12,CO-22,Care may be covered by another payer per coordination of benefits,99.48,Full
+DEN000921,CLM31093,2026-01-24,CO-16,Claim lacks information or has submission/billing error(s),68.99,Full
+DEN000922,CLM31136,2026-02-11,CO-18,Exact duplicate claim/service,141.59,Full
+DEN000923,CLM31164,2026-02-07,CO-197,Precertification/authorization/notification absent,983.78,Full
+DEN000924,CLM31203,2026-01-24,CO-22,Care may be covered by another payer per coordination of benefits,70.14,Full
+DEN000925,CLM31207,2026-02-10,CO-27,Expenses incurred after coverage terminated,2348.36,Full
+DEN000926,CLM31246,2026-02-03,CO-97,Benefit included in payment for another service (bundling),388.31,Partial
+DEN000927,CLM31265,2026-02-14,CO-197,Precertification/authorization/notification absent,1512.64,Full
+DEN000928,CLM31272,2026-02-10,CO-50,Non-covered: not deemed a medical necessity by the payer,885.19,Partial
+DEN000929,CLM31283,2026-08-10,CO-29,The time limit for filing has expired,1356.29,Full
+DEN000930,CLM31296,2026-02-06,CO-16,Claim lacks information or has submission/billing error(s),75.76,Full
+DEN000931,CLM31307,2026-07-26,CO-29,The time limit for filing has expired,100.38,Full
+DEN000932,CLM31329,2026-02-08,CO-197,Precertification/authorization/notification absent,204.48,Full
+DEN000933,CLM31357,2026-02-06,CO-18,Exact duplicate claim/service,199.19,Full
+DEN000934,CLM31359,2026-01-23,CO-16,Claim lacks information or has submission/billing error(s),67.07,Full
+DEN000935,CLM31362,2026-01-26,CO-197,Precertification/authorization/notification absent,1031.63,Full
+DEN000936,CLM31376,2026-01-30,CO-50,Non-covered: not deemed a medical necessity by the payer,1.78,Partial
+DEN000937,CLM31390,2026-02-02,CO-50,Non-covered: not deemed a medical necessity by the payer,24.85,Partial
+DEN000938,CLM31410,2026-03-31,CO-197,Precertification/authorization/notification absent,316.05,Full
+DEN000939,CLM31466,2026-06-15,CO-29,The time limit for filing has expired,1051.63,Full
+DEN000940,CLM31500,2026-01-26,CO-16,Claim lacks information or has submission/billing error(s),97.45,Full
+DEN000941,CLM31577,2026-01-27,CO-197,Precertification/authorization/notification absent,1093.62,Full
+DEN000942,CLM31580,2026-02-12,CO-197,Precertification/authorization/notification absent,159.19,Full
+DEN000943,CLM31598,2026-02-12,CO-16,Claim lacks information or has submission/billing error(s),72.43,Full
+DEN000944,CLM31629,2026-02-17,CO-197,Precertification/authorization/notification absent,609.12,Full
+DEN000945,CLM31639,2026-02-20,CO-197,Precertification/authorization/notification absent,738.8,Full
+DEN000946,CLM31640,2026-02-14,CO-50,Non-covered: not deemed a medical necessity by the payer,153.46,Partial
+DEN000947,CLM31667,2026-02-01,CO-16,Claim lacks information or has submission/billing error(s),971.99,Full
+DEN000948,CLM31688,2026-01-29,CO-27,Expenses incurred after coverage terminated,101.06,Full
+DEN000949,CLM31705,2026-02-11,CO-16,Claim lacks information or has submission/billing error(s),34.12,Full
+DEN000950,CLM31734,2026-02-24,CO-50,Non-covered: not deemed a medical necessity by the payer,104.31,Full
+DEN000951,CLM31743,2026-02-20,CO-16,Claim lacks information or has submission/billing error(s),141.77,Full
+DEN000952,CLM31769,2026-02-21,CO-16,Claim lacks information or has submission/billing error(s),76.01,Full
+DEN000953,CLM31774,2026-02-23,CO-16,Claim lacks information or has submission/billing error(s),141.13,Full
+DEN000954,CLM31800,2026-02-21,CO-50,Non-covered: not deemed a medical necessity by the payer,68.8,Full
+DEN000955,CLM31810,2026-02-14,CO-97,Benefit included in payment for another service (bundling),3.24,Partial
+DEN000956,CLM31814,2026-02-13,CO-27,Expenses incurred after coverage terminated,71.4,Full
+DEN000957,CLM31847,2026-02-03,CO-50,Non-covered: not deemed a medical necessity by the payer,94.55,Full
+DEN000958,CLM31854,2026-02-01,CO-22,Care may be covered by another payer per coordination of benefits,2501.08,Full
+DEN000959,CLM31893,2026-02-01,CO-50,Non-covered: not deemed a medical necessity by the payer,23.55,Partial
+DEN000960,CLM31959,2026-02-15,CO-18,Exact duplicate claim/service,209.28,Full
+DEN000961,CLM32008,2026-03-06,CO-16,Claim lacks information or has submission/billing error(s),135.84,Full
+DEN000962,CLM32041,2026-02-21,CO-197,Precertification/authorization/notification absent,3316.62,Full
+DEN000963,CLM32089,2026-02-12,CO-16,Claim lacks information or has submission/billing error(s),187.48,Full
+DEN000964,CLM32100,2026-02-14,CO-97,Benefit included in payment for another service (bundling),46.71,Partial
+DEN000965,CLM32110,2026-02-06,CO-50,Non-covered: not deemed a medical necessity by the payer,203.24,Full
+DEN000966,CLM32120,2026-06-28,CO-29,The time limit for filing has expired,98.79,Full
+DEN000967,CLM32143,2026-02-24,CO-197,Precertification/authorization/notification absent,132.31,Full
+DEN000968,CLM32169,2026-02-13,CO-50,Non-covered: not deemed a medical necessity by the payer,159.71,Full
+DEN000969,CLM32172,2026-02-07,CO-50,Non-covered: not deemed a medical necessity by the payer,110.15,Full
+DEN000970,CLM32176,2026-02-09,CO-16,Claim lacks information or has submission/billing error(s),86.93,Full
+DEN000971,CLM32187,2026-02-14,CO-16,Claim lacks information or has submission/billing error(s),696.79,Full
+DEN000972,CLM32197,2026-02-17,CO-197,Precertification/authorization/notification absent,129.14,Full
+DEN000973,CLM32217,2026-02-19,CO-22,Care may be covered by another payer per coordination of benefits,419.95,Full
+DEN000974,CLM32219,2026-03-04,CO-197,Precertification/authorization/notification absent,868.06,Full
+DEN000975,CLM32230,2026-08-21,CO-29,The time limit for filing has expired,647.98,Full
+DEN000976,CLM32234,2026-02-19,CO-16,Claim lacks information or has submission/billing error(s),203.4,Full
+DEN000977,CLM32239,2026-02-21,CO-16,Claim lacks information or has submission/billing error(s),154.24,Full
+DEN000978,CLM32252,2026-08-25,CO-29,The time limit for filing has expired,137.69,Full
+DEN000979,CLM32307,2026-09-25,CO-29,The time limit for filing has expired,128.1,Full
+DEN000980,CLM32321,2026-02-18,CO-50,Non-covered: not deemed a medical necessity by the payer,1625.3,Full
+DEN000981,CLM32402,2026-02-19,CO-18,Exact duplicate claim/service,133.53,Full
+DEN000982,CLM32407,2026-02-10,CO-16,Claim lacks information or has submission/billing error(s),65.19,Full
+DEN000983,CLM32414,2026-02-04,CO-50,Non-covered: not deemed a medical necessity by the payer,195.06,Full
+DEN000984,CLM32442,2026-02-21,CO-22,Care may be covered by another payer per coordination of benefits,69.38,Full
+DEN000985,CLM32463,2026-02-17,CO-16,Claim lacks information or has submission/billing error(s),140.59,Full
+DEN000986,CLM32467,2026-02-21,CO-16,Claim lacks information or has submission/billing error(s),132.82,Full
+DEN000987,CLM32479,2026-02-23,CO-197,Precertification/authorization/notification absent,466.78,Full
+DEN000988,CLM32522,2026-06-22,CO-50,Non-covered: not deemed a medical necessity by the payer,87.61,Partial
+DEN000989,CLM32537,2026-02-16,CO-22,Care may be covered by another payer per coordination of benefits,126.01,Full
+DEN000990,CLM32546,2026-02-22,CO-50,Non-covered: not deemed a medical necessity by the payer,186.04,Full
+DEN000991,CLM32583,2026-02-13,CO-50,Non-covered: not deemed a medical necessity by the payer,61.47,Partial
+DEN000992,CLM32596,2026-03-02,CO-18,Exact duplicate claim/service,64.13,Full
+DEN000993,CLM32598,2026-05-14,CO-22,Care may be covered by another payer per coordination of benefits,12.6,Full
+DEN000994,CLM32635,2026-03-08,CO-27,Expenses incurred after coverage terminated,473.01,Full
+DEN000995,CLM32682,2026-08-31,CO-29,The time limit for filing has expired,453.68,Full
+DEN000996,CLM32686,2026-02-20,CO-22,Care may be covered by another payer per coordination of benefits,870.82,Full
+DEN000997,CLM32690,2026-03-05,CO-16,Claim lacks information or has submission/billing error(s),318.73,Full
+DEN000998,CLM32693,2026-02-28,CO-50,Non-covered: not deemed a medical necessity by the payer,18.47,Partial
+DEN000999,CLM32720,2026-03-08,CO-50,Non-covered: not deemed a medical necessity by the payer,56.16,Full
+DEN001000,CLM32732,2026-03-19,CO-197,Precertification/authorization/notification absent,123.85,Full
+DEN001001,CLM32763,2026-02-24,CO-18,Exact duplicate claim/service,2392.34,Full
+DEN001002,CLM32790,2026-03-04,CO-50,Non-covered: not deemed a medical necessity by the payer,152.93,Full
+DEN001003,CLM32830,2026-02-17,CO-16,Claim lacks information or has submission/billing error(s),108.39,Full
+DEN001004,CLM32895,2026-02-17,CO-22,Care may be covered by another payer per coordination of benefits,938.07,Full
+DEN001005,CLM32914,2026-03-05,CO-22,Care may be covered by another payer per coordination of benefits,149.9,Full
+DEN001006,CLM32928,2026-02-27,CO-16,Claim lacks information or has submission/billing error(s),175.77,Full
+DEN001007,CLM32930,2026-07-11,CO-29,The time limit for filing has expired,1879.08,Full
+DEN001008,CLM32980,2026-02-24,CO-16,Claim lacks information or has submission/billing error(s),138.91,Full
+DEN001009,CLM32998,2026-08-15,CO-29,The time limit for filing has expired,18.74,Full
+DEN001010,CLM33124,2026-03-11,CO-22,Care may be covered by another payer per coordination of benefits,86.65,Full
+DEN001011,CLM33132,2026-02-19,CO-16,Claim lacks information or has submission/billing error(s),56.28,Full
+DEN001012,CLM33146,2026-03-15,CO-50,Non-covered: not deemed a medical necessity by the payer,136.52,Full
+DEN001013,CLM33215,2026-03-08,CO-22,Care may be covered by another payer per coordination of benefits,1029.46,Full
+DEN001014,CLM33221,2026-03-07,CO-50,Non-covered: not deemed a medical necessity by the payer,64.22,Full
+DEN001015,CLM33241,2026-03-15,CO-50,Non-covered: not deemed a medical necessity by the payer,145.21,Full
+DEN001016,CLM33244,2026-02-25,CO-22,Care may be covered by another payer per coordination of benefits,67.22,Full
+DEN001017,CLM33252,2026-02-25,CO-97,Benefit included in payment for another service (bundling),20.94,Partial
+DEN001018,CLM33300,2026-03-26,CO-50,Non-covered: not deemed a medical necessity by the payer,79.6,Full
+DEN001019,CLM33330,2026-03-04,CO-22,Care may be covered by another payer per coordination of benefits,64.14,Full
+DEN001020,CLM33374,2026-03-03,CO-50,Non-covered: not deemed a medical necessity by the payer,65.67,Partial
+DEN001021,CLM33415,2026-02-27,CO-197,Precertification/authorization/notification absent,1072.84,Full
+DEN001022,CLM33417,2026-03-19,CO-50,Non-covered: not deemed a medical necessity by the payer,77.87,Full
+DEN001024,CLM33458,2026-03-17,CO-97,Benefit included in payment for another service (bundling),33.95,Partial
+DEN001025,CLM33470,2026-02-27,CO-16,Claim lacks information or has submission/billing error(s),101.78,Full
+DEN001026,CLM33493,2026-03-18,CO-50,Non-covered: not deemed a medical necessity by the payer,13.59,Partial
+DEN001027,CLM33497,2026-03-03,CO-197,Precertification/authorization/notification absent,2370.21,Full
+DEN001028,CLM33505,2026-03-23,CO-16,Claim lacks information or has submission/billing error(s),75.13,Full
+DEN001029,CLM33513,2026-02-28,CO-197,Precertification/authorization/notification absent,929.92,Full
+DEN001030,CLM33516,2026-03-08,CO-197,Precertification/authorization/notification absent,1010.76,Full
+DEN001031,CLM33529,2026-03-16,CO-27,Expenses incurred after coverage terminated,103.16,Full
+DEN001032,CLM33538,2026-03-09,CO-16,Claim lacks information or has submission/billing error(s),83.18,Full
+DEN001033,CLM33539,2026-02-28,CO-16,Claim lacks information or has submission/billing error(s),179.25,Full
+DEN001034,CLM33563,2026-03-04,CO-27,Expenses incurred after coverage terminated,103.09,Full
+DEN001035,CLM33581,2026-03-17,CO-22,Care may be covered by another payer per coordination of benefits,136.69,Full
+DEN001036,CLM33590,2026-03-06,CO-50,Non-covered: not deemed a medical necessity by the payer,450.71,Partial
+DEN001037,CLM33613,2026-03-20,CO-50,Non-covered: not deemed a medical necessity by the payer,36.82,Full
+DEN001038,CLM33622,2026-03-15,CO-27,Expenses incurred after coverage terminated,137.54,Full
+DEN001039,CLM33629,2026-03-08,CO-27,Expenses incurred after coverage terminated,245.71,Full
+DEN001040,CLM33680,2026-03-19,CO-16,Claim lacks information or has submission/billing error(s),59.69,Full
+DEN001041,CLM33719,2026-03-05,CO-16,Claim lacks information or has submission/billing error(s),50.67,Full
+DEN001042,CLM33725,2026-03-21,CO-50,Non-covered: not deemed a medical necessity by the payer,20.01,Full
+DEN001043,CLM33792,2026-10-02,CO-29,The time limit for filing has expired,109.65,Full
+DEN001044,CLM33810,2026-03-16,CO-197,Precertification/authorization/notification absent,1502.56,Full
+DEN001045,CLM33812,2026-03-19,CO-197,Precertification/authorization/notification absent,17.09,Full
+DEN001046,CLM33830,2026-03-05,CO-27,Expenses incurred after coverage terminated,95.38,Full
+DEN001047,CLM33853,2026-03-09,CO-16,Claim lacks information or has submission/billing error(s),60.18,Full
+DEN001048,CLM33939,2026-03-31,CO-97,Benefit included in payment for another service (bundling),8.15,Partial
+DEN001049,CLM33956,2026-11-17,CO-29,The time limit for filing has expired,959.34,Full
+DEN001050,CLM33973,2026-03-17,CO-50,Non-covered: not deemed a medical necessity by the payer,37.44,Partial
+DEN001051,CLM33975,2026-03-20,CO-16,Claim lacks information or has submission/billing error(s),114.02,Full
+DEN001052,CLM33993,2026-04-01,CO-16,Claim lacks information or has submission/billing error(s),94.33,Full
+DEN001053,CLM34022,2026-03-07,CO-22,Care may be covered by another payer per coordination of benefits,138.71,Full
+DEN001054,CLM34040,2026-03-25,CO-197,Precertification/authorization/notification absent,907.61,Full
+DEN001055,CLM34070,2026-03-20,CO-22,Care may be covered by another payer per coordination of benefits,38.83,Full
+DEN001056,CLM34081,2026-03-01,CO-16,Claim lacks information or has submission/billing error(s),147.3,Full
+DEN001057,CLM34099,2026-03-17,CO-197,Precertification/authorization/notification absent,1072.22,Full
+DEN001058,CLM34100,2026-03-17,CO-27,Expenses incurred after coverage terminated,69.4,Full
+DEN001059,CLM34118,2026-04-04,CO-50,Non-covered: not deemed a medical necessity by the payer,143.62,Full
+DEN001060,CLM34160,2026-03-07,CO-27,Expenses incurred after coverage terminated,190.47,Full
+DEN001061,CLM34193,2026-03-25,CO-27,Expenses incurred after coverage terminated,53.21,Full
+DEN001062,CLM34204,2026-03-24,CO-22,Care may be covered by another payer per coordination of benefits,11.48,Full
+DEN001063,CLM34239,2026-03-28,CO-16,Claim lacks information or has submission/billing error(s),139.53,Full
+DEN001064,CLM34244,2026-03-30,CO-16,Claim lacks information or has submission/billing error(s),448.54,Full
+DEN001065,CLM34268,2026-09-24,CO-29,The time limit for filing has expired,125.76,Full
+DEN001066,CLM34281,2026-03-21,CO-22,Care may be covered by another payer per coordination of benefits,127.65,Full
+DEN001067,CLM34307,2026-04-01,CO-16,Claim lacks information or has submission/billing error(s),1242.12,Full
+DEN001068,CLM34309,2026-03-17,CO-22,Care may be covered by another payer per coordination of benefits,17.21,Full
+DEN001069,CLM34315,2026-05-25,CO-22,Care may be covered by another payer per coordination of benefits,150.65,Full
+DEN001070,CLM34318,2026-03-14,CO-16,Claim lacks information or has submission/billing error(s),186.25,Full
+DEN001071,CLM34332,2026-03-22,CO-22,Care may be covered by another payer per coordination of benefits,64.24,Full
+DEN001072,CLM34353,2026-03-31,CO-22,Care may be covered by another payer per coordination of benefits,116.2,Full
+DEN001073,CLM34371,2026-03-14,CO-50,Non-covered: not deemed a medical necessity by the payer,100.18,Full
+DEN001074,CLM34380,2026-03-24,CO-197,Precertification/authorization/notification absent,663.85,Full
+DEN001075,CLM34393,2026-03-16,CO-16,Claim lacks information or has submission/billing error(s),134.83,Full
+DEN001076,CLM34409,2026-03-18,CO-16,Claim lacks information or has submission/billing error(s),130.7,Full
+DEN001078,CLM34501,2026-03-25,CO-22,Care may be covered by another payer per coordination of benefits,877.52,Full
+DEN001079,CLM34525,2026-03-21,CO-16,Claim lacks information or has submission/billing error(s),100.08,Full
+DEN001080,CLM34530,2026-03-25,CO-22,Care may be covered by another payer per coordination of benefits,1079.63,Full
+DEN001081,CLM34557,2026-04-10,CO-18,Exact duplicate claim/service,115.63,Full
+DEN001082,CLM34606,2026-04-06,CO-197,Precertification/authorization/notification absent,937.87,Full
+DEN001083,CLM34634,2026-04-05,CO-27,Expenses incurred after coverage terminated,71.09,Full
+DEN001084,CLM34656,2026-03-28,CO-27,Expenses incurred after coverage terminated,513.78,Full
+DEN001085,CLM34667,2026-04-13,CO-22,Care may be covered by another payer per coordination of benefits,549.72,Full
+DEN001086,CLM34769,2026-04-03,CO-50,Non-covered: not deemed a medical necessity by the payer,98.69,Partial
+DEN001087,CLM34793,2026-03-24,CO-16,Claim lacks information or has submission/billing error(s),107.89,Full
+DEN001088,CLM34810,2026-03-27,CO-197,Precertification/authorization/notification absent,907.89,Full
+DEN001089,CLM34824,2026-04-11,CO-18,Exact duplicate claim/service,143.85,Full
+DEN001090,CLM34880,2026-03-30,CO-50,Non-covered: not deemed a medical necessity by the payer,14.15,Full
+DEN001091,CLM34899,2026-03-31,CO-22,Care may be covered by another payer per coordination of benefits,71.9,Full
+DEN001092,CLM34917,2026-03-20,CO-16,Claim lacks information or has submission/billing error(s),137.59,Full
+DEN001093,CLM34953,2026-04-19,CO-18,Exact duplicate claim/service,62.26,Full
+DEN001094,CLM34978,2026-08-29,CO-97,Benefit included in payment for another service (bundling),18.2,Partial
+DEN001095,CLM34990,2026-10-20,CO-29,The time limit for filing has expired,62.74,Full
+DEN001096,CLM34993,2026-03-31,CO-16,Claim lacks information or has submission/billing error(s),190.11,Full
+DEN001097,CLM35120,2026-03-31,CO-22,Care may be covered by another payer per coordination of benefits,101.52,Full
+DEN001098,CLM35155,2026-04-02,CO-16,Claim lacks information or has submission/billing error(s),125.66,Full
+DEN001099,CLM35156,2026-04-29,CO-50,Non-covered: not deemed a medical necessity by the payer,1171.42,Full
+DEN001100,CLM35157,2026-03-27,CO-16,Claim lacks information or has submission/billing error(s),63.23,Full
+DEN001101,CLM35166,2026-07-27,CO-16,Claim lacks information or has submission/billing error(s),55.64,Full
+DEN001102,CLM35236,2026-04-01,CO-22,Care may be covered by another payer per coordination of benefits,43.91,Full
+DEN001103,CLM35237,2026-04-22,CO-16,Claim lacks information or has submission/billing error(s),2276.82,Full
+DEN001104,CLM35244,2026-03-29,CO-18,Exact duplicate claim/service,899.34,Full
+DEN001105,CLM35259,2026-03-30,CO-50,Non-covered: not deemed a medical necessity by the payer,984.81,Full
+DEN001106,CLM35312,2026-04-04,CO-22,Care may be covered by another payer per coordination of benefits,123.11,Full
+DEN001107,CLM35337,2026-04-10,CO-197,Precertification/authorization/notification absent,1942.62,Full
+DEN001108,CLM35374,2026-04-06,CO-197,Precertification/authorization/notification absent,1179.25,Full
+DEN001109,CLM35385,2026-03-28,CO-50,Non-covered: not deemed a medical necessity by the payer,65.01,Full
+DEN001110,CLM35424,2026-04-04,CO-18,Exact duplicate claim/service,69.38,Full
+DEN001111,CLM35433,2026-10-05,CO-29,The time limit for filing has expired,98.22,Full
+DEN001112,CLM35463,2026-05-05,CO-27,Expenses incurred after coverage terminated,541.11,Full
+DEN001114,CLM35499,2026-04-04,CO-16,Claim lacks information or has submission/billing error(s),73.12,Full
+DEN001115,CLM35524,2026-04-28,CO-97,Benefit included in payment for another service (bundling),12.05,Partial
+DEN001116,CLM35555,2026-05-03,CO-27,Expenses incurred after coverage terminated,122.43,Full
+DEN001117,CLM35596,2026-09-20,CO-29,The time limit for filing has expired,149.99,Full
+DEN001118,CLM35623,2026-04-09,CO-197,Precertification/authorization/notification absent,1057.8,Full
+DEN001119,CLM35636,2026-09-14,CO-197,Precertification/authorization/notification absent,437.84,Full
+DEN001120,CLM35651,2026-04-22,CO-50,Non-covered: not deemed a medical necessity by the payer,53.98,Full
+DEN001121,CLM35659,2026-04-04,CO-16,Claim lacks information or has submission/billing error(s),126.44,Full
+DEN001122,CLM35675,2026-04-09,CO-197,Precertification/authorization/notification absent,1379.68,Full
+DEN001123,CLM35701,2026-04-04,CO-22,Care may be covered by another payer per coordination of benefits,17.83,Full
+DEN001124,CLM35728,2026-05-04,CO-22,Care may be covered by another payer per coordination of benefits,134.37,Full
+DEN001125,CLM35776,2026-04-11,CO-50,Non-covered: not deemed a medical necessity by the payer,45.01,Partial
+DEN001126,CLM35796,2026-07-30,CO-29,The time limit for filing has expired,1278.91,Full
+DEN001127,CLM35802,2026-09-18,CO-29,The time limit for filing has expired,146.92,Full
+DEN001128,CLM35834,2026-04-18,CO-197,Precertification/authorization/notification absent,1042.1,Full
+DEN001129,CLM35888,2026-04-22,CO-50,Non-covered: not deemed a medical necessity by the payer,55.78,Partial
+DEN001130,CLM35925,2026-04-30,CO-16,Claim lacks information or has submission/billing error(s),11.47,Full
+DEN001131,CLM35973,2026-07-19,CO-29,The time limit for filing has expired,209.25,Full
+DEN001132,CLM35995,2026-04-13,CO-22,Care may be covered by another payer per coordination of benefits,65.71,Full
+DEN001133,CLM35999,2026-11-01,CO-29,The time limit for filing has expired,189.62,Full
+DEN001134,CLM36004,2026-04-08,CO-50,Non-covered: not deemed a medical necessity by the payer,68.59,Full
+DEN001135,CLM36013,2026-04-20,CO-16,Claim lacks information or has submission/billing error(s),70.34,Full
+DEN001136,CLM36027,2026-04-04,CO-27,Expenses incurred after coverage terminated,250.68,Full
+DEN001137,CLM36029,2026-05-01,CO-22,Care may be covered by another payer per coordination of benefits,66.86,Full
+DEN001138,CLM36033,2026-05-04,CO-27,Expenses incurred after coverage terminated,673.12,Full
+DEN001139,CLM36042,2026-04-24,CO-16,Claim lacks information or has submission/billing error(s),140.27,Full
+DEN001140,CLM36099,2026-04-14,CO-50,Non-covered: not deemed a medical necessity by the payer,15.81,Partial
+DEN001141,CLM36133,2026-04-17,CO-22,Care may be covered by another payer per coordination of benefits,152.72,Full
+DEN001142,CLM36140,2026-04-26,CO-50,Non-covered: not deemed a medical necessity by the payer,14.8,Partial
+DEN001143,CLM36142,2026-04-21,CO-18,Exact duplicate claim/service,78.31,Full
+DEN001144,CLM36154,2026-04-30,CO-16,Claim lacks information or has submission/billing error(s),81.18,Full
+DEN001145,CLM36212,2026-04-16,CO-22,Care may be covered by another payer per coordination of benefits,152.41,Full
+DEN001146,CLM36222,2026-04-13,CO-22,Care may be covered by another payer per coordination of benefits,14.07,Full
+DEN001147,CLM36231,2026-10-12,CO-29,The time limit for filing has expired,104.31,Full
+DEN001148,CLM36234,2026-04-13,CO-22,Care may be covered by another payer per coordination of benefits,65.75,Full
+DEN001149,CLM36241,2026-05-05,CO-197,Precertification/authorization/notification absent,168.36,Full
+DEN001150,CLM36244,2026-04-21,CO-22,Care may be covered by another payer per coordination of benefits,191.65,Full
+DEN001151,CLM36326,2026-04-27,CO-50,Non-covered: not deemed a medical necessity by the payer,955.5,Full
+DEN001152,CLM36330,2026-04-22,CO-27,Expenses incurred after coverage terminated,20.19,Full
+DEN001153,CLM36359,2026-04-15,CO-97,Benefit included in payment for another service (bundling),44.64,Partial
+DEN001154,CLM36374,2026-04-25,CO-97,Benefit included in payment for another service (bundling),4.07,Partial
+DEN001155,CLM36399,2026-05-16,CO-197,Precertification/authorization/notification absent,1235.31,Full
+DEN001156,CLM36401,2026-04-25,CO-50,Non-covered: not deemed a medical necessity by the payer,109.31,Full
+DEN001157,CLM36441,2026-04-24,CO-50,Non-covered: not deemed a medical necessity by the payer,947.84,Full
+DEN001158,CLM36468,2026-05-11,CO-97,Benefit included in payment for another service (bundling),39.43,Partial
+DEN001159,CLM36472,2026-05-16,CO-50,Non-covered: not deemed a medical necessity by the payer,684.19,Full
+DEN001160,CLM36495,2026-05-05,CO-27,Expenses incurred after coverage terminated,34.9,Full
+DEN001161,CLM36497,2026-04-22,CO-16,Claim lacks information or has submission/billing error(s),112.85,Full
+DEN001162,CLM36620,2026-05-21,CO-50,Non-covered: not deemed a medical necessity by the payer,56.01,Partial
+DEN001163,CLM36629,2026-05-02,CO-50,Non-covered: not deemed a medical necessity by the payer,121.56,Full
+DEN001164,CLM36648,2026-05-14,CO-50,Non-covered: not deemed a medical necessity by the payer,670.03,Partial
+DEN001165,CLM36688,2026-04-27,CO-50,Non-covered: not deemed a medical necessity by the payer,133.72,Full
+DEN001166,CLM36703,2026-05-03,CO-50,Non-covered: not deemed a medical necessity by the payer,170.27,Full
+DEN001167,CLM36719,2026-05-08,CO-97,Benefit included in payment for another service (bundling),242.78,Partial
+DEN001168,CLM36750,2026-04-15,CO-197,Precertification/authorization/notification absent,145.67,Full
+DEN001169,CLM36794,2026-05-03,CO-97,Benefit included in payment for another service (bundling),5.25,Partial
+DEN001170,CLM36795,2026-06-01,CO-16,Claim lacks information or has submission/billing error(s),147.23,Full
+DEN001171,CLM36816,2026-11-10,CO-29,The time limit for filing has expired,109.79,Full
+DEN001172,CLM36864,2026-05-14,CO-22,Care may be covered by another payer per coordination of benefits,122.3,Full
+DEN001173,CLM36916,2026-11-11,CO-29,The time limit for filing has expired,105.43,Full
+DEN001174,CLM36932,2026-05-16,CO-50,Non-covered: not deemed a medical necessity by the payer,8.13,Partial
+DEN001175,CLM36993,2026-04-16,CO-16,Claim lacks information or has submission/billing error(s),180.4,Full
+DEN001176,CLM37013,2026-05-15,CO-97,Benefit included in payment for another service (bundling),42.98,Partial
+DEN001178,CLM37029,2026-04-30,CO-16,Claim lacks information or has submission/billing error(s),184.39,Full
+DEN001179,CLM37034,2026-10-10,CO-29,The time limit for filing has expired,1301.5,Full
+DEN001180,CLM37063,2026-04-26,CO-18,Exact duplicate claim/service,1197.84,Full
+DEN001181,CLM37080,2026-04-25,CO-50,Non-covered: not deemed a medical necessity by the payer,22.2,Partial
+DEN001182,CLM37126,2026-05-13,CO-16,Claim lacks information or has submission/billing error(s),92.98,Full
+DEN001183,CLM37138,2026-05-03,CO-97,Benefit included in payment for another service (bundling),164.98,Partial
+DEN001184,CLM37143,2026-04-30,CO-197,Precertification/authorization/notification absent,971.96,Full
+DEN001185,CLM37170,2026-05-31,CO-50,Non-covered: not deemed a medical necessity by the payer,458.06,Full
+DEN001186,CLM37249,2026-05-08,CO-197,Precertification/authorization/notification absent,903.47,Full
+DEN001187,CLM37263,2026-05-04,CO-27,Expenses incurred after coverage terminated,109.87,Full
+DEN001188,CLM37343,2026-04-30,CO-16,Claim lacks information or has submission/billing error(s),1007.04,Full
+DEN001189,CLM37384,2026-05-07,CO-22,Care may be covered by another payer per coordination of benefits,143.68,Full
+DEN001190,CLM37446,2026-05-04,CO-197,Precertification/authorization/notification absent,1192.37,Full
+DEN001191,CLM37482,2026-05-14,CO-27,Expenses incurred after coverage terminated,154.88,Full
+DEN001192,CLM37484,2026-05-16,CO-27,Expenses incurred after coverage terminated,146.42,Full
+DEN001193,CLM37489,2026-04-30,CO-22,Care may be covered by another payer per coordination of benefits,33.56,Full
+DEN001194,CLM37504,2026-11-21,CO-29,The time limit for filing has expired,40.87,Full
+DEN001195,CLM37506,2026-12-02,CO-29,The time limit for filing has expired,65.52,Full
+DEN001196,CLM37533,2026-11-15,CO-29,The time limit for filing has expired,137.62,Full
+DEN001197,CLM37575,2026-05-14,CO-22,Care may be covered by another payer per coordination of benefits,587.32,Full
+DEN001198,CLM37591,2026-05-22,CO-50,Non-covered: not deemed a medical necessity by the payer,50.48,Partial
+DEN001199,CLM37596,2026-05-19,CO-50,Non-covered: not deemed a medical necessity by the payer,43.07,Partial
+DEN001200,CLM37619,2026-05-13,CO-16,Claim lacks information or has submission/billing error(s),176.02,Full
+DEN001201,CLM37624,2026-05-29,CO-16,Claim lacks information or has submission/billing error(s),135.76,Full
+DEN001202,CLM37640,2026-10-15,CO-29,The time limit for filing has expired,591.15,Full
+DEN001203,CLM37646,2026-05-22,CO-16,Claim lacks information or has submission/billing error(s),70.94,Full
+DEN001204,CLM37655,2026-05-14,CO-22,Care may be covered by another payer per coordination of benefits,189.39,Full
+DEN001205,CLM37659,2026-05-12,CO-22,Care may be covered by another payer per coordination of benefits,58.83,Full
+DEN001206,CLM37726,2026-10-15,CO-29,The time limit for filing has expired,1312.21,Full
+DEN001207,CLM37729,2026-11-12,CO-29,The time limit for filing has expired,224.82,Full
+DEN001208,CLM37763,2026-05-11,CO-50,Non-covered: not deemed a medical necessity by the payer,1439.84,Full
+DEN001209,CLM37797,2026-05-26,CO-16,Claim lacks information or has submission/billing error(s),12.81,Full
+DEN001210,CLM37830,2026-05-08,CO-22,Care may be covered by another payer per coordination of benefits,181.14,Full
+DEN001211,CLM37844,2026-05-12,CO-50,Non-covered: not deemed a medical necessity by the payer,332.84,Partial
+DEN001212,CLM37949,2026-05-09,CO-27,Expenses incurred after coverage terminated,144.1,Full
+DEN001213,CLM37977,2026-05-24,CO-50,Non-covered: not deemed a medical necessity by the payer,149.45,Full
+DEN001214,CLM37980,2026-05-13,CO-50,Non-covered: not deemed a medical necessity by the payer,643.49,Full
+DEN001215,CLM37995,2026-05-27,CO-197,Precertification/authorization/notification absent,895.23,Full
+DEN001216,CLM38098,2026-05-19,CO-97,Benefit included in payment for another service (bundling),7.33,Partial
+DEN001217,CLM38100,2026-05-27,CO-197,Precertification/authorization/notification absent,1011.9,Full
+DEN001218,CLM38120,2026-06-08,CO-16,Claim lacks information or has submission/billing error(s),2447.14,Full
+DEN001219,CLM38195,2026-05-30,CO-197,Precertification/authorization/notification absent,1007.43,Full
+DEN001220,CLM38218,2026-05-17,CO-50,Non-covered: not deemed a medical necessity by the payer,17.74,Full
+DEN001221,CLM38239,2026-05-17,CO-197,Precertification/authorization/notification absent,2468.56,Full
+DEN001222,CLM38316,2026-05-28,CO-50,Non-covered: not deemed a medical necessity by the payer,12.24,Full
+DEN001223,CLM38320,2026-05-12,CO-16,Claim lacks information or has submission/billing error(s),14.25,Full
+DEN001224,CLM38327,2026-06-08,CO-16,Claim lacks information or has submission/billing error(s),153.62,Full
+DEN001225,CLM38331,2026-09-30,CO-29,The time limit for filing has expired,203.44,Full
+DEN001226,CLM38336,2026-05-17,CO-50,Non-covered: not deemed a medical necessity by the payer,11.86,Full
+DEN001227,CLM38350,2026-05-23,CO-50,Non-covered: not deemed a medical necessity by the payer,103.35,Full
+DEN001228,CLM38371,2026-05-25,CO-50,Non-covered: not deemed a medical necessity by the payer,21.94,Partial
+DEN001229,CLM38373,2026-05-17,CO-50,Non-covered: not deemed a medical necessity by the payer,900.69,Full
+DEN001230,CLM38421,2026-05-27,CO-22,Care may be covered by another payer per coordination of benefits,1281.51,Full
+DEN001231,CLM38442,2026-05-23,CO-18,Exact duplicate claim/service,134.01,Full
+DEN001232,CLM38456,2026-05-23,CO-50,Non-covered: not deemed a medical necessity by the payer,51.96,Full
+DEN001233,CLM38467,2026-05-25,CO-197,Precertification/authorization/notification absent,916.72,Full
+DEN001234,CLM38475,2026-06-16,CO-22,Care may be covered by another payer per coordination of benefits,868.46,Full
+DEN001235,CLM38477,2026-12-10,CO-29,The time limit for filing has expired,133.41,Full
+DEN001236,CLM38502,2026-06-06,CO-50,Non-covered: not deemed a medical necessity by the payer,17.35,Partial
+DEN001237,CLM38573,2026-06-27,CO-97,Benefit included in payment for another service (bundling),196.06,Partial
+DEN001238,CLM38575,2026-06-05,CO-197,Precertification/authorization/notification absent,742.41,Full
+DEN001239,CLM38587,2026-05-20,CO-18,Exact duplicate claim/service,101.45,Full
+DEN001240,CLM38606,2026-06-17,CO-16,Claim lacks information or has submission/billing error(s),80.81,Full
+DEN001241,CLM38626,2026-06-06,CO-50,Non-covered: not deemed a medical necessity by the payer,107.34,Full
+DEN001242,CLM38675,2026-05-28,CO-50,Non-covered: not deemed a medical necessity by the payer,298.45,Full
+DEN001243,CLM38698,2026-05-23,CO-197,Precertification/authorization/notification absent,523.02,Full
+DEN001244,CLM38716,2026-05-15,CO-16,Claim lacks information or has submission/billing error(s),98.04,Full
+DEN001245,CLM38724,2026-07-01,CO-18,Exact duplicate claim/service,70.57,Full
+DEN001246,CLM38731,2026-06-11,CO-50,Non-covered: not deemed a medical necessity by the payer,33.19,Partial
+DEN001247,CLM38790,2026-05-31,CO-50,Non-covered: not deemed a medical necessity by the payer,60.65,Full
+DEN001248,CLM38800,2026-06-01,CO-22,Care may be covered by another payer per coordination of benefits,8.99,Full
+DEN001249,CLM38834,2026-05-24,CO-27,Expenses incurred after coverage terminated,436.59,Full
+DEN001250,CLM38861,2026-06-06,CO-97,Benefit included in payment for another service (bundling),25.92,Partial
+DEN001251,CLM38877,2026-06-05,CO-197,Precertification/authorization/notification absent,2381.26,Full
+DEN001252,CLM38892,2026-06-10,CO-50,Non-covered: not deemed a medical necessity by the payer,65.16,Full
+DEN001253,CLM38903,2026-05-30,CO-16,Claim lacks information or has submission/billing error(s),99.23,Full
+DEN001254,CLM38921,2026-06-23,CO-197,Precertification/authorization/notification absent,583.26,Full
+DEN001255,CLM38953,2026-06-10,CO-50,Non-covered: not deemed a medical necessity by the payer,1053.6,Full
+DEN001256,CLM38978,2026-06-06,CO-197,Precertification/authorization/notification absent,458.46,Full
+DEN001257,CLM39006,2026-06-16,CO-16,Claim lacks information or has submission/billing error(s),720.52,Full
+DEN001258,CLM39033,2026-06-10,CO-197,Precertification/authorization/notification absent,977.94,Full
+DEN001259,CLM39051,2026-05-31,CO-197,Precertification/authorization/notification absent,925.53,Full
+DEN001260,CLM39063,2026-06-19,CO-197,Precertification/authorization/notification absent,950.84,Full
+DEN001261,CLM39070,2026-05-28,CO-50,Non-covered: not deemed a medical necessity by the payer,229.95,Partial
+DEN001262,CLM39087,2026-05-31,CO-16,Claim lacks information or has submission/billing error(s),214.52,Full
+DEN001263,CLM39114,2026-06-16,CO-16,Claim lacks information or has submission/billing error(s),3448.6,Full
+DEN001264,CLM39118,2026-06-20,CO-197,Precertification/authorization/notification absent,210.63,Full
+DEN001265,CLM39125,2026-05-30,CO-16,Claim lacks information or has submission/billing error(s),53.71,Full
+DEN001266,CLM39156,2026-06-20,CO-197,Precertification/authorization/notification absent,883.85,Full
+DEN001267,CLM39172,2026-06-07,CO-18,Exact duplicate claim/service,680.5,Full
+DEN001268,CLM39226,2026-06-20,CO-50,Non-covered: not deemed a medical necessity by the payer,100.25,Full
+DEN001269,CLM39265,2026-06-02,CO-18,Exact duplicate claim/service,46.51,Full
+DEN001270,CLM39271,2026-06-12,CO-197,Precertification/authorization/notification absent,76.78,Full
+DEN001271,CLM39291,2026-05-31,CO-27,Expenses incurred after coverage terminated,45.17,Full
+DEN001272,CLM39299,2026-06-04,CO-18,Exact duplicate claim/service,142.91,Full
+DEN001273,CLM39313,2026-06-06,CO-50,Non-covered: not deemed a medical necessity by the payer,45.19,Partial
+DEN001274,CLM39328,2026-06-24,CO-97,Benefit included in payment for another service (bundling),263.56,Partial
+DEN001275,CLM39330,2026-06-10,CO-27,Expenses incurred after coverage terminated,722.52,Full
+DEN001276,CLM39336,2026-05-24,CO-27,Expenses incurred after coverage terminated,164.92,Full
+DEN001277,CLM39361,2026-06-13,CO-16,Claim lacks information or has submission/billing error(s),145.14,Full
+DEN001278,CLM39403,2026-06-21,CO-197,Precertification/authorization/notification absent,1319.44,Full
+DEN001279,CLM39406,2026-06-06,CO-16,Claim lacks information or has submission/billing error(s),881.6,Full
+DEN001280,CLM39411,2026-06-15,CO-22,Care may be covered by another payer per coordination of benefits,72.18,Full
+DEN001281,CLM39431,2026-06-20,CO-197,Precertification/authorization/notification absent,546.31,Full
+DEN001282,CLM39437,2026-06-21,CO-50,Non-covered: not deemed a medical necessity by the payer,207.02,Full
+DEN001283,CLM39459,2026-06-25,CO-50,Non-covered: not deemed a medical necessity by the payer,18.26,Full
+DEN001284,CLM39500,2026-06-07,CO-50,Non-covered: not deemed a medical necessity by the payer,53.1,Full
+DEN001285,CLM39511,2026-06-07,CO-22,Care may be covered by another payer per coordination of benefits,13.36,Full
+DEN001286,CLM39526,2026-06-06,CO-50,Non-covered: not deemed a medical necessity by the payer,108.28,Full
+DEN001287,CLM39533,2026-06-08,CO-50,Non-covered: not deemed a medical necessity by the payer,106.23,Full
+DEN001288,CLM39547,2026-11-27,CO-29,The time limit for filing has expired,150.46,Full
+DEN001289,CLM39558,2026-06-25,CO-50,Non-covered: not deemed a medical necessity by the payer,384.36,Partial
+DEN001290,CLM39585,2026-06-08,CO-27,Expenses incurred after coverage terminated,551.33,Full
+DEN001291,CLM39588,2026-06-27,CO-16,Claim lacks information or has submission/billing error(s),102.34,Full
+DEN001292,CLM39599,2026-09-20,CO-22,Care may be covered by another payer per coordination of benefits,193.9,Full
+DEN001293,CLM39603,2026-06-24,CO-197,Precertification/authorization/notification absent,1201.65,Full
+DEN001294,CLM39630,2026-06-09,CO-97,Benefit included in payment for another service (bundling),79.11,Partial
+DEN001295,CLM39644,2026-06-13,CO-27,Expenses incurred after coverage terminated,99.39,Full
+DEN001296,CLM39653,2026-06-29,CO-22,Care may be covered by another payer per coordination of benefits,94.6,Full
+DEN001297,CLM39728,2026-06-26,CO-16,Claim lacks information or has submission/billing error(s),198.15,Full
+DEN001298,CLM39744,2026-06-07,CO-22,Care may be covered by another payer per coordination of benefits,97.82,Full
+DEN001299,CLM39772,2026-06-06,CO-50,Non-covered: not deemed a medical necessity by the payer,56.52,Partial
+DEN001300,CLM39848,2026-06-25,CO-16,Claim lacks information or has submission/billing error(s),75.95,Full
+DEN001301,CLM39857,2026-06-16,CO-197,Precertification/authorization/notification absent,69.76,Full
+DEN001302,CLM39862,2026-06-18,CO-97,Benefit included in payment for another service (bundling),21.81,Partial
+DEN001303,CLM39905,2026-06-29,CO-16,Claim lacks information or has submission/billing error(s),37.34,Full
+DEN001304,CLM39938,2026-06-21,CO-197,Precertification/authorization/notification absent,269.05,Full
+DEN001305,CLM39949,2026-06-26,CO-22,Care may be covered by another payer per coordination of benefits,197.18,Full
+DEN001306,CLM39950,2026-07-01,CO-97,Benefit included in payment for another service (bundling),66.38,Partial
+DEN001307,CLM39954,2026-06-30,CO-50,Non-covered: not deemed a medical necessity by the payer,39.15,Partial
+DEN001308,CLM39985,2026-06-15,CO-22,Care may be covered by another payer per coordination of benefits,160.15,Full
+DEN001309,CLM39987,2026-07-09,CO-22,Care may be covered by another payer per coordination of benefits,1233.91,Full
+DEN001310,CLM39997,2026-07-07,CO-197,Precertification/authorization/notification absent,136.99,Full
+DEN001311,CLM40014,2026-07-05,CO-50,Non-covered: not deemed a medical necessity by the payer,69.85,Partial
+DEN001312,CLM40038,2026-07-10,CO-50,Non-covered: not deemed a medical necessity by the payer,8.66,Full
+DEN001313,CLM40078,2026-06-21,CO-197,Precertification/authorization/notification absent,1308.1,Full
+DEN001314,CLM40079,2026-06-25,CO-16,Claim lacks information or has submission/billing error(s),203.13,Full
+DEN001315,CLM40082,2026-06-21,CO-16,Claim lacks information or has submission/billing error(s),141.8,Full
+DEN001316,CLM40115,2026-06-27,CO-16,Claim lacks information or has submission/billing error(s),50.3,Full
+DEN001317,CLM40138,2026-06-22,CO-16,Claim lacks information or has submission/billing error(s),94.81,Full
+DEN001318,CLM40140,2026-06-23,CO-16,Claim lacks information or has submission/billing error(s),1633.92,Full
+DEN001319,CLM40213,2026-06-18,CO-197,Precertification/authorization/notification absent,459.72,Full
+DEN001320,CLM40246,2026-07-06,CO-16,Claim lacks information or has submission/billing error(s),22.78,Full
+DEN001321,CLM40287,2026-06-25,CO-197,Precertification/authorization/notification absent,1015.25,Full
+DEN001322,CLM40288,2026-06-12,CO-16,Claim lacks information or has submission/billing error(s),98.67,Full
+DEN001323,CLM40293,2026-06-28,CO-50,Non-covered: not deemed a medical necessity by the payer,193.21,Full
+DEN001324,CLM40349,2026-06-13,CO-50,Non-covered: not deemed a medical necessity by the payer,75.79,Partial
+DEN001325,CLM40361,2026-06-30,CO-197,Precertification/authorization/notification absent,150.33,Full
+DEN001326,CLM40364,2026-06-18,CO-16,Claim lacks information or has submission/billing error(s),69.11,Full
+DEN001327,CLM40370,2026-06-18,CO-22,Care may be covered by another payer per coordination of benefits,1099.35,Full
+DEN001328,CLM40392,2026-07-02,CO-197,Precertification/authorization/notification absent,556.48,Full
+DEN001329,CLM40420,2026-07-07,CO-16,Claim lacks information or has submission/billing error(s),73.54,Full
+DEN001330,CLM40505,2026-07-28,CO-22,Care may be covered by another payer per coordination of benefits,12.65,Full
+DEN001331,CLM40521,2026-07-04,CO-16,Claim lacks information or has submission/billing error(s),89.14,Full
+DEN001332,CLM40561,2026-06-26,CO-16,Claim lacks information or has submission/billing error(s),132.72,Full
+DEN001333,CLM40613,2026-07-16,CO-22,Care may be covered by another payer per coordination of benefits,733.78,Full
+DEN001334,CLM40668,2026-07-18,CO-50,Non-covered: not deemed a medical necessity by the payer,350.12,Partial
+DEN001335,CLM40723,2026-06-29,CO-50,Non-covered: not deemed a medical necessity by the payer,8.84,Full
+DEN001336,CLM40754,2026-07-01,CO-18,Exact duplicate claim/service,153.62,Full
+DEN001337,CLM40761,2026-07-16,CO-16,Claim lacks information or has submission/billing error(s),74.34,Full
+DEN001338,CLM40815,2026-07-04,CO-16,Claim lacks information or has submission/billing error(s),931.25,Full
+DEN001339,CLM40837,2026-07-20,CO-97,Benefit included in payment for another service (bundling),13.76,Partial
+DEN001340,CLM40856,2026-07-01,CO-27,Expenses incurred after coverage terminated,71.97,Full
+DEN001341,CLM40860,2026-07-03,CO-50,Non-covered: not deemed a medical necessity by the payer,101.91,Full
+DEN001342,CLM40922,2026-07-11,CO-97,Benefit included in payment for another service (bundling),22.19,Partial
+DEN001343,CLM40963,2026-07-22,CO-27,Expenses incurred after coverage terminated,78.41,Full
+DEN001344,CLM40990,2026-07-21,CO-16,Claim lacks information or has submission/billing error(s),146.21,Full
+DEN001345,CLM40998,2026-06-30,CO-16,Claim lacks information or has submission/billing error(s),65.67,Full
+DEN001346,CLM41003,2026-06-27,CO-18,Exact duplicate claim/service,647.18,Full
+DEN001347,CLM41037,2026-07-07,CO-16,Claim lacks information or has submission/billing error(s),97.08,Full
+DEN001348,CLM41039,2026-07-19,CO-16,Claim lacks information or has submission/billing error(s),92.65,Full
+DEN001349,CLM41127,2026-07-01,CO-16,Claim lacks information or has submission/billing error(s),126.76,Full
+DEN001350,CLM41147,2026-07-18,CO-22,Care may be covered by another payer per coordination of benefits,166.2,Full
+DEN001351,CLM41153,2026-07-04,CO-22,Care may be covered by another payer per coordination of benefits,61.43,Full
+DEN001352,CLM41169,2026-07-03,CO-18,Exact duplicate claim/service,144.84,Full
+DEN001353,CLM41171,2026-07-11,CO-50,Non-covered: not deemed a medical necessity by the payer,205.81,Full
+DEN001354,CLM41174,2026-07-10,CO-50,Non-covered: not deemed a medical necessity by the payer,62.13,Full
+DEN001355,CLM41204,2026-07-06,CO-50,Non-covered: not deemed a medical necessity by the payer,11.52,Full
+DEN001356,CLM41214,2026-07-24,CO-16,Claim lacks information or has submission/billing error(s),65.64,Full
+DEN001357,CLM41226,2026-08-08,CO-22,Care may be covered by another payer per coordination of benefits,190.91,Full
+DEN001358,CLM41236,2026-07-20,CO-27,Expenses incurred after coverage terminated,1393.92,Full
+DEN001359,CLM41258,2026-08-07,CO-97,Benefit included in payment for another service (bundling),32.17,Partial
+DEN001360,CLM41271,2026-07-16,CO-16,Claim lacks information or has submission/billing error(s),101.58,Full
+DEN001361,CLM41278,2026-07-04,CO-197,Precertification/authorization/notification absent,567.14,Full
+DEN001362,CLM41294,2026-07-28,CO-197,Precertification/authorization/notification absent,905.65,Full
+DEN001363,CLM41312,2026-07-26,CO-22,Care may be covered by another payer per coordination of benefits,202.06,Full
+DEN001364,CLM41334,2026-07-23,CO-18,Exact duplicate claim/service,896.84,Full
+DEN001365,CLM41366,2026-07-28,CO-22,Care may be covered by another payer per coordination of benefits,12.55,Full
+DEN001366,CLM41380,2026-07-05,CO-197,Precertification/authorization/notification absent,1648.24,Full
+DEN001367,CLM41390,2026-07-24,CO-197,Precertification/authorization/notification absent,23.75,Full
+DEN001368,CLM41444,2026-07-18,CO-16,Claim lacks information or has submission/billing error(s),126.5,Full
+DEN001369,CLM41527,2026-07-11,CO-50,Non-covered: not deemed a medical necessity by the payer,69.95,Full
+DEN001370,CLM41531,2026-07-13,CO-50,Non-covered: not deemed a medical necessity by the payer,41.09,Full
+DEN001371,CLM41540,2026-09-02,CO-16,Claim lacks information or has submission/billing error(s),79.87,Full
+DEN001372,CLM41563,2026-07-13,CO-50,Non-covered: not deemed a medical necessity by the payer,105.83,Full
+DEN001373,CLM41581,2026-07-08,CO-16,Claim lacks information or has submission/billing error(s),195.1,Full
+DEN001374,CLM41610,2026-07-22,CO-27,Expenses incurred after coverage terminated,646.69,Full
+DEN001375,CLM41623,2026-07-21,CO-197,Precertification/authorization/notification absent,658.27,Full
+DEN001376,CLM41650,2026-07-17,CO-197,Precertification/authorization/notification absent,873.52,Full
+DEN001377,CLM41656,2026-07-19,CO-16,Claim lacks information or has submission/billing error(s),134.52,Full
+DEN001378,CLM41658,2026-07-07,CO-16,Claim lacks information or has submission/billing error(s),100.66,Full
+DEN001379,CLM41676,2026-07-11,CO-16,Claim lacks information or has submission/billing error(s),62.95,Full
+DEN001380,CLM41700,2026-07-17,CO-18,Exact duplicate claim/service,72.31,Full
+DEN001381,CLM41743,2026-07-22,CO-22,Care may be covered by another payer per coordination of benefits,44.52,Full
+DEN001382,CLM41759,2026-07-08,CO-50,Non-covered: not deemed a medical necessity by the payer,5.03,Partial
+DEN001383,CLM41795,2026-07-28,CO-50,Non-covered: not deemed a medical necessity by the payer,135.57,Full
+DEN001384,CLM41873,2026-07-31,CO-18,Exact duplicate claim/service,1005.28,Full
+DEN001385,CLM41893,2026-07-14,CO-16,Claim lacks information or has submission/billing error(s),43.97,Full
+DEN001386,CLM41956,2026-07-21,CO-50,Non-covered: not deemed a medical necessity by the payer,150.02,Full
+DEN001387,CLM41962,2026-07-18,CO-50,Non-covered: not deemed a medical necessity by the payer,83.01,Full
+DEN001388,CLM41989,2026-07-19,CO-22,Care may be covered by another payer per coordination of benefits,128.7,Full
+DEN001389,CLM42045,2026-07-27,CO-197,Precertification/authorization/notification absent,986.12,Full
+DEN001390,CLM42067,2026-08-06,CO-18,Exact duplicate claim/service,882.52,Full
+DEN001391,CLM42100,2026-08-03,CO-22,Care may be covered by another payer per coordination of benefits,134.18,Full
+DEN001392,CLM42111,2026-12-06,CO-29,The time limit for filing has expired,109.63,Full
+DEN001393,CLM42114,2026-07-18,CO-16,Claim lacks information or has submission/billing error(s),110.46,Full
+DEN001394,CLM42120,2026-08-15,CO-22,Care may be covered by another payer per coordination of benefits,86.02,Full
+DEN001395,CLM42219,2026-07-22,CO-50,Non-covered: not deemed a medical necessity by the payer,45.04,Full
+DEN001396,CLM42258,2026-12-01,CO-29,The time limit for filing has expired,208.67,Full
+DEN001397,CLM42264,2026-08-20,CO-27,Expenses incurred after coverage terminated,142.92,Full
+DEN001398,CLM42308,2026-07-27,CO-197,Precertification/authorization/notification absent,142.22,Full
+DEN001399,CLM42372,2026-07-28,CO-97,Benefit included in payment for another service (bundling),44.33,Partial
+DEN001400,CLM42391,2026-07-24,CO-22,Care may be covered by another payer per coordination of benefits,99.89,Full
+DEN001401,CLM42396,2026-08-24,CO-16,Claim lacks information or has submission/billing error(s),100.49,Full
+DEN001402,CLM42436,2026-08-03,CO-50,Non-covered: not deemed a medical necessity by the payer,161.86,Partial
+DEN001403,CLM42476,2026-08-06,CO-16,Claim lacks information or has submission/billing error(s),119.05,Full
+DEN001404,CLM42484,2026-08-08,CO-16,Claim lacks information or has submission/billing error(s),170.82,Full
+DEN001405,CLM42493,2026-08-12,CO-18,Exact duplicate claim/service,117.3,Full
+DEN001406,CLM42497,2026-07-19,CO-22,Care may be covered by another payer per coordination of benefits,186.53,Full
+DEN001407,CLM42531,2026-11-18,CO-29,The time limit for filing has expired,137.91,Full
+DEN001408,CLM42549,2026-08-11,CO-27,Expenses incurred after coverage terminated,196.6,Full
+DEN001409,CLM42572,2026-08-30,CO-50,Non-covered: not deemed a medical necessity by the payer,27.61,Partial
+DEN001410,CLM42578,2026-08-13,CO-197,Precertification/authorization/notification absent,772.81,Full
+DEN001411,CLM42665,2026-08-21,CO-197,Precertification/authorization/notification absent,1229.02,Full
+DEN001412,CLM42734,2026-08-27,CO-16,Claim lacks information or has submission/billing error(s),1016.58,Full
+DEN001413,CLM42750,2026-08-04,CO-50,Non-covered: not deemed a medical necessity by the payer,179.21,Full
+DEN001414,CLM42757,2026-08-30,CO-50,Non-covered: not deemed a medical necessity by the payer,54.48,Full
+DEN001415,CLM42782,2026-08-19,CO-27,Expenses incurred after coverage terminated,150.08,Full
+DEN001416,CLM42819,2026-08-12,CO-22,Care may be covered by another payer per coordination of benefits,66.19,Full
+DEN001417,CLM42925,2026-08-13,CO-16,Claim lacks information or has submission/billing error(s),47.58,Full
+DEN001418,CLM42935,2026-08-16,CO-197,Precertification/authorization/notification absent,635.32,Full
+DEN001419,CLM42971,2026-08-19,CO-50,Non-covered: not deemed a medical necessity by the payer,20.24,Partial
+DEN001420,CLM42998,2026-09-11,CO-16,Claim lacks information or has submission/billing error(s),137.37,Full
+DEN001421,CLM43010,2026-08-16,CO-16,Claim lacks information or has submission/billing error(s),65.07,Full
+DEN001422,CLM43011,2026-08-30,CO-197,Precertification/authorization/notification absent,855.23,Full
+DEN001423,CLM43012,2026-08-28,CO-18,Exact duplicate claim/service,6.67,Full
+DEN001424,CLM43026,2026-08-21,CO-18,Exact duplicate claim/service,73.84,Full
+DEN001425,CLM43035,2026-11-17,CO-29,The time limit for filing has expired,69.16,Full
+DEN001426,CLM43059,2026-08-05,CO-197,Precertification/authorization/notification absent,3273.18,Full
+DEN001427,CLM43067,2026-08-06,CO-50,Non-covered: not deemed a medical necessity by the payer,9.1,Full
+DEN001428,CLM43075,2026-09-01,CO-16,Claim lacks information or has submission/billing error(s),139.76,Full
+DEN001429,CLM43096,2026-08-27,CO-197,Precertification/authorization/notification absent,1097.43,Full
+DEN001430,CLM43103,2026-09-25,CO-16,Claim lacks information or has submission/billing error(s),57.69,Full
+DEN001431,CLM43155,2026-08-14,CO-27,Expenses incurred after coverage terminated,66.25,Full
+DEN001432,CLM43187,2026-08-24,CO-27,Expenses incurred after coverage terminated,149.55,Full
+DEN001433,CLM43189,2026-08-20,CO-22,Care may be covered by another payer per coordination of benefits,139.69,Full
+DEN001434,CLM43190,2026-09-09,CO-50,Non-covered: not deemed a medical necessity by the payer,57.55,Partial
+DEN001435,CLM43192,2026-08-19,CO-16,Claim lacks information or has submission/billing error(s),100.83,Full
+DEN001436,CLM43257,2026-08-15,CO-16,Claim lacks information or has submission/billing error(s),144.06,Full
+DEN001437,CLM43276,2026-08-25,CO-16,Claim lacks information or has submission/billing error(s),152.65,Full
+DEN001438,CLM43277,2026-10-19,CO-22,Care may be covered by another payer per coordination of benefits,105.93,Full
+DEN001439,CLM43324,2026-09-03,CO-50,Non-covered: not deemed a medical necessity by the payer,51.44,Full
+DEN001440,CLM43325,2026-08-21,CO-22,Care may be covered by another payer per coordination of benefits,1257.98,Full
+DEN001441,CLM43383,2026-09-13,CO-197,Precertification/authorization/notification absent,1074.8,Full
+DEN001442,CLM43386,2026-08-18,CO-197,Precertification/authorization/notification absent,955.64,Full
+DEN001443,CLM43411,2026-08-31,CO-50,Non-covered: not deemed a medical necessity by the payer,265.67,Full
+DEN001444,CLM43458,2026-08-15,CO-50,Non-covered: not deemed a medical necessity by the payer,609.83,Full
+DEN001445,CLM43469,2026-08-18,CO-16,Claim lacks information or has submission/billing error(s),149.37,Full
+DEN001446,CLM43477,2026-09-03,CO-50,Non-covered: not deemed a medical necessity by the payer,695.88,Full
+DEN001447,CLM43499,2026-08-21,CO-22,Care may be covered by another payer per coordination of benefits,132.43,Full
+DEN001448,CLM43506,2026-08-17,CO-16,Claim lacks information or has submission/billing error(s),882.2,Full
+DEN001449,CLM43540,2026-08-27,CO-27,Expenses incurred after coverage terminated,703.9,Full
+DEN001450,CLM43547,2026-08-16,CO-50,Non-covered: not deemed a medical necessity by the payer,477.47,Full
+DEN001451,CLM43590,2026-08-07,CO-97,Benefit included in payment for another service (bundling),87.84,Partial
+DEN001452,CLM43612,2026-08-23,CO-22,Care may be covered by another payer per coordination of benefits,104.18,Full
+DEN001453,CLM43617,2026-09-03,CO-22,Care may be covered by another payer per coordination of benefits,138.87,Full
+DEN001454,CLM43635,2026-09-01,CO-50,Non-covered: not deemed a medical necessity by the payer,54.58,Full
+DEN001455,CLM43674,2026-08-23,CO-16,Claim lacks information or has submission/billing error(s),63.8,Full
+DEN001456,CLM43686,2026-08-19,CO-50,Non-covered: not deemed a medical necessity by the payer,99.28,Full
+DEN001457,CLM43697,2026-08-29,CO-22,Care may be covered by another payer per coordination of benefits,76.92,Full
+DEN001458,CLM43714,2026-08-27,CO-50,Non-covered: not deemed a medical necessity by the payer,18.6,Partial
+DEN001459,CLM43764,2026-09-05,CO-16,Claim lacks information or has submission/billing error(s),99.08,Full
+DEN001460,CLM43776,2026-08-25,CO-97,Benefit included in payment for another service (bundling),83.63,Partial
+DEN001461,CLM43793,2026-09-22,CO-16,Claim lacks information or has submission/billing error(s),194.53,Full
+DEN001462,CLM43808,2026-09-27,CO-27,Expenses incurred after coverage terminated,96.01,Full
+DEN001463,CLM43934,2026-08-30,CO-16,Claim lacks information or has submission/billing error(s),270.34,Full
+DEN001464,CLM43937,2026-08-29,CO-16,Claim lacks information or has submission/billing error(s),129.68,Full
+DEN001465,CLM43994,2026-08-30,CO-27,Expenses incurred after coverage terminated,66.07,Full
+DEN001466,CLM44007,2026-08-30,CO-50,Non-covered: not deemed a medical necessity by the payer,18.08,Partial
+DEN001467,CLM44013,2026-09-19,CO-50,Non-covered: not deemed a medical necessity by the payer,37.47,Partial
+DEN001469,CLM44027,2026-08-17,CO-16,Claim lacks information or has submission/billing error(s),103.96,Full
+DEN001470,CLM44033,2026-08-24,CO-50,Non-covered: not deemed a medical necessity by the payer,60.15,Partial
+DEN001471,CLM44060,2026-08-28,CO-16,Claim lacks information or has submission/billing error(s),145.75,Full
+DEN001472,CLM44149,2026-08-30,CO-22,Care may be covered by another payer per coordination of benefits,102.29,Full
+DEN001473,CLM44169,2026-12-18,CO-29,The time limit for filing has expired,153.15,Full
+DEN001474,CLM44267,2026-08-30,CO-16,Claim lacks information or has submission/billing error(s),897.39,Full
+DEN001475,CLM44272,2026-09-11,CO-16,Claim lacks information or has submission/billing error(s),127.85,Full
+DEN001476,CLM44282,2026-09-08,CO-16,Claim lacks information or has submission/billing error(s),141.1,Full
+DEN001477,CLM44301,2026-10-05,CO-50,Non-covered: not deemed a medical necessity by the payer,104.2,Full
+DEN001478,CLM44308,2026-09-10,CO-22,Care may be covered by another payer per coordination of benefits,97.93,Full
+DEN001479,CLM44342,2026-10-12,CO-27,Expenses incurred after coverage terminated,94.44,Full
+DEN001480,CLM44358,2026-08-28,CO-16,Claim lacks information or has submission/billing error(s),101.83,Full
+DEN001481,CLM44406,2026-08-27,CO-18,Exact duplicate claim/service,167.11,Full
+DEN001482,CLM44419,2026-11-10,CO-18,Exact duplicate claim/service,116.33,Full
+DEN001483,CLM44428,2026-10-12,CO-18,Exact duplicate claim/service,147.53,Full
+DEN001484,CLM44432,2026-09-15,CO-16,Claim lacks information or has submission/billing error(s),958.29,Full
+DEN001485,CLM44438,2026-09-04,CO-16,Claim lacks information or has submission/billing error(s),145.87,Full
+DEN001486,CLM44440,2026-09-06,CO-197,Precertification/authorization/notification absent,236.09,Full
+DEN001487,CLM44515,2026-09-02,CO-22,Care may be covered by another payer per coordination of benefits,876.45,Full
+DEN001488,CLM44538,2026-08-31,CO-22,Care may be covered by another payer per coordination of benefits,1585.99,Full
+DEN001489,CLM44549,2026-08-27,CO-50,Non-covered: not deemed a medical necessity by the payer,65.95,Partial
+DEN001490,CLM44626,2026-09-07,CO-16,Claim lacks information or has submission/billing error(s),48.8,Full
+DEN001491,CLM44645,2026-09-12,CO-50,Non-covered: not deemed a medical necessity by the payer,12.79,Partial
+DEN001492,CLM44677,2026-10-05,CO-197,Precertification/authorization/notification absent,526.51,Full
+DEN001493,CLM44679,2026-09-02,CO-50,Non-covered: not deemed a medical necessity by the payer,44.82,Partial
+DEN001494,CLM44696,2026-10-03,CO-97,Benefit included in payment for another service (bundling),22.94,Partial
+DEN001495,CLM44716,2026-09-06,CO-22,Care may be covered by another payer per coordination of benefits,166.78,Full
+DEN001496,CLM44750,2026-09-13,CO-27,Expenses incurred after coverage terminated,139.39,Full
+DEN001497,CLM44802,2026-09-07,CO-18,Exact duplicate claim/service,120.6,Full
+DEN001498,CLM44866,2026-09-11,CO-97,Benefit included in payment for another service (bundling),640.67,Partial
+DEN001499,CLM44882,2026-09-17,CO-16,Claim lacks information or has submission/billing error(s),156.86,Full
+DEN001500,CLM44914,2026-09-12,CO-16,Claim lacks information or has submission/billing error(s),1145.65,Full
+DEN001501,CLM44920,2026-09-27,CO-16,Claim lacks information or has submission/billing error(s),67.86,Full
+DEN001502,CLM44931,2026-09-24,CO-16,Claim lacks information or has submission/billing error(s),149.07,Full
+DEN001503,CLM44947,2026-09-13,CO-16,Claim lacks information or has submission/billing error(s),9.54,Full
+DEN001504,CLM44975,2026-09-14,CO-16,Claim lacks information or has submission/billing error(s),68.74,Full
+DEN001505,CLM44981,2026-09-22,CO-18,Exact duplicate claim/service,73.07,Full
+DEN001506,CLM45040,2026-09-21,CO-18,Exact duplicate claim/service,146.94,Full
+DEN001507,CLM45096,2026-09-19,CO-16,Claim lacks information or has submission/billing error(s),842.67,Full
+DEN001508,CLM45137,2026-09-12,CO-22,Care may be covered by another payer per coordination of benefits,653.58,Full
+DEN001509,CLM45139,2026-09-18,CO-18,Exact duplicate claim/service,76.51,Full
+DEN001510,CLM45143,2026-09-26,CO-50,Non-covered: not deemed a medical necessity by the payer,201.25,Full
+DEN001511,CLM45221,2026-10-17,CO-50,Non-covered: not deemed a medical necessity by the payer,17.05,Partial
+DEN001512,CLM45237,2026-09-21,CO-16,Claim lacks information or has submission/billing error(s),456.43,Full
+DEN001513,CLM45238,2026-09-23,CO-16,Claim lacks information or has submission/billing error(s),50.13,Full
+DEN001514,CLM45269,2026-10-11,CO-50,Non-covered: not deemed a medical necessity by the payer,200.49,Full
+DEN001515,CLM45276,2026-09-21,CO-197,Precertification/authorization/notification absent,2865.18,Full
+DEN001516,CLM45335,2026-09-20,CO-50,Non-covered: not deemed a medical necessity by the payer,949.85,Full
+DEN001517,CLM45364,2026-09-17,CO-197,Precertification/authorization/notification absent,105.34,Full
+DEN001518,CLM45417,2026-10-01,CO-197,Precertification/authorization/notification absent,171.37,Full
+DEN001519,CLM45419,2026-09-17,CO-16,Claim lacks information or has submission/billing error(s),42.8,Full
+DEN001520,CLM45426,2026-09-23,CO-27,Expenses incurred after coverage terminated,13.23,Full
+DEN001521,CLM45443,2026-09-21,CO-197,Precertification/authorization/notification absent,954.8,Full
+DEN001522,CLM45446,2026-09-27,CO-27,Expenses incurred after coverage terminated,143.25,Full
+DEN001523,CLM45478,2026-09-22,CO-50,Non-covered: not deemed a medical necessity by the payer,139.99,Full
+DEN001524,CLM45481,2026-10-13,CO-16,Claim lacks information or has submission/billing error(s),58.96,Full
+DEN001525,CLM45489,2026-09-20,CO-50,Non-covered: not deemed a medical necessity by the payer,21.81,Partial
+DEN001526,CLM45530,2026-09-14,CO-27,Expenses incurred after coverage terminated,16.89,Full
+DEN001527,CLM45595,2026-09-19,CO-50,Non-covered: not deemed a medical necessity by the payer,14.03,Full
+DEN001528,CLM45689,2026-10-10,CO-27,Expenses incurred after coverage terminated,73.09,Full
+DEN001529,CLM45713,2026-10-14,CO-16,Claim lacks information or has submission/billing error(s),140.94,Full
+DEN001530,CLM45720,2026-10-10,CO-16,Claim lacks information or has submission/billing error(s),181.4,Full
+DEN001531,CLM45725,2026-09-25,CO-197,Precertification/authorization/notification absent,1394.18,Full
+DEN001532,CLM45758,2026-09-20,CO-197,Precertification/authorization/notification absent,28.28,Full
+DEN001533,CLM45767,2026-10-01,CO-22,Care may be covered by another payer per coordination of benefits,90.1,Full
+DEN001535,CLM45988,2026-09-29,CO-22,Care may be covered by another payer per coordination of benefits,2262.08,Full
+DEN001536,CLM46011,2026-10-02,CO-197,Precertification/authorization/notification absent,1063.88,Full
+DEN001537,CLM46012,2026-10-22,CO-16,Claim lacks information or has submission/billing error(s),52.72,Full
+DEN001538,CLM46085,2026-10-10,CO-197,Precertification/authorization/notification absent,900.98,Full
+DEN001539,CLM46118,2026-10-01,CO-16,Claim lacks information or has submission/billing error(s),127.86,Full
+DEN001540,CLM46135,2026-10-16,CO-16,Claim lacks information or has submission/billing error(s),115.54,Full
+DEN001541,CLM46138,2026-09-28,CO-16,Claim lacks information or has submission/billing error(s),200.88,Full
+DEN001542,CLM46162,2026-10-08,CO-50,Non-covered: not deemed a medical necessity by the payer,144.64,Full
+DEN001543,CLM46205,2026-10-03,CO-197,Precertification/authorization/notification absent,100.49,Full
+DEN001544,CLM46234,2026-10-20,CO-50,Non-covered: not deemed a medical necessity by the payer,66.83,Partial
+DEN001545,CLM46276,2026-09-24,CO-16,Claim lacks information or has submission/billing error(s),95.81,Full
+DEN001546,CLM46282,2026-10-04,CO-16,Claim lacks information or has submission/billing error(s),165.49,Full
+DEN001547,CLM46287,2026-09-29,CO-27,Expenses incurred after coverage terminated,69.0,Full
+DEN001548,CLM46320,2026-10-07,CO-22,Care may be covered by another payer per coordination of benefits,72.73,Full
+DEN001549,CLM46362,2026-10-11,CO-27,Expenses incurred after coverage terminated,98.26,Full
+DEN001550,CLM46384,2026-10-01,CO-50,Non-covered: not deemed a medical necessity by the payer,13.38,Full
+DEN001551,CLM46407,2026-10-15,CO-27,Expenses incurred after coverage terminated,141.5,Full
+DEN001552,CLM46424,2026-10-01,CO-22,Care may be covered by another payer per coordination of benefits,101.79,Full
+DEN001553,CLM46443,2026-10-05,CO-18,Exact duplicate claim/service,190.8,Full
+DEN001554,CLM46483,2026-10-08,CO-27,Expenses incurred after coverage terminated,96.42,Full
+DEN001555,CLM46497,2026-10-17,CO-50,Non-covered: not deemed a medical necessity by the payer,102.41,Full
+DEN001556,CLM46505,2026-11-02,CO-197,Precertification/authorization/notification absent,1050.82,Full
+DEN001557,CLM46527,2026-10-21,CO-22,Care may be covered by another payer per coordination of benefits,142.79,Full
+DEN001558,CLM46537,2026-10-05,CO-50,Non-covered: not deemed a medical necessity by the payer,137.34,Full
+DEN001559,CLM46556,2026-10-01,CO-18,Exact duplicate claim/service,81.61,Full
+DEN001560,CLM46578,2026-10-20,CO-16,Claim lacks information or has submission/billing error(s),291.95,Full
+DEN001561,CLM46594,2026-10-02,CO-16,Claim lacks information or has submission/billing error(s),97.73,Full
+DEN001562,CLM46636,2026-10-06,CO-16,Claim lacks information or has submission/billing error(s),115.47,Full
+DEN001563,CLM46647,2026-10-23,CO-22,Care may be covered by another payer per coordination of benefits,87.12,Full
+DEN001564,CLM46660,2026-10-08,CO-197,Precertification/authorization/notification absent,2455.12,Full
+DEN001565,CLM46672,2026-10-20,CO-197,Precertification/authorization/notification absent,961.54,Full
+DEN001566,CLM46677,2026-10-13,CO-27,Expenses incurred after coverage terminated,201.92,Full
+DEN001567,CLM46684,2026-10-25,CO-97,Benefit included in payment for another service (bundling),47.75,Partial
+DEN001568,CLM46729,2026-10-10,CO-50,Non-covered: not deemed a medical necessity by the payer,71.88,Full
+DEN001569,CLM46752,2026-10-01,CO-16,Claim lacks information or has submission/billing error(s),72.13,Full
+DEN001570,CLM46757,2026-10-07,CO-22,Care may be covered by another payer per coordination of benefits,80.34,Full
+DEN001571,CLM46760,2026-10-17,CO-16,Claim lacks information or has submission/billing error(s),129.2,Full
+DEN001572,CLM46770,2026-10-05,CO-22,Care may be covered by another payer per coordination of benefits,83.97,Full
+DEN001573,CLM46787,2026-10-15,CO-16,Claim lacks information or has submission/billing error(s),35.11,Full
+DEN001574,CLM46824,2026-10-23,CO-16,Claim lacks information or has submission/billing error(s),19.41,Full
+DEN001575,CLM46850,2026-10-26,CO-197,Precertification/authorization/notification absent,1093.28,Full
+DEN001576,CLM46911,2026-10-30,CO-22,Care may be covered by another payer per coordination of benefits,168.35,Full
+DEN001578,CLM47035,2026-10-26,CO-16,Claim lacks information or has submission/billing error(s),144.48,Full
+DEN001579,CLM47061,2026-10-28,CO-197,Precertification/authorization/notification absent,153.12,Full
+DEN001580,CLM47110,2026-11-10,CO-197,Precertification/authorization/notification absent,136.54,Full
+DEN001581,CLM47132,2026-10-20,CO-16,Claim lacks information or has submission/billing error(s),60.45,Full
+DEN001582,CLM47166,2026-11-02,CO-16,Claim lacks information or has submission/billing error(s),121.07,Full
+DEN001583,CLM47197,2026-10-17,CO-16,Claim lacks information or has submission/billing error(s),1047.51,Full
+DEN001584,CLM47223,2026-10-22,CO-197,Precertification/authorization/notification absent,721.06,Full
+DEN001585,CLM47230,2026-10-20,CO-50,Non-covered: not deemed a medical necessity by the payer,10.64,Partial
+DEN001586,CLM47271,2026-11-12,CO-50,Non-covered: not deemed a medical necessity by the payer,30.04,Partial
+DEN001587,CLM47314,2026-10-16,CO-50,Non-covered: not deemed a medical necessity by the payer,96.45,Full
+DEN001588,CLM47336,2026-10-19,CO-16,Claim lacks information or has submission/billing error(s),16.52,Full
+DEN001589,CLM47377,2026-10-16,CO-18,Exact duplicate claim/service,40.53,Full
+DEN001590,CLM47380,2026-10-25,CO-22,Care may be covered by another payer per coordination of benefits,71.75,Full
+DEN001591,CLM47401,2026-10-23,CO-197,Precertification/authorization/notification absent,1429.17,Full
+DEN001592,CLM47436,2026-11-02,CO-27,Expenses incurred after coverage terminated,42.15,Full
+DEN001593,CLM47451,2026-10-17,CO-97,Benefit included in payment for another service (bundling),17.45,Partial
+DEN001594,CLM47453,2026-10-18,CO-16,Claim lacks information or has submission/billing error(s),92.53,Full
+DEN001595,CLM47476,2026-10-29,CO-50,Non-covered: not deemed a medical necessity by the payer,177.16,Full
+DEN001596,CLM47491,2026-10-16,CO-197,Precertification/authorization/notification absent,844.77,Full
+DEN001597,CLM47494,2026-10-27,CO-197,Precertification/authorization/notification absent,1098.71,Full
+DEN001598,CLM47522,2026-11-25,CO-50,Non-covered: not deemed a medical necessity by the payer,92.55,Full
+DEN001599,CLM47567,2026-10-25,CO-97,Benefit included in payment for another service (bundling),22.99,Partial
+DEN001600,CLM47577,2026-10-20,CO-50,Non-covered: not deemed a medical necessity by the payer,100.03,Full
+DEN001601,CLM47611,2026-10-29,CO-27,Expenses incurred after coverage terminated,164.96,Full
+DEN001602,CLM47614,2026-10-24,CO-50,Non-covered: not deemed a medical necessity by the payer,7.1,Partial
+DEN001603,CLM47691,2026-11-04,CO-50,Non-covered: not deemed a medical necessity by the payer,123.24,Full
+DEN001604,CLM47733,2026-11-01,CO-197,Precertification/authorization/notification absent,620.52,Full
+DEN001605,CLM47745,2026-10-23,CO-27,Expenses incurred after coverage terminated,78.28,Full
+DEN001606,CLM47792,2026-11-20,CO-197,Precertification/authorization/notification absent,953.82,Full
+DEN001607,CLM47822,2026-10-23,CO-50,Non-covered: not deemed a medical necessity by the payer,396.96,Partial
+DEN001608,CLM47850,2026-11-03,CO-22,Care may be covered by another payer per coordination of benefits,103.77,Full
+DEN001609,CLM47862,2026-11-01,CO-197,Precertification/authorization/notification absent,147.84,Full
+DEN001610,CLM47879,2026-11-23,CO-27,Expenses incurred after coverage terminated,54.08,Full
+DEN001611,CLM47883,2026-11-03,CO-197,Precertification/authorization/notification absent,453.29,Full
+DEN001612,CLM47889,2026-11-17,CO-16,Claim lacks information or has submission/billing error(s),57.04,Full
+DEN001613,CLM47960,2026-10-19,CO-97,Benefit included in payment for another service (bundling),40.6,Partial
+DEN001614,CLM47997,2026-10-28,CO-50,Non-covered: not deemed a medical necessity by the payer,70.86,Full
+DEN001615,CLM48089,2026-11-02,CO-27,Expenses incurred after coverage terminated,172.1,Full
+DEN001616,CLM48120,2026-11-06,CO-197,Precertification/authorization/notification absent,25.49,Full
+DEN001617,CLM48140,2026-10-27,CO-16,Claim lacks information or has submission/billing error(s),1033.58,Full
+DEN001618,CLM48149,2026-11-21,CO-197,Precertification/authorization/notification absent,3325.72,Full
+DEN001619,CLM48150,2026-11-27,CO-197,Precertification/authorization/notification absent,160.17,Full
+DEN001620,CLM48203,2026-10-30,CO-197,Precertification/authorization/notification absent,965.74,Full
+DEN001621,CLM48206,2026-11-23,CO-16,Claim lacks information or has submission/billing error(s),105.43,Full
+DEN001622,CLM48213,2026-10-30,CO-16,Claim lacks information or has submission/billing error(s),613.71,Full
+DEN001623,CLM48217,2026-11-01,CO-16,Claim lacks information or has submission/billing error(s),57.89,Full
+DEN001624,CLM48239,2026-11-17,CO-16,Claim lacks information or has submission/billing error(s),99.7,Full
+DEN001625,CLM48242,2026-11-08,CO-16,Claim lacks information or has submission/billing error(s),207.86,Full
+DEN001626,CLM48266,2026-11-16,CO-18,Exact duplicate claim/service,101.25,Full
+DEN001627,CLM48329,2026-11-12,CO-50,Non-covered: not deemed a medical necessity by the payer,136.2,Full
+DEN001628,CLM48335,2026-11-05,CO-27,Expenses incurred after coverage terminated,62.14,Full
+DEN001629,CLM48355,2026-11-11,CO-97,Benefit included in payment for another service (bundling),157.17,Partial
+DEN001630,CLM48359,2026-11-12,CO-97,Benefit included in payment for another service (bundling),29.28,Partial
+DEN001631,CLM48384,2026-11-20,CO-27,Expenses incurred after coverage terminated,143.72,Full
+DEN001632,CLM48403,2026-11-08,CO-22,Care may be covered by another payer per coordination of benefits,882.67,Full
+DEN001633,CLM48411,2026-11-10,CO-22,Care may be covered by another payer per coordination of benefits,149.71,Full
+DEN001634,CLM48488,2026-11-03,CO-50,Non-covered: not deemed a medical necessity by the payer,71.99,Full
+DEN001635,CLM48516,2026-11-07,CO-22,Care may be covered by another payer per coordination of benefits,132.25,Full
+DEN001636,CLM48601,2026-11-16,CO-50,Non-covered: not deemed a medical necessity by the payer,12.1,Full
+DEN001637,CLM48603,2026-11-10,CO-22,Care may be covered by another payer per coordination of benefits,24.37,Full
+DEN001638,CLM48611,2026-11-22,CO-97,Benefit included in payment for another service (bundling),195.74,Partial
+DEN001639,CLM48622,2026-11-09,CO-18,Exact duplicate claim/service,13.71,Full
+DEN001640,CLM48627,2026-11-08,CO-22,Care may be covered by another payer per coordination of benefits,84.3,Full
+DEN001641,CLM48747,2026-11-06,CO-97,Benefit included in payment for another service (bundling),310.05,Partial
+DEN001642,CLM48764,2026-11-02,CO-27,Expenses incurred after coverage terminated,103.87,Full
+DEN001643,CLM48815,2026-11-17,CO-22,Care may be covered by another payer per coordination of benefits,1288.08,Full
+DEN001644,CLM48869,2026-11-13,CO-27,Expenses incurred after coverage terminated,1011.84,Full
+DEN001645,CLM48887,2026-11-27,CO-50,Non-covered: not deemed a medical necessity by the payer,2358.77,Full
+DEN001646,CLM48893,2026-11-18,CO-27,Expenses incurred after coverage terminated,101.01,Full
+DEN001647,CLM48907,2026-11-15,CO-22,Care may be covered by another payer per coordination of benefits,121.87,Full
+DEN001648,CLM48917,2026-11-20,CO-27,Expenses incurred after coverage terminated,46.77,Full
+DEN001649,CLM48941,2026-11-15,CO-197,Precertification/authorization/notification absent,221.35,Full
+DEN001650,CLM49003,2026-11-23,CO-97,Benefit included in payment for another service (bundling),196.74,Partial
+DEN001651,CLM49143,2026-11-15,CO-22,Care may be covered by another payer per coordination of benefits,128.84,Full
+DEN001652,CLM49156,2026-11-11,CO-16,Claim lacks information or has submission/billing error(s),174.11,Full
+DEN001653,CLM49167,2026-11-11,CO-197,Precertification/authorization/notification absent,1334.38,Full
+DEN001654,CLM49184,2026-11-29,CO-18,Exact duplicate claim/service,100.84,Full
+DEN001655,CLM49209,2026-11-26,CO-22,Care may be covered by another payer per coordination of benefits,148.83,Full
+DEN001656,CLM49237,2026-11-18,CO-27,Expenses incurred after coverage terminated,2293.74,Full
+DEN001657,CLM49268,2026-11-15,CO-50,Non-covered: not deemed a medical necessity by the payer,117.43,Full
+DEN001658,CLM49412,2026-11-24,CO-197,Precertification/authorization/notification absent,997.76,Full
+DEN001659,CLM49416,2026-11-22,CO-22,Care may be covered by another payer per coordination of benefits,101.34,Full
+DEN001660,CLM49423,2026-11-29,CO-22,Care may be covered by another payer per coordination of benefits,149.37,Full
+DEN001661,CLM49478,2026-11-19,CO-50,Non-covered: not deemed a medical necessity by the payer,41.81,Full
+DEN001662,CLM49515,2026-11-30,CO-50,Non-covered: not deemed a medical necessity by the payer,953.79,Full
+DEN001663,CLM49565,2026-11-29,CO-197,Precertification/authorization/notification absent,190.42,Full
+DEN001664,CLM49597,2026-11-22,CO-197,Precertification/authorization/notification absent,2342.8,Full
+DEN001665,CLM49741,2026-11-26,CO-22,Care may be covered by another payer per coordination of benefits,141.37,Full
+DEN001666,CLM49799,2026-11-25,CO-97,Benefit included in payment for another service (bundling),22.89,Partial
+DEN001667,CLM49812,2026-11-26,CO-16,Claim lacks information or has submission/billing error(s),97.18,Full
+DEN001668,CLM49869,2026-11-15,CO-197,Precertification/authorization/notification absent,959.42,Full
+DEN001669,CLM49879,2026-11-28,CO-16,Claim lacks information or has submission/billing error(s),177.05,Full
+DEN001670,CLM49904,2026-11-21,CO-22,Care may be covered by another payer per coordination of benefits,890.86,Full
+DEN001671,CLM50014,2026-11-28,CO-50,Non-covered: not deemed a medical necessity by the payer,749.38,Full
+DEN001672,CLM50275,2026-11-29,CO-16,Claim lacks information or has submission/billing error(s),59.75,Full
+DEN001673,CLM50452,2026-11-27,CO-197,Precertification/authorization/notification absent,2287.72,Full

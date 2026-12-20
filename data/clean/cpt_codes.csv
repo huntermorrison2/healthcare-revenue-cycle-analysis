@@ -1,0 +1,30 @@
+cpt_code,cpt_description,cpt_category,chargemaster_price,prior_auth_list
+99203,"New patient office visit, low MDM",E/M office visit,210,N
+99204,"New patient office visit, moderate MDM",E/M office visit,320,N
+99213,"Established patient office visit, low MDM",E/M office visit,160,N
+99214,"Established patient office visit, moderate MDM",E/M office visit,235,N
+99215,"Established patient office visit, high MDM",E/M office visit,330,N
+99396,"Preventive visit, established patient 40-64",Preventive visit,285,N
+80053,Comprehensive metabolic panel,Lab,48,N
+85025,Complete blood count with differential,Lab,32,N
+83036,Hemoglobin A1c,Lab,42,N
+80061,Lipid panel,Lab,58,N
+93000,"Electrocardiogram, 12-lead with interpretation",Diagnostic testing,95,N
+93015,Cardiovascular stress test,Diagnostic testing,520,N
+93306,"Transthoracic echocardiogram, complete",Imaging,1150,Y
+78452,"Myocardial perfusion imaging (SPECT), multiple",Imaging,1850,Y
+71046,"Chest X-ray, 2 views",Imaging,125,N
+73560,"Knee X-ray, 1-2 views",Imaging,115,N
+73721,MRI lower-extremity joint without contrast,Imaging,1650,Y
+70553,MRI brain without and with contrast,Imaging,2600,Y
+74177,CT abdomen and pelvis with contrast,Imaging,1900,Y
+76700,"Ultrasound, abdomen complete",Imaging,480,N
+77067,"Screening mammography, bilateral",Imaging,290,N
+20610,"Arthrocentesis / injection, major joint",Procedures,260,N
+29881,Knee arthroscopy with meniscectomy,Procedures,4200,Y
+45378,"Colonoscopy, diagnostic",Procedures,1900,N
+45380,Colonoscopy with biopsy,Procedures,2250,N
+43239,Upper GI endoscopy (EGD) with biopsy,Procedures,1700,Y
+90791,Psychiatric diagnostic evaluation,Behavioral health,310,N
+90834,"Psychotherapy, 45 minutes",Behavioral health,175,N
+90837,"Psychotherapy, 60 minutes",Behavioral health,235,N
